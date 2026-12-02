@@ -5,6 +5,7 @@
   "peers_label": { "zh": "同業比較：", "en": "Compared with:" },
   "lang_zh": { "zh": "中", "en": "中" },
   "lang_en": { "zh": "EN", "en": "EN" },
+  "nav_menu": { "zh": "切換分頁選單", "en": "Section menu" },
   "nav_overview": { "zh": "總覽", "en": "Overview" },
   "nav_finance": { "zh": "財務儀表板", "en": "Finance" },
   "nav_pestel": { "zh": "總體環境", "en": "PESTEL" },
@@ -236,6 +237,19 @@
   "sources_scores_extra": {
     "zh": "每個構面以同組公司中的最低值為 0、最高值為 100 換算；負債比率與存貨天數越低，分數越高。綜合分數＝各構面分數 × 權重；某構面缺資料時，依有分數的構面權重重新換算。「策略投入」構面目前資料不足，只顯示、不納入加權。",
     "en": "Each dimension maps the lowest peer value to 0 and the highest to 100; lower debt ratio and inventory days score higher. Composite score = dimension scores × weights; if a dimension is missing, weights are rescaled over the available ones. The strategic-investment dimension has insufficient data and is display-only."
+  },
+  "colophon_title": { "zh": "版權頁", "en": "Colophon" },
+  "colophon_prd_label": { "zh": "專案規格範本", "en": "Project spec template" },
+  "colophon_prd_value": { "zh": "駱世民教授", "en": "Prof. Shihmin Lo" },
+  "colophon_template_label": { "zh": "網站範本", "en": "Site template" },
+  "colophon_template_value": { "zh": "助教 Alex", "en": "TA Alex" },
+  "colophon_team_label": { "zh": "資料與分析", "en": "Data & analysis" },
+  "colophon_style_label": { "zh": "視覺風格", "en": "Visual style" },
+  "colophon_style_value": { "zh": "改編自 VoiceBox 設計系統（MIT 授權）", "en": "Adapted from the VoiceBox design system (MIT)" },
+  "sources_credits": { "zh": "製作與致謝", "en": "Credits" },
+  "sources_credits_body": {
+    "zh": "專案規格範本由駱世民教授提供，網站範本由助教 Alex 製作；{team}在此基礎上完成資料蒐集、分析與網頁調整。視覺風格改編自 VoiceBox 設計系統（MIT 授權）。",
+    "en": "Project spec template provided by Prof. Shihmin Lo; site template built by TA Alex. {team} completed data collection, analysis and site refinements on this basis. Visual style adapted from the VoiceBox design system (MIT)."
   },
   "sources_limits": { "zh": "限制與免責", "en": "Limitations & disclaimer" },
   "sources_limits_body": {

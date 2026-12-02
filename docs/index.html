@@ -89,10 +89,10 @@
     .lang-switch button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
 
     /* ===== 導覽列：編號對應 PRD 的九個分頁，目前分頁以紅色底線標示 ===== */
+    .navbar { position: sticky; top: 0; z-index: 20; background: var(--paper); margin-bottom: 24px; }
     nav.tabs {
-      position: sticky; top: 0; z-index: 10; background: var(--paper);
-      display: flex; overflow-x: auto; scrollbar-width: none;
-      border-bottom: 2px solid var(--ink); margin-bottom: 24px;
+      position: relative; display: flex; overflow-x: auto; scrollbar-width: none;
+      border-bottom: 2px solid var(--ink);
     }
     nav.tabs::-webkit-scrollbar { display: none; }
     nav.tabs button {
@@ -107,6 +107,55 @@
     nav.tabs button:focus-visible { box-shadow: inset 0 0 0 2px var(--ink); }
     .tab-no { font-family: var(--font-mono); font-size: 11px; color: var(--ink-faint); }
     nav.tabs button[aria-current="page"] .tab-no { color: var(--ink); }
+    .sr-only {
+      position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+      overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+    }
+
+    /* 手機版選單按鈕：顯示目前分頁，點開後列出 01–09（桌機不顯示） */
+    .nav-toggle { display: none; }
+    @media (max-width: 760px) {
+      .nav-toggle {
+        display: flex; align-items: baseline; gap: 8px; width: 100%; min-height: 52px; padding: 14px 2px;
+        border: 0; border-bottom: 2px solid var(--ink); background: var(--paper); cursor: pointer;
+        font-size: 16px; font-weight: 700; text-align: left;
+      }
+      .nav-toggle:focus-visible { box-shadow: inset 0 0 0 2px var(--ink); }
+      .nav-toggle .tab-no { color: var(--signal); font-size: 12px; }
+      .nav-toggle-text { flex: 1; min-width: 0; }
+      .nav-toggle-icon { position: relative; align-self: center; width: 20px; height: 14px; flex: 0 0 auto; }
+      .nav-toggle-icon i {
+        position: absolute; left: 0; right: 0; height: 2px; background: var(--ink);
+        transition: transform 160ms var(--ease-out), opacity 120ms var(--ease-out);
+      }
+      .nav-toggle-icon i:nth-child(1) { top: 0; }
+      .nav-toggle-icon i:nth-child(2) { top: 6px; }
+      .nav-toggle-icon i:nth-child(3) { top: 12px; }
+      /* 展開時三條線變成 × */
+      .navbar.is-open .nav-toggle-icon i:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+      .navbar.is-open .nav-toggle-icon i:nth-child(2) { opacity: 0; }
+      .navbar.is-open .nav-toggle-icon i:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+      /* 分頁清單：收起時完全隱藏，展開時蓋在內容上方 */
+      nav.tabs {
+        display: none; position: absolute; top: 100%; left: 0; right: 0;
+        flex-direction: column; overflow-x: hidden; overflow-y: auto; max-height: calc(100vh - 64px);
+        background: var(--paper); border: 2px solid var(--ink); border-top: 0;
+      }
+      .navbar.is-open nav.tabs { display: flex; }
+      nav.tabs button {
+        margin: 0; padding: 14px 16px; font-size: 15px;
+        border-bottom: 1px solid var(--rule); border-left: 4px solid transparent;
+      }
+      nav.tabs button:last-child { border-bottom: 0; }
+      nav.tabs button:hover { border-bottom-color: var(--rule); background: var(--paper-tint); }
+      nav.tabs button[aria-current="page"] {
+        border-bottom-color: var(--rule); border-left-color: var(--signal); background: var(--paper-tint);
+      }
+    }
+    @media (max-width: 760px) and (prefers-reduced-motion: reduce) {
+      .nav-toggle-icon i { transition: none; }
+    }
 
     /* ===== 篩選列 ===== */
     .toolbar {
@@ -198,8 +247,17 @@
 
     .status { padding: 48px 0; text-align: center; color: var(--ink-muted); }
     .status.error { color: var(--signal-deep); }
-    footer.note {
-      border-top: 2px solid var(--ink); padding-top: 16px; margin-top: 16px;
+    /* 頁尾版權頁：像雜誌最後一頁的製作名單 */
+    .site-footer { border-top: 2px solid var(--ink); padding-top: 16px; margin-top: 16px; }
+    .colophon {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px 32px; margin: 12px 0 16px;
+    }
+    .colophon div { display: flex; flex-direction: column; gap: 2px; }
+    .colophon dt { color: var(--ink-muted); }
+    .colophon dd { margin: 0; font-size: 14px; font-weight: 600; }
+    .site-footer .note {
+      margin: 0; padding-top: 12px; border-top: 1px solid var(--rule);
       color: var(--ink-muted); font-size: 12px; line-height: 1.6;
     }
 
@@ -596,8 +654,15 @@
       </div>
     </header>
 
-    <!-- 導覽列：編號與 PRD 7.6 的九個分頁一致 -->
-    <nav class="tabs" aria-label="Sections">
+    <!-- 導覽列：編號與 PRD 7.6 的九個分頁一致；手機上收合成選單按鈕 -->
+    <div class="navbar" id="navbar">
+    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navTabs">
+      <span class="tab-no" id="navToggleNo">02</span>
+      <span class="nav-toggle-text" id="navToggleText">財務儀表板</span>
+      <span class="sr-only" id="navToggleLabel">切換分頁選單</span>
+      <span class="nav-toggle-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+    </button>
+    <nav class="tabs" id="navTabs" aria-label="Sections">
       <button type="button" id="navOverview" data-view="overview"><span class="tab-no">01</span><span id="navOverviewText">總覽</span></button>
       <button type="button" id="navFinance" data-view="finance" aria-current="page"><span class="tab-no">02</span><span id="navFinanceText">財務儀表板</span></button>
       <button type="button" id="navPestel" data-view="pestel"><span class="tab-no">03</span><span id="navPestelText">總體環境</span></button>
@@ -608,6 +673,7 @@
       <button type="button" id="navDecision" data-view="decision"><span class="tab-no">08</span><span id="navDecisionText">決策面板</span></button>
       <button type="button" id="navSources" data-view="sources"><span class="tab-no">09</span><span id="navSourcesText">資料說明</span></button>
     </nav>
+    </div>
 
     <div id="status" class="status" hidden></div>
 
@@ -854,7 +920,12 @@
         </div>
       </div>
 
-      <footer class="note" id="disclaimer"></footer>
+      <!-- 頁尾：版權頁（誰做了什麼）＋免責聲明 -->
+      <footer class="site-footer">
+        <div class="overline" id="colophonTitle">版權頁</div>
+        <dl class="colophon" id="colophon"></dl>
+        <p class="note" id="disclaimer"></p>
+      </footer>
     </section>
   </div>
 
@@ -922,6 +993,20 @@
         { key: "timeline", i18n: "fw_timeline", el: "panelTimeline", view: "strategy" },
       ];
       const ANALYSIS_VIEWS = ["pestel", "bmc", "compete", "strategy"];
+      // 九個分頁：view 名稱、按鈕 id、i18n 文字、編號
+      const NAV_ITEMS = [
+        { view: "overview", btn: "navOverview", i18n: "nav_overview", no: "01" },
+        { view: "finance", btn: "navFinance", i18n: "nav_finance", no: "02" },
+        { view: "pestel", btn: "navPestel", i18n: "nav_pestel", no: "03" },
+        { view: "bmc", btn: "navBmc", i18n: "nav_bmc", no: "04" },
+        { view: "compete", btn: "navCompete", i18n: "nav_compete", no: "05" },
+        { view: "strategy", btn: "navStrategy", i18n: "nav_strategy", no: "06" },
+        { view: "jobs", btn: "navJobs", i18n: "nav_jobs", no: "07" },
+        { view: "decision", btn: "navDecision", i18n: "nav_decision", no: "08" },
+        { view: "sources", btn: "navSources", i18n: "nav_sources", no: "09" },
+      ];
+      // 手機版選單的寬度門檻（與 CSS 的 760px 一致）
+      const MOBILE_NAV = window.matchMedia("(max-width: 760px)");
       // 公司選擇沒有作用的分頁
       const COMPANY_FREE_VIEWS = ["bmc", "sources"];
       // 公司選擇只影響部分區塊的分頁，以及對應的提示文字
@@ -2426,6 +2511,7 @@
           [t("sources_segments_gen"), segAt],
         ], true));
 
+        addBlock("sources_credits", fillTemplate(t("sources_credits_body"), { team: teamName() }));
         addBlock("sources_limits", [t("sources_limits_body"), t("sources_terms")]);
       }
 
@@ -2978,23 +3064,16 @@
         const toolbar = document.querySelector(".toolbar");
         toolbar.hidden = Array.prototype.every.call(toolbar.children, function (el) { return el.hidden; });
         applyFrameworks();
-        const navMap = {
-          overview: "navOverview",
-          finance: "navFinance",
-          pestel: "navPestel",
-          bmc: "navBmc",
-          compete: "navCompete",
-          strategy: "navStrategy",
-          jobs: "navJobs",
-          decision: "navDecision",
-          sources: "navSources",
-        };
-        Object.keys(navMap).forEach(function (v) {
-          const btn = document.getElementById(navMap[v]);
+        NAV_ITEMS.forEach(function (item) {
+          const btn = document.getElementById(item.btn);
           if (!btn) return;
-          if (state.view === v) btn.setAttribute("aria-current", "page");
+          if (state.view === item.view) btn.setAttribute("aria-current", "page");
           else btn.removeAttribute("aria-current");
         });
+        syncNavToggle();
+        // 手機選單：選完分頁就收起，焦點回到選單按鈕
+        if (isMenuOpen()) setMenu(false, true);
+        scrollActiveTabIntoView();
         destroyCharts();
         if (view === "finance") {
           renderTrend();
@@ -3017,6 +3096,99 @@
           renderStrategy();
           renderAiMix();
         }
+      }
+
+      // 組別名稱（從 config.json 讀取，不寫死）
+      function teamName() {
+        const project = state.config.project || {};
+        return (state.lang === "en" ? project.team_en : project.team_zh) || "—";
+      }
+
+      // 頁尾版權頁：範本設計、資料與分析、視覺風格
+      function renderColophon() {
+        setText("colophonTitle", t("colophon_title"));
+        const host = document.getElementById("colophon");
+        host.textContent = "";
+        [
+          [t("colophon_prd_label"), t("colophon_prd_value")],
+          [t("colophon_template_label"), t("colophon_template_value")],
+          [t("colophon_team_label"), teamName()],
+          [t("colophon_style_label"), t("colophon_style_value")],
+        ].forEach(function (pair) {
+          const item = document.createElement("div");
+          const dt = document.createElement("dt");
+          dt.className = "overline";
+          dt.textContent = pair[0];
+          const dd = document.createElement("dd");
+          dd.textContent = pair[1];
+          item.appendChild(dt);
+          item.appendChild(dd);
+          host.appendChild(item);
+        });
+      }
+
+      // ---- 手機版選單 ----
+      function isMenuOpen() {
+        return document.getElementById("navbar").classList.contains("is-open");
+      }
+
+      // 開關選單；returnFocus＝收起後把焦點放回選單按鈕
+      function setMenu(open, returnFocus) {
+        const navbar = document.getElementById("navbar");
+        const toggle = document.getElementById("navToggle");
+        navbar.classList.toggle("is-open", open);
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        if (open) {
+          const active = document.querySelector('#navTabs button[aria-current="page"]')
+            || document.querySelector("#navTabs button");
+          if (active) active.focus();
+        } else if (returnFocus) {
+          toggle.focus();
+        }
+      }
+
+      // 選單按鈕上顯示目前分頁的編號與名稱
+      function syncNavToggle() {
+        const item = NAV_ITEMS.find(function (x) { return x.view === state.view; }) || NAV_ITEMS[0];
+        setText("navToggleNo", item.no);
+        setText("navToggleText", t(item.i18n));
+        setText("navToggleLabel", t("nav_menu"));
+      }
+
+      // 桌機：分頁列需要橫向捲動時，把目前分頁捲到看得見的位置
+      function scrollActiveTabIntoView() {
+        if (MOBILE_NAV.matches) return;
+        const nav = document.getElementById("navTabs");
+        const btn = nav.querySelector('button[aria-current="page"]');
+        if (!btn || nav.scrollWidth <= nav.clientWidth) return;
+        const left = btn.offsetLeft;
+        const right = left + btn.offsetWidth;
+        if (left < nav.scrollLeft) nav.scrollLeft = left - 16;
+        else if (right > nav.scrollLeft + nav.clientWidth) nav.scrollLeft = right - nav.clientWidth + 16;
+      }
+
+      function wireMenu() {
+        const navbar = document.getElementById("navbar");
+        document.getElementById("navToggle").addEventListener("click", function () {
+          setMenu(!isMenuOpen(), false);
+        });
+        // 按 Esc 收起
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape" && isMenuOpen()) setMenu(false, true);
+        });
+        // 點選單以外的地方收起
+        document.addEventListener("click", function (e) {
+          if (isMenuOpen() && !navbar.contains(e.target)) setMenu(false, false);
+        });
+        // 用 Tab 鍵離開選單時收起
+        navbar.addEventListener("focusout", function (e) {
+          if (isMenuOpen() && e.relatedTarget && !navbar.contains(e.relatedTarget)) setMenu(false, false);
+        });
+        // 視窗放大到桌機寬度時，收起選單並恢復橫向分頁
+        MOBILE_NAV.addEventListener("change", function () {
+          if (isMenuOpen()) setMenu(false, false);
+          scrollActiveTabIntoView();
+        });
       }
 
       // 分析架構選擇：建立勾選按鈕（只顯示目前分頁有的架構）
@@ -3138,6 +3310,7 @@
         setText("thDate", t("col_date"));
         setText("thCompany", t("col_company"));
         setText("disclaimer", t("disclaimer"));
+        renderColophon();
         document.getElementById("btnZh").setAttribute("aria-pressed", state.lang === "zh" ? "true" : "false");
         document.getElementById("btnEn").setAttribute("aria-pressed", state.lang === "en" ? "true" : "false");
         const project = state.config.project || {};
@@ -3331,6 +3504,7 @@
           buildCompanyChips();
           buildWeightSliders();
           wireControls();
+          wireMenu();
           renderAll();
         } catch (err) {
           console.error(err);
