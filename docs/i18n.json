@@ -2,6 +2,7 @@
   "app_title": { "zh": "PMCS Agent 財務儀表板", "en": "PMCS Agent Financial Dashboard" },
   "team_label": { "zh": "組別", "en": "Team" },
   "theme_label": { "zh": "主題", "en": "Theme" },
+  "peers_label": { "zh": "同業比較：", "en": "Compared with:" },
   "lang_zh": { "zh": "中", "en": "中" },
   "lang_en": { "zh": "EN", "en": "EN" },
   "nav_overview": { "zh": "總覽", "en": "Overview" },
