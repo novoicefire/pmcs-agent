@@ -825,23 +825,31 @@
           return { text: text, url: ev.url || "", title: "" };
         }
         if (file.indexOf("metrics.json") >= 0) {
-          const co = resolveCompanyLabel(ev.company);
+          const code = companyCodeFromEvidence(ev) || String(ev.company || "");
+          const co = resolveCompanyLabel(code || ev.company);
           const asOf = ev.as_of || "";
           let text;
           if (co && asOf) {
             text = en
-              ? ("Financial metrics — " + co + ", as of " + asOf)
-              : ("財報指標 — " + co + "，截至 " + asOf);
+              ? ("FinMind financials — " + co + ", as of " + asOf)
+              : ("FinMind 財報 — " + co + "，截至 " + asOf);
           } else if (asOf) {
             text = en
-              ? ("Financial metrics as of " + asOf)
-              : ("財報指標，截至 " + asOf);
+              ? ("FinMind financials as of " + asOf)
+              : ("FinMind 財報，截至 " + asOf);
           } else if (co) {
-            text = en ? ("Financial metrics — " + co) : ("財報指標 — " + co);
+            text = en ? ("FinMind financials — " + co) : ("FinMind 財報 — " + co);
           } else {
-            text = en ? "Financial metrics" : "財報指標";
+            text = en ? "FinMind financials" : "FinMind 財報";
           }
-          return { text: text, url: "", title: "" };
+          // PRD：財務資料主要來自 FinMind（底層為上市櫃公開財報）
+          return {
+            text: text,
+            url: "https://finmind.github.io/tutor/TaiwanMarket/FinancialStatements/",
+            title: en
+              ? "Source: FinMind Taiwan financial statements (based on public filings)"
+              : "來源：FinMind 台灣上市櫃財務報表（底層為公開財報揭露）",
+          };
         }
         if (file.indexOf("macro") >= 0) {
           const sources = (state.macro && state.macro.sources) || [];
