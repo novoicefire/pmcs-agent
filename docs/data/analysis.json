@@ -109,10 +109,10 @@
     {
       "factor": "social",
       "impact": "opportunity",
-      "tag": "document_fact",
+      "tag": "ai_inference",
       "text": {
-        "zh": "產業新聞顯示終端與智慧家庭場景持續導入邊緣AI：瑞昱於展會強調AIoT攝影機／家庭娛樂SoC，祥碩則展示可外接GPU的USB4邊緣算力擴充，反映消費與邊緣裝置對即時AI體驗的需求上升。",
-        "en": "Industry news shows edge-AI entering end devices and smart-home scenes: Realtek highlights AIoT camera/home-entertainment SoCs at trade shows, while ASMedia shows USB4 eGPU expansion—signaling rising demand for on-device AI experiences."
+        "zh": "由產業新聞歸納，終端與智慧家庭場景持續導入邊緣AI：瑞昱於展會強調AIoT攝影機／家庭娛樂SoC，祥碩則展示可外接GPU的USB4邊緣算力擴充，推論消費與邊緣裝置對即時AI體驗的需求上升。",
+        "en": "Synthesizing industry news, edge AI continues to enter end devices and smart-home scenes: Realtek highlights AIoT camera/home-entertainment SoCs at trade shows while ASMedia showcases USB4 eGPU expansion, suggesting rising demand for on-device AI experiences."
       },
       "evidence": [
         {
@@ -195,10 +195,15 @@
       "impact": "threat",
       "tag": "document_fact",
       "text": {
-        "zh": "聯詠法說相關報導提到美國關稅與政策變化會影響客戶拉貨與展望，顯示貿易／關稅規則變動仍是同組營運需追蹤的政策法律風險；惟本組未另蒐集正式法規條文全文。",
-        "en": "Novatek earnings coverage notes U.S. tariffs and policy shifts affecting pull-ins and outlooks, so trade/tariff rules remain a tracked policy-legal risk; this team did not collect full statute texts."
+        "zh": "聯詠年報致股東報告書指出全球持續面臨關稅貿易政策與供應鏈去全球化挑戰，法說相關報導亦提到美國關稅與政策變化影響客戶拉貨與展望，顯示貿易與關稅法規變動為同組需持續追蹤的政策法律風險。",
+        "en": "Novatek’s annual report shareholder letter cites ongoing tariff/trade-policy and supply-chain deglobalization challenges, and earnings coverage notes U.S. tariffs and policy shifts affecting customer pull-ins and outlooks—highlighting trade and tariff rules as an ongoing policy-legal risk."
       },
       "evidence": [
+        {
+          "file": "data/docs/3034/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 7
+        },
         {
           "file": "data/macro/news.csv",
           "url": "https://money.udn.com/money/story/5612/8921933",
@@ -208,6 +213,38 @@
           "file": "data/macro/news.csv",
           "url": "https://news.cnyes.com/news/id/5965054",
           "date": "2025-05-07"
+        }
+      ]
+    },
+    {
+      "factor": "legal",
+      "impact": "opportunity",
+      "tag": "document_fact",
+      "text": {
+        "zh": "聯發科年報揭露公司積極布局 6G、Wi-Fi 8、H.267、AI 與 SerDes 等領域智慧財產權，全球總申請專利逾 14,000 件、已註冊商標逾 680 件，並通過台灣智慧財產管理系統（TIPS）再驗證，透過智財法規遵循與專利保護強化競爭壁壘。",
+        "en": "MediaTek’s annual report discloses active IP protection across 6G, Wi-Fi 8, H.267, AI and SerDes, with over 14,000 global patent applications and 680+ registered trademarks plus TIPS re-certification, strengthening its competitive moat through IP compliance."
+      },
+      "evidence": [
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 81
+        }
+      ]
+    },
+    {
+      "factor": "legal",
+      "impact": "threat",
+      "tag": "document_fact",
+      "text": {
+        "zh": "聯發科年報指出最近年度國內外重要政策及法律變動尚未對財務業務造成重大影響，但由法務暨智財本部與財務本部持續監控法令並調整內部規範；惟本組未另蒐集正式法規條文全文與同業逐項法遵量化資料，跨公司法規衝擊比較仍屬資料不足。",
+        "en": "MediaTek’s annual report states that recent major domestic and foreign policy and legal changes had no material financial or operational impact, while Legal & IP and Finance continuously monitor regulations and update internal rules; however, this team did not collect full statute texts or comparable peer compliance metrics, so cross-company regulatory benchmarking remains insufficient data."
+      },
+      "evidence": [
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 110
         }
       ]
     }

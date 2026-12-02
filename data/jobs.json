@@ -6,11 +6,31 @@
       "company": "聯發科",
       "job_title": "Product Marketing Manager",
       "type": "PM",
+      "department": "",
+      "department_en": "",
       "location": "新竹縣竹北市",
+      "location_en": "Zhubei, Hsinchu County",
       "experience_years": "8年以上",
+      "experience_years_en": "8+ years",
+      "education": "大學以上",
+      "education_en": "Bachelor's or above",
+      "language": "",
+      "language_en": "",
       "skills": {
-        "zh": ["OEM/ODM溝通", "市場策略", "Design-win", "競爭分析", "Wi-Fi"],
-        "en": ["OEM/ODM communication", "market strategy", "design-win", "competitive analysis", "Wi-Fi"]
+        "zh": [
+          "OEM/ODM溝通",
+          "市場策略",
+          "Design-win",
+          "競爭分析",
+          "Wi-Fi"
+        ],
+        "en": [
+          "OEM/ODM communication",
+          "market strategy",
+          "design-win",
+          "competitive analysis",
+          "Wi-Fi"
+        ]
       },
       "ai_related": false,
       "ai_reason": {
@@ -26,11 +46,29 @@
       "company": "聯發科",
       "job_title": "技術產品經理(約聘)",
       "type": "PM",
+      "department": "",
+      "department_en": "",
       "location": "新竹市",
+      "location_en": "Hsinchu City",
       "experience_years": "不拘",
+      "experience_years_en": "No restriction",
+      "education": "大學以上",
+      "education_en": "Bachelor's or above",
+      "language": "",
+      "language_en": "",
       "skills": {
-        "zh": ["車用AI", "技術商業化", "跨部門溝通", "產品策略"],
-        "en": ["automotive AI", "technology commercialization", "cross-functional communication", "product strategy"]
+        "zh": [
+          "車用AI",
+          "技術商業化",
+          "跨部門溝通",
+          "產品策略"
+        ],
+        "en": [
+          "automotive AI",
+          "technology commercialization",
+          "cross-functional communication",
+          "product strategy"
+        ]
       },
       "ai_related": true,
       "ai_reason": {
@@ -46,11 +84,29 @@
       "company": "聯發科",
       "job_title": "Wi-Fi/BT 市場產品經理",
       "type": "PM",
+      "department": "Wi-Fi/BT",
+      "department_en": "Wi-Fi/BT",
       "location": "新竹市",
+      "location_en": "Hsinchu City",
       "experience_years": "6年以上",
+      "experience_years_en": "6+ years",
+      "education": "大學以上",
+      "education_en": "Bachelor's or above",
+      "language": "",
+      "language_en": "",
       "skills": {
-        "zh": ["Wi-Fi/BT", "OEM/ODM溝通", "Design-win", "競爭分析"],
-        "en": ["Wi-Fi/BT", "OEM/ODM communication", "design-win", "competitive analysis"]
+        "zh": [
+          "Wi-Fi/BT",
+          "OEM/ODM溝通",
+          "Design-win",
+          "競爭分析"
+        ],
+        "en": [
+          "Wi-Fi/BT",
+          "OEM/ODM communication",
+          "design-win",
+          "competitive analysis"
+        ]
       },
       "ai_related": false,
       "ai_reason": {
@@ -66,11 +122,29 @@
       "company": "聯發科",
       "job_title": "Wi-Fi/BT Product Marketing Manager II",
       "type": "PM",
+      "department": "Wi-Fi/BT",
+      "department_en": "Wi-Fi/BT",
       "location": "新竹市",
+      "location_en": "Hsinchu City",
       "experience_years": "8年以上",
+      "experience_years_en": "8+ years",
+      "education": "大學以上",
+      "education_en": "Bachelor's or above",
+      "language": "",
+      "language_en": "",
       "skills": {
-        "zh": ["Wi-Fi/BT", "產品藍圖", "Design-win", "業務協作"],
-        "en": ["Wi-Fi/BT", "product roadmap", "design-win", "sales collaboration"]
+        "zh": [
+          "Wi-Fi/BT",
+          "產品藍圖",
+          "Design-win",
+          "業務協作"
+        ],
+        "en": [
+          "Wi-Fi/BT",
+          "product roadmap",
+          "design-win",
+          "sales collaboration"
+        ]
       },
       "ai_related": false,
       "ai_reason": {
@@ -86,11 +160,29 @@
       "company": "聯發科",
       "job_title": "Wi-Fi Product Marketing Manager",
       "type": "PM",
+      "department": "Wi-Fi",
+      "department_en": "Wi-Fi",
       "location": "新竹縣竹北市",
+      "location_en": "Zhubei, Hsinchu County",
       "experience_years": "8年以上",
+      "experience_years_en": "8+ years",
+      "education": "碩士以上",
+      "education_en": "Master's or above",
+      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
+      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
       "skills": {
-        "zh": ["Wi-Fi", "商業開發", "產品規劃", "英文簡報"],
-        "en": ["Wi-Fi", "business development", "product planning", "English presentation"]
+        "zh": [
+          "Wi-Fi",
+          "商業開發",
+          "產品規劃",
+          "英文簡報"
+        ],
+        "en": [
+          "Wi-Fi",
+          "business development",
+          "product planning",
+          "English presentation"
+        ]
       },
       "ai_related": false,
       "ai_reason": {
@@ -106,11 +198,27 @@
       "company": "聯發科",
       "job_title": "Computing Platform Planner (Senior Product Manager)",
       "type": "PM",
+      "department": "Computing Platform",
+      "department_en": "Computing Platform",
       "location": "新竹市",
+      "location_en": "Hsinchu City",
       "experience_years": "5年以上",
+      "experience_years_en": "5+ years",
+      "education": "碩士",
+      "education_en": "Master's",
+      "language": "",
+      "language_en": "",
       "skills": {
-        "zh": ["AI/HPC架構", "產品規劃", "運算平台"],
-        "en": ["AI/HPC architecture", "product planning", "computing platform"]
+        "zh": [
+          "AI/HPC架構",
+          "產品規劃",
+          "運算平台"
+        ],
+        "en": [
+          "AI/HPC architecture",
+          "product planning",
+          "computing platform"
+        ]
       },
       "ai_related": true,
       "ai_reason": {
@@ -126,11 +234,29 @@
       "company": "聯詠",
       "job_title": "行動裝置顯示產品開發專案經理(EPM/IPM)(M1)",
       "type": "PjM",
+      "department": "行動裝置顯示",
+      "department_en": "Mobile Display",
       "location": "新竹縣竹北市",
+      "location_en": "Zhubei, Hsinchu County",
       "experience_years": "3年以上",
+      "experience_years_en": "3+ years",
+      "education": "碩士",
+      "education_en": "Master's",
+      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
+      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
       "skills": {
-        "zh": ["顯示驅動IC", "專案時程", "風險管理", "跨部門協調"],
-        "en": ["display driver IC", "project schedule", "risk management", "cross-functional coordination"]
+        "zh": [
+          "顯示驅動IC",
+          "專案時程",
+          "風險管理",
+          "跨部門協調"
+        ],
+        "en": [
+          "display driver IC",
+          "project schedule",
+          "risk management",
+          "cross-functional coordination"
+        ]
       },
       "ai_related": false,
       "ai_reason": {
@@ -146,11 +272,29 @@
       "company": "聯詠",
       "job_title": "Technical Project Manager / TPM (M2)",
       "type": "PjM",
+      "department": "",
+      "department_en": "",
       "location": "新竹縣竹北市",
+      "location_en": "Zhubei, Hsinchu County",
       "experience_years": "3年以上",
+      "experience_years_en": "3+ years",
+      "education": "碩士以上",
+      "education_en": "Master's or above",
+      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
+      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
       "skills": {
-        "zh": ["Scrum", "JIRA", "TDDI系統整合", "專案管理"],
-        "en": ["Scrum", "JIRA", "TDDI system integration", "project management"]
+        "zh": [
+          "Scrum",
+          "JIRA",
+          "TDDI系統整合",
+          "專案管理"
+        ],
+        "en": [
+          "Scrum",
+          "JIRA",
+          "TDDI system integration",
+          "project management"
+        ]
       },
       "ai_related": false,
       "ai_reason": {
@@ -166,11 +310,29 @@
       "company": "聯詠",
       "job_title": "行動裝置顯示產品行銷企劃經理(M1)",
       "type": "PM",
+      "department": "行動裝置顯示",
+      "department_en": "Mobile Display",
       "location": "新竹縣竹北市",
+      "location_en": "Zhubei, Hsinchu County",
       "experience_years": "3年以上",
+      "experience_years_en": "3+ years",
+      "education": "碩士",
+      "education_en": "Master's",
+      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
+      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
       "skills": {
-        "zh": ["顯示驅動IC", "市場分析", "產品定位", "Roadmap規劃"],
-        "en": ["display driver IC", "market analysis", "product positioning", "roadmap planning"]
+        "zh": [
+          "顯示驅動IC",
+          "市場分析",
+          "產品定位",
+          "Roadmap規劃"
+        ],
+        "en": [
+          "display driver IC",
+          "market analysis",
+          "product positioning",
+          "roadmap planning"
+        ]
       },
       "ai_related": false,
       "ai_reason": {
@@ -186,11 +348,29 @@
       "company": "聯詠",
       "job_title": "VISG產品技術經理",
       "type": "PM",
+      "department": "VISG",
+      "department_en": "VISG",
       "location": "新竹市",
+      "location_en": "Hsinchu City",
       "experience_years": "3年以上",
+      "experience_years_en": "3+ years",
+      "education": "碩士以上",
+      "education_en": "Master's or above",
+      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
+      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
       "skills": {
-        "zh": ["TV SoC/ASIC", "CoWoS/Chiplet", "技術行銷", "客戶溝通"],
-        "en": ["TV SoC/ASIC", "CoWoS/Chiplet", "technical marketing", "customer communication"]
+        "zh": [
+          "TV SoC/ASIC",
+          "CoWoS/Chiplet",
+          "技術行銷",
+          "客戶溝通"
+        ],
+        "en": [
+          "TV SoC/ASIC",
+          "CoWoS/Chiplet",
+          "technical marketing",
+          "customer communication"
+        ]
       },
       "ai_related": null,
       "ai_reason": {
@@ -206,11 +386,27 @@
       "company": "聯詠",
       "job_title": "高速介面產品專案工程師",
       "type": "PjM",
+      "department": "高速介面",
+      "department_en": "High-Speed Interface",
       "location": "新竹縣竹北市",
+      "location_en": "Zhubei, Hsinchu County",
       "experience_years": "5年以上",
+      "experience_years_en": "5+ years",
+      "education": "大學、碩士",
+      "education_en": "Bachelor's or Master's",
+      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
+      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
       "skills": {
-        "zh": ["USB4/PCIe/HDMI", "競品分析", "專案範疇規劃"],
-        "en": ["USB4/PCIe/HDMI", "competitive analysis", "project scope planning"]
+        "zh": [
+          "USB4/PCIe/HDMI",
+          "競品分析",
+          "專案範疇規劃"
+        ],
+        "en": [
+          "USB4/PCIe/HDMI",
+          "competitive analysis",
+          "project scope planning"
+        ]
       },
       "ai_related": false,
       "ai_reason": {
@@ -226,11 +422,29 @@
       "company": "聯詠",
       "job_title": "車載產品行銷企劃工程師(A3)",
       "type": "Other",
+      "department": "車載",
+      "department_en": "Automotive",
       "location": "新竹縣竹北市",
+      "location_en": "Zhubei, Hsinchu County",
       "experience_years": "3年以上",
+      "experience_years_en": "3+ years",
+      "education": "碩士以上",
+      "education_en": "Master's or above",
+      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
+      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
       "skills": {
-        "zh": ["車用Driver IC", "產品規劃", "車載顯示", "客戶溝通"],
-        "en": ["automotive driver IC", "product planning", "automotive display", "customer communication"]
+        "zh": [
+          "車用Driver IC",
+          "產品規劃",
+          "車載顯示",
+          "客戶溝通"
+        ],
+        "en": [
+          "automotive driver IC",
+          "product planning",
+          "automotive display",
+          "customer communication"
+        ]
       },
       "ai_related": null,
       "ai_reason": {
@@ -246,11 +460,29 @@
       "company": "瑞昱",
       "job_title": "DPU產品經理",
       "type": "PM",
+      "department": "DPU",
+      "department_en": "DPU",
       "location": "新竹市",
+      "location_en": "Hsinchu City",
       "experience_years": "5年以上",
+      "experience_years_en": "5+ years",
+      "education": "碩士以上",
+      "education_en": "Master's or above",
+      "language": "",
+      "language_en": "",
       "skills": {
-        "zh": ["Server/Smart NIC", "產品規劃", "市場調查", "跨部門協調"],
-        "en": ["Server/Smart NIC", "product planning", "market research", "cross-functional coordination"]
+        "zh": [
+          "Server/Smart NIC",
+          "產品規劃",
+          "市場調查",
+          "跨部門協調"
+        ],
+        "en": [
+          "Server/Smart NIC",
+          "product planning",
+          "market research",
+          "cross-functional coordination"
+        ]
       },
       "ai_related": null,
       "ai_reason": {
@@ -266,11 +498,29 @@
       "company": "瑞昱",
       "job_title": "WiFi IoT產品經理(歐美地區客戶)",
       "type": "PM",
+      "department": "Wi-Fi",
+      "department_en": "Wi-Fi",
       "location": "新竹市",
+      "location_en": "Hsinchu City",
       "experience_years": "8年以上",
+      "experience_years_en": "8+ years",
+      "education": "碩士以上",
+      "education_en": "Master's or above",
+      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
+      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
       "skills": {
-        "zh": ["Wi-Fi IoT", "MCU", "產品規劃", "英文溝通"],
-        "en": ["Wi-Fi IoT", "MCU", "product planning", "English communication"]
+        "zh": [
+          "Wi-Fi IoT",
+          "MCU",
+          "產品規劃",
+          "英文溝通"
+        ],
+        "en": [
+          "Wi-Fi IoT",
+          "MCU",
+          "product planning",
+          "English communication"
+        ]
       },
       "ai_related": false,
       "ai_reason": {
@@ -286,11 +536,29 @@
       "company": "瑞昱",
       "job_title": "SoC整合專案副理/專案經理",
       "type": "PjM",
+      "department": "SoC",
+      "department_en": "SoC",
       "location": "新竹市",
+      "location_en": "Hsinchu City",
       "experience_years": "6年以上",
+      "experience_years_en": "6+ years",
+      "education": "碩士",
+      "education_en": "Master's",
+      "language": "",
+      "language_en": "",
       "skills": {
-        "zh": ["SoC整合", "Perl", "Verilog", "數位晶片開發"],
-        "en": ["SoC integration", "Perl", "Verilog", "digital chip development"]
+        "zh": [
+          "SoC整合",
+          "Perl",
+          "Verilog",
+          "數位晶片開發"
+        ],
+        "en": [
+          "SoC integration",
+          "Perl",
+          "Verilog",
+          "digital chip development"
+        ]
       },
       "ai_related": null,
       "ai_reason": {
@@ -306,11 +574,29 @@
       "company": "瑞昱",
       "job_title": "Software Technical Project Manager",
       "type": "PjM",
+      "department": "",
+      "department_en": "",
       "location": "新竹市",
+      "location_en": "Hsinchu City",
       "experience_years": "6年以上",
+      "experience_years_en": "6+ years",
+      "education": "碩士以上",
+      "education_en": "Master's or above",
+      "language": "",
+      "language_en": "",
       "skills": {
-        "zh": ["車用軟體", "客戶溝通", "需求釐清", "專案時程"],
-        "en": ["automotive software", "customer communication", "requirements clarification", "project schedule"]
+        "zh": [
+          "車用軟體",
+          "客戶溝通",
+          "需求釐清",
+          "專案時程"
+        ],
+        "en": [
+          "automotive software",
+          "customer communication",
+          "requirements clarification",
+          "project schedule"
+        ]
       },
       "ai_related": null,
       "ai_reason": {
@@ -326,11 +612,29 @@
       "company": "瑞昱",
       "job_title": "SSD專案經理",
       "type": "PjM",
+      "department": "SSD",
+      "department_en": "SSD",
       "location": "新竹市",
+      "location_en": "Hsinchu City",
       "experience_years": "5年以上",
+      "experience_years_en": "5+ years",
+      "education": "碩士以上",
+      "education_en": "Master's or above",
+      "language": "",
+      "language_en": "",
       "skills": {
-        "zh": ["SSD開發", "SATA", "PCIe", "團隊領導"],
-        "en": ["SSD development", "SATA", "PCIe", "team leadership"]
+        "zh": [
+          "SSD開發",
+          "SATA",
+          "PCIe",
+          "團隊領導"
+        ],
+        "en": [
+          "SSD development",
+          "SATA",
+          "PCIe",
+          "team leadership"
+        ]
       },
       "ai_related": false,
       "ai_reason": {
@@ -346,11 +650,29 @@
       "company": "瑞昱",
       "job_title": "WiFi/BT專案經理",
       "type": "PjM",
+      "department": "Wi-Fi/BT",
+      "department_en": "Wi-Fi/BT",
       "location": "新竹市",
+      "location_en": "Hsinchu City",
       "experience_years": "5年以上",
+      "experience_years_en": "5+ years",
+      "education": "大學",
+      "education_en": "Bachelor's",
+      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
+      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
       "skills": {
-        "zh": ["Wi-Fi/BT", "產品規劃", "客戶專案", "英文溝通"],
-        "en": ["Wi-Fi/BT", "product planning", "customer projects", "English communication"]
+        "zh": [
+          "Wi-Fi/BT",
+          "產品規劃",
+          "客戶專案",
+          "英文溝通"
+        ],
+        "en": [
+          "Wi-Fi/BT",
+          "product planning",
+          "customer projects",
+          "English communication"
+        ]
       },
       "ai_related": false,
       "ai_reason": {

@@ -9,7 +9,8 @@
       "url": "https://www.ctee.com.tw/news/20261030701516-430201",
       "pestel_factor": "technological",
       "source": "工商時報",
-      "notes": "法說會；資料中心ASIC與產能"
+      "notes": "法說會；資料中心ASIC與產能",
+      "title_en": "MediaTek AI ASIC Orders Surge: First Accelerator Ramps, Second Project Targets 2028 Q1 Mass Production"
     },
     {
       "date": "2026-10-30",
@@ -18,7 +19,8 @@
       "url": "https://tech.tvbs.com.tw/money/4043510",
       "pestel_factor": "economic",
       "source": "TVBS TECH",
-      "notes": "營收展望與事業部結構"
+      "notes": "營收展望與事業部結構",
+      "title_en": "MediaTek Earnings Call: First AI Accelerator Shipped in September; Q4 Revenue Eyes Record High"
     },
     {
       "date": "2025-10-31",
@@ -27,7 +29,8 @@
       "url": "https://www.ctee.com.tw/news/20251031701562-430201",
       "pestel_factor": "technological",
       "source": "工商時報",
-      "notes": "雲端ASIC目標與2奈米定案"
+      "notes": "雲端ASIC目標與2奈米定案",
+      "title_en": "MediaTek Pushes Into AI: Targets US$1B Cloud ASIC Revenue in 2026 and 2028 Market Share Plan"
     },
     {
       "date": "2025-10-31",
@@ -36,7 +39,8 @@
       "url": "https://news.nextapple.com/finance/20251031/86B41176B6690C88E7539FF4D79D3A70",
       "pestel_factor": "technological",
       "source": "壹蘋新聞網",
-      "notes": "邊緣與雲端雙軌AI"
+      "notes": "邊緣與雲端雙軌AI",
+      "title_en": "MediaTek Earnings Call: Dimensity 9500 Drives Shipments; Targets US$1B ASIC Revenue Next Year"
     },
     {
       "date": "2026-08-31",
@@ -45,7 +49,8 @@
       "url": "https://www.mediatek.com/zh-tw/press-room/nvidia-and-mediatek-deepen-long-standing-partnership-to-build-ai-edge-to-cloud-computing-platforms",
       "pestel_factor": "technological",
       "source": "聯發科官網",
-      "notes": "公開新聞稿；含策略夥伴投資敘述"
+      "notes": "公開新聞稿；含策略夥伴投資敘述",
+      "title_en": "NVIDIA and MediaTek Deepen Partnership on NVLink Fusion and Edge-to-Cloud AI Platforms"
     },
     {
       "date": "2025-08-07",
@@ -54,7 +59,8 @@
       "url": "https://www.moneydj.com/kmdj/news/newsviewer.aspx?a=0aee675c-8440-47bd-b740-9ecd45d10add",
       "pestel_factor": "technological",
       "source": "MoneyDJ",
-      "notes": "摺疊手機與OLED TDDI出貨"
+      "notes": "摺疊手機與OLED TDDI出貨",
+      "title_en": "Novatek OLED TDDI Adopted in More New Phones; Full-Year Shipments Estimated Over 10M Units"
     },
     {
       "date": "2025-05-07",
@@ -63,7 +69,8 @@
       "url": "https://news.cnyes.com/news/id/5965054",
       "pestel_factor": "economic",
       "source": "鉅亨網",
-      "notes": "匯率與關稅觀察；產品線展望"
+      "notes": "匯率與關稅觀察；產品線展望",
+      "title_en": "Novatek Earnings Call: Q2 Revenue Seen Flat; OLED TDDI to See Broader Model Adoption"
     },
     {
       "date": "2025-05-04",
@@ -72,7 +79,8 @@
       "url": "https://news.cnyes.com/news/id/5958533",
       "pestel_factor": "technological",
       "source": "鉅亨網",
-      "notes": "產業消息；公司稱按計畫量產"
+      "notes": "產業消息；公司稱按計畫量產",
+      "title_en": "Novatek Advances in OLED: Reports of OLED TDDI Entering New Apple Models"
     },
     {
       "date": "2025-08-06",
@@ -81,7 +89,8 @@
       "url": "https://money.udn.com/money/story/5612/8921933",
       "pestel_factor": "economic",
       "source": "經濟日報",
-      "notes": "關稅與補貼退潮影響需求"
+      "notes": "關稅與補貼退潮影響需求",
+      "title_en": "Novatek Signals Muted Peak Season at Earnings Call; Projects Further QoQ Revenue Decline"
     },
     {
       "date": "2026-11-07",
@@ -90,7 +99,8 @@
       "url": "https://www.ctee.com.tw/news/20261107700151-439901",
       "pestel_factor": "economic",
       "source": "工商時報",
-      "notes": "消費性電子庫存與成本壓力"
+      "notes": "消費性電子庫存與成本壓力",
+      "title_en": "Softening Demand: Novatek Enters Q4 Correction and Flags AI Infrastructure Crowding Out Memory"
     },
     {
       "date": "2026-03-10",
@@ -99,7 +109,8 @@
       "url": "https://www.realtek.com/Article/NewsDetail?app_id=18&id=4772",
       "pestel_factor": "technological",
       "source": "瑞昱官網",
-      "notes": "公開展會新聞"
+      "notes": "公開展會新聞",
+      "title_en": "Realtek Showcases AIoT and Wireless Connectivity at AWE, Including Wi-Fi 7 and AI Camera SoCs"
     },
     {
       "date": "2025-10-30",
@@ -108,7 +119,8 @@
       "url": "https://www.ttv.com.tw/finance/view/10202530094592AF5020511C465F9F9E138E03B0ED8B6E8D/587",
       "pestel_factor": "technological",
       "source": "台視財經／MoneyDJ",
-      "notes": "無線標準世代演進"
+      "notes": "無線標準世代演進",
+      "title_en": "Realtek: Wi-Fi 7 Penetration to Double Again Next Year; Preparing Wi-Fi 8 Testing"
     },
     {
       "date": "2026-09-10",
@@ -117,7 +129,8 @@
       "url": "https://www.realtek.com/Article/NewsDetail?app_id=18&id=4826&lang=zh-CN",
       "pestel_factor": "technological",
       "source": "瑞昱官網",
-      "notes": "邊緣AI與串流平台"
+      "notes": "邊緣AI與串流平台",
+      "title_en": "Realtek Showcases AI Home Entertainment and High-Speed Networking Solutions at IBC2026"
     },
     {
       "date": "2026-10-29",
@@ -126,7 +139,8 @@
       "url": "https://news.cnyes.com/news/id/6612024",
       "pestel_factor": "economic",
       "source": "鉅亨網",
-      "notes": "營運展望與產品組合"
+      "notes": "營運展望與產品組合",
+      "title_en": "Realtek Earnings Call: Resilient Q4; Wi-Fi 8 to Ramp in 2H Next Year with Rising HPC and Edge-AI Mix"
     },
     {
       "date": "2026-09-07",
@@ -135,7 +149,8 @@
       "url": "https://www.cna.com.tw/news/afe/202609070127.aspx",
       "pestel_factor": "technological",
       "source": "中央社",
-      "notes": "董事長公開談話；產能資源排擠"
+      "notes": "董事長公開談話；產能資源排擠",
+      "title_en": "Realtek Developing Wi-Fi 9 Technology; Moving Into ASICs Deemed Imperative"
     },
     {
       "date": "2025-01-06",
@@ -144,7 +159,8 @@
       "url": "https://www.asmedia.com.tw/zh-Hant/news-main/A71Zg5fGr4Hr6Iz1.html",
       "pestel_factor": "technological",
       "source": "祥碩官網",
-      "notes": "公開新聞稿"
+      "notes": "公開新聞稿",
+      "title_en": "ASMedia at CES 2025: USB4, Thunderbolt 4 and PCIe Gen4 Switch Empowering AI"
     },
     {
       "date": "2025-01-06",
@@ -153,7 +169,8 @@
       "url": "https://news.cnyes.com/news/id/5827077",
       "pestel_factor": "technological",
       "source": "鉅亨網",
-      "notes": "高速介面與伺服器應用"
+      "notes": "高速介面與伺服器應用",
+      "title_en": "ASMedia Launches Multiple New Products at CES 2025; PCIe Gen4 Switch Targets Server Demand"
     },
     {
       "date": "2026-01-05",
@@ -162,7 +179,8 @@
       "url": "https://www.asmedia.com.tw/zh-Hant/news-main/260105.html",
       "pestel_factor": "technological",
       "source": "祥碩官網",
-      "notes": "邊緣AI與eGPU擴充"
+      "notes": "邊緣AI與eGPU擴充",
+      "title_en": "ASMedia at CES 2026: Showcasing PCIe Switch for Edge AI Computing and Massive Data Access"
     },
     {
       "date": "2026-06-05",
@@ -171,7 +189,8 @@
       "url": "https://www.asmedia.com.tw/zh-Hant/news-main/260605.html",
       "pestel_factor": "technological",
       "source": "祥碩官網",
-      "notes": "獎項與PCIe Gen5／USB4 PHY"
+      "notes": "獎項與PCIe Gen5／USB4 PHY",
+      "title_en": "ASMedia Wins Computex 2026 Best Choice; Exhibits Edge-AI Switch Chip and 12nm PHY"
     },
     {
       "date": "2026-06-04",
@@ -180,7 +199,8 @@
       "url": "https://www.ctee.com.tw/news/20260604700159-439901",
       "pestel_factor": "technological",
       "source": "工商時報",
-      "notes": "展會報導與產品規格"
+      "notes": "展會報導與產品規格",
+      "title_en": "ASMedia Showcases High-Speed Transfer Tech at COMPUTEX; ASM58080 Supports Multi-GPU Expansion"
     }
   ]
 }
