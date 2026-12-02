@@ -1,0 +1,3739 @@
+{
+  "meta": {
+    "stock_id": "3034",
+    "name_zh": "聯詠",
+    "statement": "consolidated",
+    "dataset": "TaiwanStockCashFlowsStatement",
+    "source": "FinMind",
+    "source_url": "https://api.finmindtrade.com/api/v4/data",
+    "unit_note": "value 為新台幣元；已將年初累計換算為單季。",
+    "ytd_converted": true,
+    "quarters_requested": 20,
+    "quarters_available": 20,
+    "date_min": "2021-12-31",
+    "date_max": "2026-09-30",
+    "fetched_at": "2026-12-02T09:40:38"
+  },
+  "rows": [
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": 2967383000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 51993000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "AmountDueToRelatedParties",
+      "value": 440595000.0,
+      "origin_name": "應付帳款-關係人增加(減少)",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 0.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": 17338617000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": 17338617000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 20264868000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -1284052000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": -1642573000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 20235091000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 232440000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": 374000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 13590735000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 2773000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -40354000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": -1909469000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 20264868000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 13590735000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -3372000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -218771000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": 3512743000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -11788000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2021-12-31",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": 73710000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": -2632468000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 48929000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "AmountDueToRelatedParties",
+      "value": -185273000.0,
+      "origin_name": "應付帳款-關係人增加(減少)",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 60129207000.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": 67814659000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": 7685452000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 8935152000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -13633000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": -1251729000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 8892083000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 0.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 251117000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": 15662000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 13765500000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 1528000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -47407000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": -2150010000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 8935152000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 13765500000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -1528000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -309331000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": -354177000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -12105000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-03-31",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": 587883000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": -1675229000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 43286000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "AmountDueToRelatedParties",
+      "value": 209526000.0,
+      "origin_name": "應付帳款-關係人增加(減少)",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 0.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": 2447327000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": 2447327000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 2112336000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": 572704000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": -240611000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 9809975000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 0.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 265221000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": 2898000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 10496187000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 1529000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -96891000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": -2500136000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 2112336000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 10496187000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -1529000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -97832000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": 2517499000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -12389000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-06-30",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": 477345000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": -4093347000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 47235000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "AmountDueToRelatedParties",
+      "value": -3176214000.0,
+      "origin_name": "應付帳款-關係人增加(減少)",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 0.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": -30662524000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": -30662524000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 2511698000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -31352336000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": -1838732000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 7324398000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 266604000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": 16846000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 5265756000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 1368000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -144817000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": 1656589000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 2511698000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 5265756000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -1368000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -64697000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": 7436476000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -12627000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-09-30",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": 879426000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": 2537407000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 49800000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "AmountDueToRelatedParties",
+      "value": -165112000.0,
+      "origin_name": "應付帳款-關係人增加(減少)",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 0.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": 9571431000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": 9571431000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 9131565000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -13896000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": 464231000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 8961055000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 260448000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": -10469000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 4983748000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 1264000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -225302000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": 5151101000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 9131565000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 4983748000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -1264000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -367114000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": -1792800000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -12632000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2022-12-31",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": -220074000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": 409059000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 47893000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "AmountDueToRelatedParties",
+      "value": 1713576000.0,
+      "origin_name": "應付帳款-關係人增加(減少)",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 49170893000.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": 56994035000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": 7823142000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 7516021000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": 415285000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": -106998000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 7252779000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 555456000.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 277468000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": -1166000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 5862629000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 1629000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -276546000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": 1437441000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 7516021000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 5862629000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -1629000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -407674000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": -1182905000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -12691000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-03-31",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": -180523000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": 1095224000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 46778000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "AmountDueToRelatedParties",
+      "value": 1258489000.0,
+      "origin_name": "應付帳款-關係人增加(減少)",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 0.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": 6443000000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": 6443000000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 6062159000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -15191000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": 403076000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 7559586000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 516786000.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 298410000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": -7044000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 8271700000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 1481000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -335735000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": 75412000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 6062159000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 8271700000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -1481000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -150369000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": -3609674000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -13710000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-06-30",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": 283274000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": 1226720000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 47823000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "AmountDueToRelatedParties",
+      "value": -920177000.0,
+      "origin_name": "應付帳款-關係人增加(減少)",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 0.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": -17853829000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": -17853829000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 7159827000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -22530427000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": -2504551000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 10639571000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": -1072242000.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 286814000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": 21322000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 7766688000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 1504000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -280880000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": 1400912000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 7159827000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 7766688000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -1504000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -113992000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": -54597000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -13999000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-09-30",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": 655796000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": 153162000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 51760000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 0.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": 8306262000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": 8306262000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 9243002000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -1421866000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": 506524000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 8949554000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 0.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 282669000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": -21398000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 6330025000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 1725000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -346882000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": 564008000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 9243002000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 6330025000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -1725000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -135828000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": 3677165000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -14624000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2023-12-31",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": -946356000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": -570448000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 52071000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 53889468000.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": 57323668000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": 3434200000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 4366612000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -1347000000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": 395894000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 4065226000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 584844000.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 285179000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": 18694000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 5900468000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 1950000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -331124000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": -551451000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 4366612000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 5900468000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -1950000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -33826000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": -95461000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -14514000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-03-31",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": 461509000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": 3700455000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 45723000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 0.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": 4979044000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": 4979044000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 5089456000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -16459000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": -101742000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 5341678000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 69324000.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 280127000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": 7789000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 6124124000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 1807000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -372808000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": -307636000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 5089456000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 6124124000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -1807000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -89683000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": -1569813000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -14652000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-06-30",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": 55396000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": -2441126000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 43727000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 0.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": -20305453000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": -20305453000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": -402745000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -19489934000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": -414963000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 2105994000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 68870000.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 276401000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": 2189000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 6410459000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 2242000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -303390000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": 47952000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": -402745000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 6410459000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -2242000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -412396000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": -2078838000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -15325000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-09-30",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": -330552000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": 377441000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 45672000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 0.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": 6773551000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": 6773551000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 7598966000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -102931000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": -728130000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 7340514000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 69518000.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 285038000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": 5646000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 5691266000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 2175000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -297172000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": 661157000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 7598966000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 5691266000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -2175000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -638689000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": 405111000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -15532000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2024-12-31",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": 480824000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": 594760000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 43539000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 48770810000.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": 53230202000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": 4459392000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 5575882000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -951822000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": -178493000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 5333046000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 70230000.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 277978000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": 13825000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 6140613000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 2309000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -274549000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": -896852000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 5575882000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 6140613000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -2309000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -147366000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": -102199000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -15659000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-03-31",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": 44236000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": -1394670000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 41935000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 0.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": 1489271000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": 1489271000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 1740036000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -18324000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": -139043000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 2448703000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 68449000.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 279377000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": -93398000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 4602309000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 2314000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -312727000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": 419736000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 1740036000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 4602309000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -2314000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -113498000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": 468767000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -16010000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-06-30",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": -1534813000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": 1353431000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 52498000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 0.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": -15062868000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": -15062868000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 3123420000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -17750567000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": -470434000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 5350265000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 69154000.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 282924000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": 34713000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 4375134000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 2451000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -221825000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": -22887000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 3123420000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 4375134000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -2451000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -494051000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": -661030000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -17306000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-09-30",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": 460029000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": -1835736000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 55075000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 0.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": 2762290000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": 2762290000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 3189406000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -20330000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": -443909000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 3062131000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 68652000.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 302558000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": 37123000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 4415471000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 2418000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -219219000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": 560364000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 3189406000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 4415471000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -2418000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -348643000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": -530996000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -17912000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2025-12-31",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": 483768000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": 1488397000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 55892000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 42418895000.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": 48919537000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": 6500642000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 6877960000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -21553000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": -374899000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 6699951000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 67724000.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 305368000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": 19134000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 4389348000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 2523000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -228482000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": -2210413000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 6877960000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 4389348000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -2523000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -410207000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": 3175130000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -19030000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-03-31",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": 318988000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": 2402180000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 55167000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 0.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": 5070292000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": 5070292000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 4948275000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -22016000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": 138533000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 5112224000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 61655000.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 305453000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": 5500000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 7781750000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 2210000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -239901000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": -2459092000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 4948275000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 7781750000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -2210000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -137630000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": -2472462000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -19806000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-06-30",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": -897094000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "AccountsPayable",
+      "value": 1829336000.0,
+      "origin_name": "應付帳款",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "AmortizationExpense",
+      "value": 59496000.0,
+      "origin_name": "攤銷費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "CashBalancesBeginningOfPeriod",
+      "value": 0.0,
+      "origin_name": "期初現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "CashBalancesEndOfPeriod",
+      "value": -13433587000.0,
+      "origin_name": "期末現金及約當現金餘額",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "CashBalancesIncrease",
+      "value": -13433587000.0,
+      "origin_name": "本期現金及約當現金增加（減少）數",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "CashFlowsFromOperatingActivities",
+      "value": 1102934000.0,
+      "origin_name": "營業活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "CashFlowsProvidedFromFinancingActivities",
+      "value": -14018844000.0,
+      "origin_name": "籌資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "CashProvidedByInvestingActivities",
+      "value": -527849000.0,
+      "origin_name": "投資活動之淨現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "CashReceivedThroughOperations",
+      "value": 2885222000.0,
+      "origin_name": "營運產生之現金流入（流出）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "DecreaseInDepositDeposit",
+      "value": 68694000.0,
+      "origin_name": "存出保證金減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "Depreciation",
+      "value": 300197000.0,
+      "origin_name": "折舊費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "EffectOfExchangeRateChangesOnCashAndCashEquivalents",
+      "value": 10172000.0,
+      "origin_name": "匯率變動對現金及約當現金之影響",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "IncomeBeforeIncomeTaxFromContinuingOperations",
+      "value": 7364311000.0,
+      "origin_name": "繼續營業單位稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "InterestExpense",
+      "value": 2234000.0,
+      "origin_name": "利息費用",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "InterestIncome",
+      "value": -252653000.0,
+      "origin_name": "利息收入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "InventoryIncrease",
+      "value": -4744330000.0,
+      "origin_name": "存貨（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "NetCashInflowFromOperatingActivities",
+      "value": 1102934000.0,
+      "origin_name": "營業活動之淨現金流入",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "NetIncomeBeforeTax",
+      "value": 7364311000.0,
+      "origin_name": "本期稅前淨利（淨損）",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "PayTheInterest",
+      "value": -2234000.0,
+      "origin_name": "支付之利息",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "PropertyAndPlantAndEquipment",
+      "value": -381993000.0,
+      "origin_name": "取得不動產、廠房及設備",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "ReceivableIncrease",
+      "value": -2327835000.0,
+      "origin_name": "應收帳款（增加）減少",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "RentalPrincipalRepayments",
+      "value": -20846000.0,
+      "origin_name": "租賃本金償還",
+      "value_basis": "single_quarter_from_ytd"
+    },
+    {
+      "date": "2026-09-30",
+      "stock_id": "3034",
+      "type": "TotalIncomeLossItems",
+      "value": 148390000.0,
+      "origin_name": "收益費損項目合計",
+      "value_basis": "single_quarter_from_ytd"
+    }
+  ]
+}

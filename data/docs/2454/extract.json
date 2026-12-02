@@ -1,0 +1,89 @@
+{
+  "company_code": "2454",
+  "extracted_at": "2026-12-02",
+  "items": [
+    {
+      "category": "operations",
+      "summary_zh": "聯發科以研發製造銷售多媒體、通訊、消費性與特殊應用積體電路為主，並提供相關軟硬體設計與技術服務；產品線涵蓋行動通訊、Wi-Fi、智慧電視、平板／Chromebook、AIoT、智慧家庭、藍牙、PON、客製化 ASIC、電源管理與車用晶片。",
+      "summary_en": "MediaTek designs and sells multimedia, communications, consumer and specialty ICs, plus related design and technical services. Its lineup spans mobile, Wi-Fi, smart TV, tablet/Chromebook, AIoT, smart home, Bluetooth, PON, custom ASIC, power-management and automotive chips.",
+      "source_file": "annual_2025.pdf",
+      "source_page": 65,
+      "note": ""
+    },
+    {
+      "category": "operations",
+      "summary_zh": "民國114年外銷約占營收94.26%、內銷5.74%；主要終端應用包含手機、平板、數位電視、智慧家電、穿戴與物聯網裝置。",
+      "summary_en": "In 2025 (ROC year 114), exports were about 94.26% of sales and domestic sales 5.74%. End markets include phones, tablets, digital TVs, smart appliances, wearables and IoT devices.",
+      "source_file": "annual_2025.pdf",
+      "source_page": 69,
+      "note": ""
+    },
+    {
+      "category": "industry",
+      "summary_zh": "台灣IC產業鏈分為上游設計、中游晶圓製造與下游封測；聯發科屬知識密集的IC設計上游。生成式AI推升終端對高效能低功耗的需求，5G／衛星通訊與Wi-Fi升級亦帶動連網與客製化ASIC需求。",
+      "summary_en": "Taiwan’s IC chain runs from design (upstream) to foundry and packaging/testing. MediaTek sits in knowledge-intensive IC design. Generative AI lifts demand for high-performance, low-power devices, while 5G/satellite and Wi-Fi upgrades drive connectivity and custom ASIC demand.",
+      "source_file": "annual_2025.pdf",
+      "source_page": 66,
+      "note": ""
+    },
+    {
+      "category": "industry",
+      "summary_zh": "資料中心與AI加速推升高速傳輸、交換與客製化晶片需求；車用則受智慧座艙、ADAS與車聯網帶動，對效能、功耗與可靠度要求提高。",
+      "summary_en": "Data-center and AI acceleration raise demand for high-speed interconnects and custom silicon. Automotive demand is driven by smart cockpits, ADAS and V2X, with rising needs for performance, power efficiency and reliability.",
+      "source_file": "annual_2025.pdf",
+      "source_page": 67,
+      "note": ""
+    },
+    {
+      "category": "segments",
+      "summary_zh": "民國114年度營業比重：晶片98.22%、其他（技術服務與授權等）1.78%。年報未再細拆各產品線營收占比。",
+      "summary_en": "For 2025, chips were 98.22% of revenue and other items (including technical services and licensing) 1.78%. The annual report does not further split revenue by product line.",
+      "source_file": "annual_2025.pdf",
+      "source_page": 65,
+      "note": "公司原始分類僅「晶片／其他」，無法直接對應細項 AI 產品占比。"
+    },
+    {
+      "category": "strategy",
+      "summary_zh": "短期聚焦先進製程與高整合方案、強化客戶量產與供應鏈；長期參與國際標準、維持產品領先並培養國際人才。計劃開發項目含新一代行動／Wi-Fi／電視／AIoT／10G-PON／企業級AI加速器ASIC與車用晶片。",
+      "summary_en": "Near-term plans emphasize advanced nodes, highly integrated solutions, customer ramp support and supply-chain partnership. Longer term: standards participation, product leadership and talent. Planned products include next-gen mobile, Wi-Fi, TV, AIoT, 10G-PON, enterprise AI-accelerator ASICs and automotive chips.",
+      "source_file": "annual_2025.pdf",
+      "source_page": 69,
+      "note": ""
+    },
+    {
+      "category": "strategy",
+      "summary_zh": "致股東報告書指出AI資料中心與邊緣AI並進：旗艦天璣整合GPU／NPU與Agentic AI；與NVIDIA合作GB10；拓展雲端客製化ASIC與車用C-X1／DENSO合作。",
+      "summary_en": "The shareholder letter stresses AI at edge and cloud: flagship Dimensity SoCs with GPU/NPU and Agentic AI; GB10 collaboration with NVIDIA; custom cloud ASICs; and automotive C-X1 plus DENSO partnership.",
+      "source_file": "annual_2025.pdf",
+      "source_page": 5,
+      "note": ""
+    },
+    {
+      "category": "strategy",
+      "summary_zh": "法說會簡報以季營收與全年成長為主（例如2025全年營收年增約12.3%）；質性策略細節仍以年報為主。",
+      "summary_en": "Investor decks mainly present quarterly and full-year revenue (e.g., about 12.3% YoY growth for 2025). Qualitative strategy detail remains clearer in the annual report.",
+      "source_file": "ir_2025q4.pdf",
+      "source_page": 3,
+      "note": "法說會頁面多為圖表，可讀文字有限。"
+    }
+  ],
+  "segments_candidates": [
+    {
+      "period": "2025",
+      "source_category": "晶片",
+      "revenue_share_pct": 98.22,
+      "source_file": "annual_2025.pdf",
+      "source_page": 65
+    },
+    {
+      "period": "2025",
+      "source_category": "其他（技術服務收入及授權收入等）",
+      "revenue_share_pct": 1.78,
+      "source_file": "annual_2025.pdf",
+      "source_page": 65
+    }
+  ],
+  "unreadable_pages": [
+    {"source_file": "annual_2025.pdf", "note": "文字快取標示約4頁文字過短或空白，可能為圖表／掃描頁"}
+  ]
+}

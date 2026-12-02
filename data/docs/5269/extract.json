@@ -1,0 +1,87 @@
+{
+  "company_code": "5269",
+  "extracted_at": "2026-12-02",
+  "items": [
+    {
+      "category": "operations",
+      "summary_zh": "祥碩主要業務為高速Switch IC、PCIe橋接IC與USB控制IC之設計開發、銷售與技術服務；另可經營電子材料批發、產品設計、資訊軟體與國際貿易等登記業務。",
+      "summary_en": "ASMedia’s core business is designing, selling and supporting high-speed Switch ICs, PCIe bridge ICs and USB controller ICs, with registered scopes also covering electronic-materials wholesale, product design, software and international trade.",
+      "source_file": "annual_2025.pdf",
+      "source_page": 80,
+      "note": ""
+    },
+    {
+      "category": "industry",
+      "summary_zh": "產品聚焦PC與裝置端高速介面控制，並新增車用監控產品線，顯示高速傳輸介面與車用監控為主要產業延伸方向。",
+      "summary_en": "Products center on high-speed interface control for PCs and devices, with a newer automotive monitoring line, pointing to high-speed I/O and auto monitoring as expansion areas.",
+      "source_file": "annual_2025.pdf",
+      "source_page": 80,
+      "note": "產業敘述與產品比重表同頁，細節相對精簡。"
+    },
+    {
+      "category": "segments",
+      "summary_zh": "民國114年度主要產品營業比重：高速介面控制晶片78.81%、裝置端高速控制晶片10.81%、車用監控產品10.38%。相較113年高速介面占比由84.37%下降，車用監控為新增類別。",
+      "summary_en": "2025 revenue mix: high-speed interface controller ICs 78.81%, device-side high-speed controller ICs 10.81%, automotive monitoring products 10.38%. Versus 2024, high-speed interface share fell from 84.37% as automotive monitoring became a new category.",
+      "source_file": "annual_2025.pdf",
+      "source_page": 80,
+      "note": ""
+    },
+    {
+      "category": "strategy",
+      "summary_zh": "營收結構顯示公司正從幾乎全數高速介面，擴大至裝置端控制與車用監控，產品組合多元化。",
+      "summary_en": "The revenue mix shows diversification beyond nearly pure high-speed interface ICs into device-side controllers and automotive monitoring.",
+      "source_file": "annual_2025.pdf",
+      "source_page": 80,
+      "note": ""
+    },
+    {
+      "category": "strategy",
+      "summary_zh": "法說會簡報以營收與毛利率趨勢為主（例如2025Q1營收與毛利率圖）；質性AI策略揭露有限。",
+      "summary_en": "Investor decks mainly show revenue and gross-margin trends (e.g., 2025Q1 charts). Qualitative AI-strategy disclosure is limited.",
+      "source_file": "ir_2025q1.pdf",
+      "source_page": 3,
+      "note": "簡報偏財務圖表。"
+    }
+  ],
+  "segments_candidates": [
+    {
+      "period": "2024",
+      "source_category": "高速介面控制晶片",
+      "revenue_share_pct": 84.37,
+      "source_file": "annual_2025.pdf",
+      "source_page": 80
+    },
+    {
+      "period": "2024",
+      "source_category": "裝置端高速控制晶片",
+      "revenue_share_pct": 15.63,
+      "source_file": "annual_2025.pdf",
+      "source_page": 80
+    },
+    {
+      "period": "2025",
+      "source_category": "高速介面控制晶片",
+      "revenue_share_pct": 78.81,
+      "source_file": "annual_2025.pdf",
+      "source_page": 80
+    },
+    {
+      "period": "2025",
+      "source_category": "裝置端高速控制晶片",
+      "revenue_share_pct": 10.81,
+      "source_file": "annual_2025.pdf",
+      "source_page": 80
+    },
+    {
+      "period": "2025",
+      "source_category": "車用監控產品",
+      "revenue_share_pct": 10.38,
+      "source_file": "annual_2025.pdf",
+      "source_page": 80
+    }
+  ],
+  "unreadable_pages": [
+    {"source_file": "annual_2025.pdf", "note": "約2頁文字過短"},
+    {"source_file": "ir_*.pdf", "note": "部分頁文字過短，可能為圖表頁"}
+  ]
+}

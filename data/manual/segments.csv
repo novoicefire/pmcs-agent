@@ -1,0 +1,13 @@
+company_code,company,period,source_category,revenue_share_pct,ai_related,reason,source_file,source_page,collected_date
+2454,聯發科,2025,晶片,98.22,undetermined,年報僅揭露晶片／其他兩類，未細分行動／AIoT／ASIC／車用等，無法判斷AI相關占比,annual_2025.pdf,65,2026-12-02
+2454,聯發科,2025,其他（技術服務收入及授權收入等）,1.78,undetermined,其他收入未說明是否含AI相關授權或服務，無法判斷,annual_2025.pdf,65,2026-12-02
+3034,聯詠,2025,平面顯示器驅動晶片,62.87,undetermined,驅動晶片同時涵蓋一般顯示與可能具AI畫質功能之產品，年報未拆分，無法判斷,annual_2025.pdf,81,2026-12-02
+3034,聯詠,2025,SoC 晶片,36.47,undetermined,SoC含電視／監視器控制與邊緣AI等，揭露未拆AI與非AI，無法判斷,annual_2025.pdf,81,2026-12-02
+3034,聯詠,2025,其他,0.66,undetermined,其他類別內容未細分，無法判斷,annual_2025.pdf,81,2026-12-02
+2379,瑞昱,2025,積體電路產品,99.76,undetermined,幾乎全部列為積體電路產品，未拆網通／AI攝影機等細項，無法判斷,annual_2025.pdf,76,2026-12-02
+2379,瑞昱,2025,其他,0.24,undetermined,其他類別未說明內容，無法判斷,annual_2025.pdf,76,2026-12-02
+5269,祥碩,2024,高速介面控制晶片,84.37,undetermined,高速介面控制晶片未說明是否以AI為主要訴求，無法判斷,annual_2025.pdf,80,2026-12-02
+5269,祥碩,2024,裝置端高速控制晶片,15.63,undetermined,裝置端高速控制未揭露AI相關性，無法判斷,annual_2025.pdf,80,2026-12-02
+5269,祥碩,2025,高速介面控制晶片,78.81,undetermined,高速介面控制晶片未說明是否以AI為主要訴求，無法判斷,annual_2025.pdf,80,2026-12-02
+5269,祥碩,2025,裝置端高速控制晶片,10.81,undetermined,裝置端高速控制未揭露AI相關性，無法判斷,annual_2025.pdf,80,2026-12-02
+5269,祥碩,2025,車用監控產品,10.38,undetermined,車用監控未說明是否搭載GPU／NPU或以AI為主要訴求，無法判斷,annual_2025.pdf,80,2026-12-02

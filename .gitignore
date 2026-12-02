@@ -1,0 +1,29 @@
+# ---- 機密 Secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- PRD 含學生姓名，只交 Moodle（PRD D32）| PRDs contain student names; Moodle only ----
+PRD.md
+PRD_EN.md
+PRD_*.md
+PRD_*.txt
+PRD_*.docx
+
+# ---- 年報、法說會 PDF 不上傳 | No annual-report or investor-deck PDFs ----
+*.pdf
+*.PDF
+
+# ---- PDF 文字快取（本機摘錄用）| Local PDF text cache ----
+data/docs/**/_text_cache/
+
+# ---- Python ----
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ---- 系統與 Office 暫存檔 | OS and Office temp files ----
+.DS_Store
+Thumbs.db
+~$*

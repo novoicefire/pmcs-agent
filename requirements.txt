@@ -1,0 +1,8 @@
+# 允許安裝的 Python 套件（固定版本）。AI 代理不得安裝清單以外的套件（PRD 8.1 S2）。
+# Allowed Python packages (pinned). The AI agent may not install anything else (PRD 8.1 S2).
+# 需要 Python 3.12 或以上 | Requires Python 3.12 or later
+requests==2.34.2
+pandas==3.1.2
+python-dotenv==1.2.4
+pypdf==6.4.0
+cryptography==46.0.3

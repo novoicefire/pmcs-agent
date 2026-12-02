@@ -1,0 +1,371 @@
+{
+  "generated_at": "2026-12-02",
+  "jobs": [
+    {
+      "company_code": "2454",
+      "company": "聯發科",
+      "job_title": "Product Marketing Manager",
+      "type": "PM",
+      "location": "新竹縣竹北市",
+      "experience_years": "8年以上",
+      "skills": {
+        "zh": ["OEM/ODM溝通", "市場策略", "Design-win", "競爭分析", "Wi-Fi"],
+        "en": ["OEM/ODM communication", "market strategy", "design-win", "competitive analysis", "Wi-Fi"]
+      },
+      "ai_related": false,
+      "ai_reason": {
+        "zh": "技能著重 Wi-Fi 與 Design-win，未以 AI 產品為主要訴求。",
+        "en": "Skills focus on Wi-Fi and design-win, not AI products as the main pitch."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/8obfb",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "2454",
+      "company": "聯發科",
+      "job_title": "技術產品經理(約聘)",
+      "type": "PM",
+      "location": "新竹市",
+      "experience_years": "不拘",
+      "skills": {
+        "zh": ["車用AI", "技術商業化", "跨部門溝通", "產品策略"],
+        "en": ["automotive AI", "technology commercialization", "cross-functional communication", "product strategy"]
+      },
+      "ai_related": true,
+      "ai_reason": {
+        "zh": "notes 明確提到車用 AI 與技術商業化。",
+        "en": "Notes explicitly mention automotive AI and technology commercialization."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/8ydyj",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "2454",
+      "company": "聯發科",
+      "job_title": "Wi-Fi/BT 市場產品經理",
+      "type": "PM",
+      "location": "新竹市",
+      "experience_years": "6年以上",
+      "skills": {
+        "zh": ["Wi-Fi/BT", "OEM/ODM溝通", "Design-win", "競爭分析"],
+        "en": ["Wi-Fi/BT", "OEM/ODM communication", "design-win", "competitive analysis"]
+      },
+      "ai_related": false,
+      "ai_reason": {
+        "zh": "技能指向 Wi-Fi／藍牙連線與 Design-win，非 AI 產品職缺。",
+        "en": "Skills point to Wi-Fi/Bluetooth connectivity and design-win, not AI product roles."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/8z6wb",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "2454",
+      "company": "聯發科",
+      "job_title": "Wi-Fi/BT Product Marketing Manager II",
+      "type": "PM",
+      "location": "新竹市",
+      "experience_years": "8年以上",
+      "skills": {
+        "zh": ["Wi-Fi/BT", "產品藍圖", "Design-win", "業務協作"],
+        "en": ["Wi-Fi/BT", "product roadmap", "design-win", "sales collaboration"]
+      },
+      "ai_related": false,
+      "ai_reason": {
+        "zh": "技能指向 Wi-Fi／藍牙產品行銷，未以 AI 為主要訴求。",
+        "en": "Skills point to Wi-Fi/Bluetooth product marketing, not AI as the main focus."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/91niv",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "2454",
+      "company": "聯發科",
+      "job_title": "Wi-Fi Product Marketing Manager",
+      "type": "PM",
+      "location": "新竹縣竹北市",
+      "experience_years": "8年以上",
+      "skills": {
+        "zh": ["Wi-Fi", "商業開發", "產品規劃", "英文簡報"],
+        "en": ["Wi-Fi", "business development", "product planning", "English presentation"]
+      },
+      "ai_related": false,
+      "ai_reason": {
+        "zh": "技能指向 Wi-Fi 產品規劃與商業開發，非 AI 產品職缺。",
+        "en": "Skills point to Wi-Fi product planning and business development, not AI roles."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/92lr7",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "2454",
+      "company": "聯發科",
+      "job_title": "Computing Platform Planner (Senior Product Manager)",
+      "type": "PM",
+      "location": "新竹市",
+      "experience_years": "5年以上",
+      "skills": {
+        "zh": ["AI/HPC架構", "產品規劃", "運算平台"],
+        "en": ["AI/HPC architecture", "product planning", "computing platform"]
+      },
+      "ai_related": true,
+      "ai_reason": {
+        "zh": "notes 明確提到 AI／HPC 架構與運算平台。",
+        "en": "Notes explicitly mention AI/HPC architecture and computing platforms."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/93gvi",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "3034",
+      "company": "聯詠",
+      "job_title": "行動裝置顯示產品開發專案經理(EPM/IPM)(M1)",
+      "type": "PjM",
+      "location": "新竹縣竹北市",
+      "experience_years": "3年以上",
+      "skills": {
+        "zh": ["顯示驅動IC", "專案時程", "風險管理", "跨部門協調"],
+        "en": ["display driver IC", "project schedule", "risk management", "cross-functional coordination"]
+      },
+      "ai_related": false,
+      "ai_reason": {
+        "zh": "技能指向顯示驅動 IC 專案管理，未提及 AI／GPU／NPU。",
+        "en": "Skills point to display driver IC project management; no AI/GPU/NPU."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/97duc",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "3034",
+      "company": "聯詠",
+      "job_title": "Technical Project Manager / TPM (M2)",
+      "type": "PjM",
+      "location": "新竹縣竹北市",
+      "experience_years": "3年以上",
+      "skills": {
+        "zh": ["Scrum", "JIRA", "TDDI系統整合", "專案管理"],
+        "en": ["Scrum", "JIRA", "TDDI system integration", "project management"]
+      },
+      "ai_related": false,
+      "ai_reason": {
+        "zh": "技能指向 TDDI 系統整合與專案管理工具，非 AI 產品職缺。",
+        "en": "Skills point to TDDI integration and project tools, not AI product roles."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/8pzma",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "3034",
+      "company": "聯詠",
+      "job_title": "行動裝置顯示產品行銷企劃經理(M1)",
+      "type": "PM",
+      "location": "新竹縣竹北市",
+      "experience_years": "3年以上",
+      "skills": {
+        "zh": ["顯示驅動IC", "市場分析", "產品定位", "Roadmap規劃"],
+        "en": ["display driver IC", "market analysis", "product positioning", "roadmap planning"]
+      },
+      "ai_related": false,
+      "ai_reason": {
+        "zh": "技能指向顯示驅動 IC 行銷與定位，未以 AI 為主要訴求。",
+        "en": "Skills point to display driver IC marketing and positioning, not AI."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/97du4",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "3034",
+      "company": "聯詠",
+      "job_title": "VISG產品技術經理",
+      "type": "PM",
+      "location": "新竹市",
+      "experience_years": "3年以上",
+      "skills": {
+        "zh": ["TV SoC/ASIC", "CoWoS/Chiplet", "技術行銷", "客戶溝通"],
+        "en": ["TV SoC/ASIC", "CoWoS/Chiplet", "technical marketing", "customer communication"]
+      },
+      "ai_related": null,
+      "ai_reason": {
+        "zh": "含 CoWoS／Chiplet，可能服務 AI 封裝，但職缺本身未標明以 AI 產品為主，標為無法判斷。",
+        "en": "CoWoS/Chiplet may serve AI packaging, but the role is not clearly AI-product focused; undetermined."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/397o2",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "3034",
+      "company": "聯詠",
+      "job_title": "高速介面產品專案工程師",
+      "type": "PjM",
+      "location": "新竹縣竹北市",
+      "experience_years": "5年以上",
+      "skills": {
+        "zh": ["USB4/PCIe/HDMI", "競品分析", "專案範疇規劃"],
+        "en": ["USB4/PCIe/HDMI", "competitive analysis", "project scope planning"]
+      },
+      "ai_related": false,
+      "ai_reason": {
+        "zh": "技能指向高速介面規格與專案範疇，非 AI 產品職缺。",
+        "en": "Skills point to high-speed interface specs and project scope, not AI roles."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/8crdb",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "3034",
+      "company": "聯詠",
+      "job_title": "車載產品行銷企劃工程師(A3)",
+      "type": "Other",
+      "location": "新竹縣竹北市",
+      "experience_years": "3年以上",
+      "skills": {
+        "zh": ["車用Driver IC", "產品規劃", "車載顯示", "客戶溝通"],
+        "en": ["automotive driver IC", "product planning", "automotive display", "customer communication"]
+      },
+      "ai_related": null,
+      "ai_reason": {
+        "zh": "車載顯示／Driver IC 可能間接相關，但 notes 未提 AI／ADAS，標為無法判斷。",
+        "en": "Automotive display/driver IC may be adjacent, but notes omit AI/ADAS; undetermined."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/5fxns",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "2379",
+      "company": "瑞昱",
+      "job_title": "DPU產品經理",
+      "type": "PM",
+      "location": "新竹市",
+      "experience_years": "5年以上",
+      "skills": {
+        "zh": ["Server/Smart NIC", "產品規劃", "市場調查", "跨部門協調"],
+        "en": ["Server/Smart NIC", "product planning", "market research", "cross-functional coordination"]
+      },
+      "ai_related": null,
+      "ai_reason": {
+        "zh": "Server／Smart NIC 常見於資料中心，可能支援 AI 基建，但未明寫 AI 產品，標為無法判斷。",
+        "en": "Server/Smart NIC often appears in data centers and may support AI infra, but AI is not explicit; undetermined."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/8negh",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "2379",
+      "company": "瑞昱",
+      "job_title": "WiFi IoT產品經理(歐美地區客戶)",
+      "type": "PM",
+      "location": "新竹市",
+      "experience_years": "8年以上",
+      "skills": {
+        "zh": ["Wi-Fi IoT", "MCU", "產品規劃", "英文溝通"],
+        "en": ["Wi-Fi IoT", "MCU", "product planning", "English communication"]
+      },
+      "ai_related": false,
+      "ai_reason": {
+        "zh": "技能指向 Wi-Fi IoT 與 MCU，非 AI 產品職缺。",
+        "en": "Skills point to Wi-Fi IoT and MCU, not AI product roles."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/7l5ci",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "2379",
+      "company": "瑞昱",
+      "job_title": "SoC整合專案副理/專案經理",
+      "type": "PjM",
+      "location": "新竹市",
+      "experience_years": "6年以上",
+      "skills": {
+        "zh": ["SoC整合", "Perl", "Verilog", "數位晶片開發"],
+        "en": ["SoC integration", "Perl", "Verilog", "digital chip development"]
+      },
+      "ai_related": null,
+      "ai_reason": {
+        "zh": "SoC／數位晶片開發範圍不明，notes 未提 AI，標為無法判斷。",
+        "en": "SoC/digital chip scope is unclear and notes omit AI; undetermined."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/7hop4",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "2379",
+      "company": "瑞昱",
+      "job_title": "Software Technical Project Manager",
+      "type": "PjM",
+      "location": "新竹市",
+      "experience_years": "6年以上",
+      "skills": {
+        "zh": ["車用軟體", "客戶溝通", "需求釐清", "專案時程"],
+        "en": ["automotive software", "customer communication", "requirements clarification", "project schedule"]
+      },
+      "ai_related": null,
+      "ai_reason": {
+        "zh": "車用軟體可能涉及 ADAS／AI，但 notes 未明寫，標為無法判斷。",
+        "en": "Automotive software may involve ADAS/AI, but notes are not explicit; undetermined."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/8x8u6",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "2379",
+      "company": "瑞昱",
+      "job_title": "SSD專案經理",
+      "type": "PjM",
+      "location": "新竹市",
+      "experience_years": "5年以上",
+      "skills": {
+        "zh": ["SSD開發", "SATA", "PCIe", "團隊領導"],
+        "en": ["SSD development", "SATA", "PCIe", "team leadership"]
+      },
+      "ai_related": false,
+      "ai_reason": {
+        "zh": "技能指向 SSD 儲存開發，未提及 AI／GPU／NPU。",
+        "en": "Skills point to SSD storage development; no AI/GPU/NPU."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/6xr59",
+      "collected_date": "2026-12-02"
+    },
+    {
+      "company_code": "2379",
+      "company": "瑞昱",
+      "job_title": "WiFi/BT專案經理",
+      "type": "PjM",
+      "location": "新竹市",
+      "experience_years": "5年以上",
+      "skills": {
+        "zh": ["Wi-Fi/BT", "產品規劃", "客戶專案", "英文溝通"],
+        "en": ["Wi-Fi/BT", "product planning", "customer projects", "English communication"]
+      },
+      "ai_related": false,
+      "ai_reason": {
+        "zh": "技能指向 Wi-Fi／藍牙客戶專案，非 AI 產品職缺。",
+        "en": "Skills point to Wi-Fi/Bluetooth customer projects, not AI roles."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/8safp",
+      "collected_date": "2026-12-02"
+    }
+  ],
+  "no_openings": [
+    {
+      "company_code": "5269",
+      "searched_date": "2026-12-02"
+    }
+  ]
+}

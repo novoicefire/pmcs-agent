@@ -1,0 +1,428 @@
+{
+  "generated_at": "2026-12-02",
+  "meta": {
+    "theme_zh": "AI 相關產品",
+    "theme_en": "AI-related products",
+    "focal": "2454",
+    "note_zh": "尚無 data/macro/news.csv 與總體經濟數列；相關面向標示資料不足。職缺分析待 jobs.csv 蒐集後另產 jobs.json。",
+    "note_en": "No news.csv or macro series yet; those facets are marked insufficient data. Job analysis awaits jobs.csv."
+  },
+  "pestel": [
+    {
+      "factor": "political",
+      "impact": "threat",
+      "tag": "document_fact",
+      "text": {
+        "zh": "聯發科年報指出全球供應鏈需因應國際貿易政策變動的不確定性，屬政治／貿易面向的營運風險。",
+        "en": "MediaTek’s annual report notes that the global supply chain must cope with uncertainty from shifting international trade policies, a political/trade risk."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 }
+      ]
+    },
+    {
+      "factor": "political",
+      "impact": "threat",
+      "tag": "document_fact",
+      "text": {
+        "zh": "聯詠致股東報告書提到地緣政治衝突延續與保護主義興起，使全球供應鏈面臨嚴峻挑戰。",
+        "en": "Novatek’s shareholder letter cites ongoing geopolitical conflict and rising protectionism as severe supply-chain challenges."
+      },
+      "evidence": [
+        { "file": "data/docs/3034/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 }
+      ]
+    },
+    {
+      "factor": "economic",
+      "impact": "opportunity",
+      "tag": "statement_fact",
+      "text": {
+        "zh": "截至2026-09-30，聯發科近四季（TTM）營收年增率為6.12%、毛利率46.24%（metrics.json），顯示在焦點公司層級仍有成長與獲利空間。",
+        "en": "As of 2026-09-30, MediaTek’s TTM revenue YoY was 6.12% and gross margin 46.24% (metrics.json), showing growth and profitability at the focal firm."
+      },
+      "evidence": [{ "file": "data/metrics.json", "company": "2454", "as_of": "2026-09-30" }]
+    },
+    {
+      "factor": "economic",
+      "impact": "threat",
+      "tag": "document_fact",
+      "text": {
+        "zh": "聯詠指出新台幣升值與原物料成本上漲，使其2025年毛利率與營業利益率較前一年下滑。",
+        "en": "Novatek notes TWD appreciation and rising material costs, which lowered 2025 gross and operating margins versus the prior year."
+      },
+      "evidence": [
+        { "file": "data/docs/3034/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 }
+      ]
+    },
+    {
+      "factor": "economic",
+      "impact": "opportunity",
+      "tag": "ai_inference",
+      "text": {
+        "zh": "同組中瑞昱TTM營收年增12.39%最高、祥碩營業利益率22.91%最高（metrics.json，截至2026-09-30），顯示網通與介面晶片族群亦有分化的經濟表現；惟缺少官方總體經濟數列，無法對照GDP或出口。",
+        "en": "Among peers, Realtek has the highest TTM revenue YoY (12.39%) and ASMedia the highest operating margin (22.91%) as of 2026-09-30 (metrics.json), showing divergent chip-segment outcomes; without official macro series, GDP/export comparison is unavailable."
+      },
+      "evidence": [{ "file": "data/metrics.json", "as_of": "2026-09-30" }]
+    },
+    {
+      "factor": "social",
+      "impact": "opportunity",
+      "tag": "document_fact",
+      "text": {
+        "zh": "聯發科文件指出生成式AI應用（文字／影像生成、翻譯摘要等）推升消費者對高效能、低延遲、低功耗終端的要求。",
+        "en": "MediaTek documents note that generative-AI uses (text/image generation, translation/summaries) raise consumer demand for high-performance, low-latency, low-power devices."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 66 }
+      ]
+    },
+    {
+      "factor": "social",
+      "impact": "opportunity",
+      "tag": "ai_inference",
+      "text": {
+        "zh": "資料不足：尚未建立 data/macro/news.csv，無法用產業新聞補強社會趨勢證據。",
+        "en": "Insufficient data: data/macro/news.csv is not yet available to support social-trend evidence from industry news."
+      },
+      "evidence": []
+    },
+    {
+      "factor": "technological",
+      "impact": "opportunity",
+      "tag": "document_fact",
+      "text": {
+        "zh": "聯發科布局邊緣與雲端AI：旗艦晶片整合GPU／NPU與Agentic AI，並拓展企業級AI加速器ASIC與資料中心客製化晶片。",
+        "en": "MediaTek pursues edge and cloud AI: flagship SoCs integrate GPU/NPU and Agentic AI, while expanding enterprise AI-accelerator ASICs and custom data-center silicon."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 }
+      ]
+    },
+    {
+      "factor": "technological",
+      "impact": "opportunity",
+      "tag": "document_fact",
+      "text": {
+        "zh": "聯詠SoC路線含邊緣AI推論與AI畫質／機器視覺晶片；瑞昱商品含物聯網AI無線攝影機單晶片，顯示同業亦朝邊緣AI延伸。",
+        "en": "Novatek’s SoC roadmap includes edge-AI inference and AI picture-quality/vision chips; Realtek lists IoT AI wireless-camera SoCs—peers are also extending into edge AI."
+      },
+      "evidence": [
+        { "file": "data/docs/3034/extract.json", "source_file": "annual_2025.pdf", "source_page": 82 },
+        { "file": "data/docs/2379/extract.json", "source_file": "annual_2025.pdf", "source_page": 76 }
+      ]
+    },
+    {
+      "factor": "environmental",
+      "impact": "opportunity",
+      "tag": "document_fact",
+      "text": {
+        "zh": "聯發科年報提到以架構調整、演算法優化與先進製程降低產品能耗，作為低碳產品創新方向。",
+        "en": "MediaTek’s annual report cites architecture changes, algorithm optimization and advanced process nodes to cut product energy use as a low-carbon product direction."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 42 }
+      ]
+    },
+    {
+      "factor": "environmental",
+      "impact": "threat",
+      "tag": "ai_inference",
+      "text": {
+        "zh": "資料不足：對手年報摘錄未提供可對照的碳排或能耗量化指標，無法比較同組環境績效。",
+        "en": "Insufficient data: peer extracts lack comparable emissions or energy metrics for environmental benchmarking."
+      },
+      "evidence": []
+    },
+    {
+      "factor": "legal",
+      "impact": "threat",
+      "tag": "ai_inference",
+      "text": {
+        "zh": "資料不足：本次摘錄未涵蓋出口管制、隱私或AI專法之具體法律事件；僅能 generically 認知半導體出口與合規為潛在風險，證據不足故不展開。",
+        "en": "Insufficient data: extracts do not cover concrete export-control, privacy or AI-law cases; semiconductor compliance is a potential risk but lacks evidence here."
+      },
+      "evidence": []
+    }
+  ],
+  "bmc": [
+    {
+      "block": "value_propositions",
+      "tag": "document_fact",
+      "text": {
+        "zh": "以高整合度系統單晶片與連網／多媒體／AI能力，提供從主流到旗艦的完整方案，並延伸客製化ASIC。",
+        "en": "Highly integrated SoCs with connectivity, multimedia and AI capabilities cover mainstream-to-flagship needs and extend into custom ASICs."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 65 }
+      ]
+    },
+    {
+      "block": "customer_segments",
+      "tag": "document_fact",
+      "text": {
+        "zh": "終端涵蓋手機、平板、電視、智慧家庭、物聯網、車用與資料中心／雲端服務供應商。",
+        "en": "End markets include phones, tablets, TVs, smart home, IoT, automotive and data-center/cloud providers."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 }
+      ]
+    },
+    {
+      "block": "channels",
+      "tag": "document_fact",
+      "text": {
+        "zh": "以外銷為主（民國114年約94.26%），透過全球品牌與系統客戶出貨。",
+        "en": "Sales are mainly export (about 94.26% in 2025), via global brand and system customers."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 69 }
+      ]
+    },
+    {
+      "block": "customer_relationships",
+      "tag": "document_fact",
+      "text": {
+        "zh": "強調與既有客戶長期合作、協助快速量產，並與國際級客戶及夥伴深化關係。",
+        "en": "Emphasizes long-term customer partnerships, rapid production ramps, and deeper ties with global customers and partners."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 69 }
+      ]
+    },
+    {
+      "block": "revenue_streams",
+      "tag": "document_fact",
+      "text": {
+        "zh": "營收幾乎全來自晶片銷售（98.22%），其餘為技術服務與授權等（1.78%）。",
+        "en": "Revenue is almost entirely chip sales (98.22%), with the rest from technical services and licensing (1.78%)."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 65 }
+      ]
+    },
+    {
+      "block": "key_resources",
+      "tag": "document_fact",
+      "text": {
+        "zh": "關鍵資源為IC設計人才、自有IP（連網、多媒體、AI、SerDes等）與先進製程設計能力。",
+        "en": "Key resources are IC-design talent, proprietary IP (connectivity, multimedia, AI, SerDes) and advanced-node design capability."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 68 }
+      ]
+    },
+    {
+      "block": "key_activities",
+      "tag": "document_fact",
+      "text": {
+        "zh": "核心活動是晶片研發設計、與晶圓／封測供應鏈協調量產，以及新產品與標準技術布局。",
+        "en": "Core activities are chip R&D/design, coordinating foundry/OSAT production, and roadmap/standards work."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 66 }
+      ]
+    },
+    {
+      "block": "key_partners",
+      "tag": "document_fact",
+      "text": {
+        "zh": "重要夥伴包含晶圓代工與封測供應鏈，以及如NVIDIA、DENSO等跨領域合作對象。",
+        "en": "Key partners include foundry and OSAT suppliers, plus cross-industry partners such as NVIDIA and DENSO."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 }
+      ]
+    },
+    {
+      "block": "cost_structure",
+      "tag": "document_fact",
+      "text": {
+        "zh": "研發費用占營收比重高（年報提及約25%），屬研發密集成本結構。",
+        "en": "R&D is a large share of revenue (about 25% noted in the annual report), a research-intensive cost structure."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 109 }
+      ]
+    }
+  ],
+  "five_forces": [
+    {
+      "force": "rivalry",
+      "intensity": "high",
+      "tag": "ai_inference",
+      "text": {
+        "zh": "同組四家皆為台灣IC設計，產品雖有差異（應用處理器／顯示驅動／網通／高速介面）但在AI與連網終端有重疊；競爭強度偏高。依據：產業定位來自年報摘錄，強度為推論。",
+        "en": "All four peers are Taiwanese IC designers; product foci differ (AP/display/networking/high-speed I/O) but overlap in AI/connectivity endpoints, so rivalry is high. Basis: positioning from extracts; intensity is inferred."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 65 },
+        { "file": "data/docs/3034/extract.json", "source_file": "annual_2025.pdf", "source_page": 81 }
+      ]
+    },
+    {
+      "force": "buyer_power",
+      "intensity": "high",
+      "tag": "document_fact",
+      "text": {
+        "zh": "聯詠指出品牌客戶採購轉趨審慎，且終端價格競爭使設計公司常面對降價壓力（聯發科亦提及市場降價壓力）。",
+        "en": "Novatek notes more cautious brand procurement; MediaTek also cites frequent price pressure as end markets stay competitive."
+      },
+      "evidence": [
+        { "file": "data/docs/3034/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 },
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 72 }
+      ]
+    },
+    {
+      "force": "supplier_power",
+      "intensity": "medium",
+      "tag": "document_fact",
+      "text": {
+        "zh": "IC設計仰賴晶圓代工與封測產能；聯發科強調需與上下游維持緊密合作以確保產能與交貨，顯示供應端具一定議價力。",
+        "en": "Fabless design depends on foundry/OSAT capacity; MediaTek stresses close upstream/downstream ties to secure capacity and delivery, implying meaningful supplier power."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 66 }
+      ]
+    },
+    {
+      "force": "threat_of_new_entrants",
+      "intensity": "low",
+      "tag": "ai_inference",
+      "text": {
+        "zh": "先進製程設計、IP累積與客戶認證門檻高，短期新進者威脅偏低；此為依產業特性推論，非財報直接數字。",
+        "en": "Advanced-node design, IP depth and customer qualification raise entry barriers, so near-term new-entrant threat looks low; this is industry inference, not a statement figure."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 66 }
+      ]
+    },
+    {
+      "force": "threat_of_substitutes",
+      "intensity": "medium",
+      "tag": "ai_inference",
+      "text": {
+        "zh": "客戶可能以競品SoC、客製化ASIC或平台轉移替代既有方案；替代威脅中等。資料不足細分各產品替代彈性。",
+        "en": "Customers may switch to rival SoCs, custom ASICs or platforms; substitution threat is medium. Insufficient data to quantify elasticity by product."
+      },
+      "evidence": []
+    }
+  ],
+  "competitors": [
+    {
+      "company_code": "2454",
+      "name_zh": "聯發科",
+      "name_en": "MediaTek",
+      "strength_zh": "產品線最廣且AI布局橫跨邊緣與雲端；TTM毛利率46.24%（截至2026-09-30，metrics.json）。",
+      "strength_en": "Broadest portfolio with AI across edge and cloud; TTM gross margin 46.24% as of 2026-09-30 (metrics.json).",
+      "weakness_zh": "同組相對構面分數中現金流與經營效率偏低（cash_flow 0、efficiency 5，metrics.json相對分）。",
+      "weakness_en": "Peer-relative dimension scores are weak on cash flow and efficiency (0 and 5 in metrics.json).",
+      "tag": "statement_fact",
+      "evidence": [{ "file": "data/metrics.json", "as_of": "2026-09-30" }]
+    },
+    {
+      "company_code": "3034",
+      "name_zh": "聯詠",
+      "name_en": "Novatek",
+      "strength_zh": "顯示驅動＋SoC雙引擎，TTM營業利益率20.3%高於聯發科與瑞昱（metrics.json，截至2026-09-30）。",
+      "strength_en": "Dual engine of display drivers and SoCs; TTM operating margin 20.3% exceeds MediaTek and Realtek as of 2026-09-30 (metrics.json).",
+      "weakness_zh": "TTM營收年增僅2.41%，同組成長性相對分最低（growth 0）。",
+      "weakness_en": "TTM revenue YoY is only 2.41%, the weakest peer-relative growth score (0).",
+      "tag": "statement_fact",
+      "evidence": [{ "file": "data/metrics.json", "as_of": "2026-09-30" }]
+    },
+    {
+      "company_code": "2379",
+      "name_zh": "瑞昱",
+      "name_en": "Realtek",
+      "strength_zh": "TTM營收年增12.39%為四家最高；毛利率48.03%（metrics.json，截至2026-09-30）。",
+      "strength_en": "Highest TTM revenue YoY among the four at 12.39%, with gross margin 48.03% as of 2026-09-30 (metrics.json).",
+      "weakness_zh": "負債比率67.3%最高，財務穩健與存貨天數的相對分皆為0。",
+      "weakness_en": "Highest debt ratio at 67.3%; peer-relative financial-strength and efficiency scores are both 0.",
+      "tag": "statement_fact",
+      "evidence": [{ "file": "data/metrics.json", "as_of": "2026-09-30" }]
+    },
+    {
+      "company_code": "5269",
+      "name_zh": "祥碩",
+      "name_en": "ASMedia",
+      "strength_zh": "獲利與財務穩健突出：TTM毛利率50.98%、營業利益率22.91%、負債比率僅8.74%，多項構面相對分滿分。",
+      "strength_en": "Standout profitability and balance-sheet strength: TTM gross margin 50.98%, operating margin 22.91%, debt ratio only 8.74%, with several peer-relative scores at 100.",
+      "weakness_zh": "營收規模遠小於另外三家，產品集中高速介面；AI主題營收無法從segments判斷（皆undetermined）。",
+      "weakness_en": "Much smaller revenue scale and concentration in high-speed I/O; AI-theme revenue share cannot be judged from segments (all undetermined).",
+      "tag": "ai_inference",
+      "evidence": [
+        { "file": "data/metrics.json", "as_of": "2026-09-30" },
+        { "file": "data/manual/segments.csv" }
+      ]
+    }
+  ],
+  "strategy": [
+    {
+      "company_code": "2454",
+      "period": "2025-2026",
+      "tag": "document_fact",
+      "text": {
+        "zh": "歷史財報面：2025全年營收創新高並年增約12.3%（年報／法說）；策略面：旗艦天璣＋Edge AI、與NVIDIA合作、雲端客製化ASIC與車用平台並進。後者屬布局敘述，尚不能直接等同未來財報結果。",
+        "en": "Historical: 2025 revenue hit a record with about 12.3% YoY growth (annual report/IR). Strategic: flagship Dimensity + Edge AI, NVIDIA collaboration, custom cloud ASICs and automotive platforms. The latter is roadmap narrative, not proof of future results."
+      },
+      "evidence": [
+        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 },
+        { "file": "data/docs/2454/extract.json", "source_file": "ir_2025q4.pdf", "source_page": 3 }
+      ]
+    },
+    {
+      "company_code": "3034",
+      "period": "2025",
+      "tag": "document_fact",
+      "text": {
+        "zh": "策略朝OLED驅動、車用顯示與邊緣AI SoC延伸；2025營收年減約2.1%，屬歷史表現與新產品布局並陳。",
+        "en": "Strategy extends into OLED drivers, automotive display and edge-AI SoCs; 2025 revenue fell about 2.1%—historical results sit beside the new-product push."
+      },
+      "evidence": [
+        { "file": "data/docs/3034/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 }
+      ]
+    },
+    {
+      "company_code": "2379",
+      "period": "2025",
+      "tag": "document_fact",
+      "text": {
+        "zh": "網通本業之外，產品表已列AI無線攝影機與智慧家庭中控單晶片，屬邊緣AI相關布局；細項營收占比資料不足。",
+        "en": "Beyond core networking, product lists include AI wireless-camera and smart-home hub SoCs—an edge-AI adjacent move; segment revenue shares for those lines are insufficient."
+      },
+      "evidence": [
+        { "file": "data/docs/2379/extract.json", "source_file": "annual_2025.pdf", "source_page": 76 }
+      ]
+    },
+    {
+      "company_code": "5269",
+      "period": "2024-2025",
+      "tag": "document_fact",
+      "text": {
+        "zh": "營收結構由高速介面為主，轉向納入車用監控（2025约占10.38%）；與AI伺服器／GPU直接關聯的營收占比無法判斷。",
+        "en": "Revenue mix shifted from mostly high-speed interface ICs toward including automotive monitoring (~10.38% in 2025); share directly tied to AI servers/GPUs cannot be determined."
+      },
+      "evidence": [
+        { "file": "data/docs/5269/extract.json", "source_file": "annual_2025.pdf", "source_page": 80 }
+      ]
+    }
+  ],
+  "scenarios": {
+    "investment": {
+      "zh": "在本組設定的權重下（成長25／獲利30／穩健15／效率10／現金流20），祥碩因獲利與財務穩健相對分領先而綜合排名居前；聯發科產品與AI布局最完整但現金流相對分弱。此為學習用相對比較，不構成投資建議。",
+      "en": "Under this team's weights (growth 25 / profitability 30 / strength 15 / efficiency 10 / cash flow 20), ASMedia ranks ahead on relative profitability and balance-sheet scores; MediaTek has the broadest AI product narrative but weaker relative cash-flow scores. Learning comparison only—not investment advice."
+    },
+    "employer": {
+      "zh": "在本組設定的權重下（成長30／獲利20／穩健30／效率10／現金流10），財務穩健權重提高，祥碩與聯詠相對有利；職缺面資料不足（jobs.csv尚未填寫），無法對照實際PM／PjM職缺。",
+      "en": "Under this team's weights (growth 30 / profitability 20 / strength 30 / efficiency 10 / cash flow 10), higher weight on financial strength favors ASMedia and Novatek relatively; job openings are insufficient data until jobs.csv is filled."
+    },
+    "partner": {
+      "zh": "在本組設定的權重下（成長10／獲利20／穩健35／效率20／現金流15），更看重財務穩健與經營效率，祥碩相對突出；若合作主題是AI運算平台，聯發科文件揭露的雲端／邊緣布局較完整，但屬文件事實而非保證。",
+      "en": "Under this team's weights (growth 10 / profitability 20 / strength 35 / efficiency 20 / cash flow 15), ASMedia stands out on strength/efficiency; for AI compute partnerships, MediaTek’s documented edge/cloud roadmap is the richest—document fact, not a guarantee."
+    },
+    "market_entry": {
+      "zh": "在本組設定的權重下（成長35／獲利25／穩健10／效率15／現金流15），成長權重最高，瑞昱TTM營收年增相對領先；但AI相關營收占比四家皆為undetermined，進入AI產品市場的「可驗證營收切角」資料不足。",
+      "en": "Under this team's weights (growth 35 / profitability 25 / strength 10 / efficiency 15 / cash flow 15), growth is prioritized and Realtek leads on TTM revenue YoY; however all four firms’ AI-related revenue shares are undetermined, so a verifiable AI revenue wedge remains insufficient data."
+    }
+  }
+}

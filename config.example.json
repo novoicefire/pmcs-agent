@@ -1,0 +1,42 @@
+{
+  "_readme": "複製本檔並改名為 config.json 後修改；以 _ 開頭的欄位是說明，程式會略過。| Copy and rename to config.json, then edit. Fields starting with _ are notes and are ignored by the code.",
+
+  "_project": "專案資訊：只寫組別代號，不寫姓名（PRD D32）。| Project info: team number only, never names (PRD D32).",
+  "project": {
+    "team_zh": "第 X 組",
+    "team_en": "Team X",
+    "theme_zh": "AI 相關產品",
+    "theme_en": "AI-related products"
+  },
+
+  "_period": "資料期間：近 20 季（約 5 年）。| Data period: last 20 quarters (about 5 years).",
+  "period": {
+    "quarters": 20
+  },
+
+  "_focal": "焦點公司。market 填 TWSE（上市）或 TPEx（上櫃）。statement 在 M2 決定：consolidated（合併）或 standalone（個體），並寫明理由（PRD 7.1.1）。| Focal company. market: TWSE or TPEx. statement is decided in M2: consolidated or standalone, with reasons (PRD 7.1.1).",
+  "focal": {
+    "code": "2357",
+    "name_zh": "華碩",
+    "name_en": "ASUS",
+    "market": "TWSE",
+    "statement": "",
+    "reason_zh": "",
+    "reason_en": ""
+  },
+
+  "_competitors": "競爭對手 1–3 家，欄位同上。| 1–3 competitors, same fields as above.",
+  "competitors": [
+    { "code": "2353", "name_zh": "宏碁", "name_en": "Acer", "market": "TWSE", "statement": "", "reason_zh": "", "reason_en": "" },
+    { "code": "2377", "name_zh": "微星", "name_en": "MSI", "market": "TWSE", "statement": "", "reason_zh": "", "reason_en": "" },
+    { "code": "2376", "name_zh": "技嘉", "name_en": "GIGABYTE", "market": "TWSE", "statement": "", "reason_zh": "", "reason_en": "" }
+  ],
+
+  "_scenarios": "決策情境預設權重（PRD 7.6），五個構面加總須為 100。| Default scenario weights (PRD 7.6); the five dimensions must total 100.",
+  "scenarios": {
+    "investment":   { "name_zh": "投資評估",     "name_en": "Investment evaluation",   "growth": 25, "profitability": 30, "financial_strength": 15, "efficiency": 10, "cash_flow": 20 },
+    "employer":     { "name_zh": "求職選公司",   "name_en": "Choosing an employer",    "growth": 30, "profitability": 20, "financial_strength": 30, "efficiency": 10, "cash_flow": 10 },
+    "partner":      { "name_zh": "合作夥伴評估", "name_en": "Partner evaluation",      "growth": 10, "profitability": 20, "financial_strength": 35, "efficiency": 20, "cash_flow": 15 },
+    "market_entry": { "name_zh": "市場進入評估", "name_en": "Market-entry evaluation", "growth": 35, "profitability": 25, "financial_strength": 10, "efficiency": 15, "cash_flow": 15 }
+  }
+}

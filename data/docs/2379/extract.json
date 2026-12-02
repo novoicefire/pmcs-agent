@@ -1,0 +1,65 @@
+{
+  "company_code": "2379",
+  "extracted_at": "2026-12-02",
+  "items": [
+    {
+      "category": "operations",
+      "summary_zh": "瑞昱業務以研究開發製造銷售各種積體電路、提供應用設計與技術服務、矽智財研發銷售及相關貿易為主；商品聚焦通訊網路與聯網多媒體，如乙太網路、USB橋接、Wi-Fi／藍牙、物聯網、智慧家庭中控與AI無線攝影機單晶片等。",
+      "summary_en": "Realtek designs and sells ICs, application/design services and IP, plus related trade. Products center on communications and connected multimedia: Ethernet, USB bridges, Wi-Fi/Bluetooth, IoT, smart-home hubs and AI wireless-camera SoCs.",
+      "source_file": "annual_2025.pdf",
+      "source_page": 76,
+      "note": ""
+    },
+    {
+      "category": "industry",
+      "summary_zh": "產品組合涵蓋有線／無線連網、車用乙太網路、物聯網與多媒體終端，反映網通與邊緣連網裝置為主要產業場域；年報營運概況以產品列示為主，細項產業趨勢敘述相對分散。",
+      "summary_en": "The mix spans wired/wireless networking, automotive Ethernet, IoT and multimedia endpoints, pointing to networking and edge-connected devices as core arenas. Detailed industry-trend narrative is more scattered across the operations section.",
+      "source_file": "annual_2025.pdf",
+      "source_page": 76,
+      "note": "產業趨勢多夾在產品介紹中，未單獨成章摘錄更多頁。"
+    },
+    {
+      "category": "segments",
+      "summary_zh": "民國114年度營業比重：積體電路產品99.76%、其他0.24%。",
+      "summary_en": "For 2025, IC products were 99.76% of revenue and other items 0.24%.",
+      "source_file": "annual_2025.pdf",
+      "source_page": 76,
+      "note": "分類極粗，無法細分AI相關營收。"
+    },
+    {
+      "category": "strategy",
+      "summary_zh": "商品項目已含物聯網AI無線網路攝影機單晶片與智慧家庭中控等，顯示邊緣AI攝影機與連網整合為產品方向之一。",
+      "summary_en": "Listed products already include IoT AI wireless-camera SoCs and smart-home hub SoCs, indicating edge-AI camera and connected-home integration as a direction.",
+      "source_file": "annual_2025.pdf",
+      "source_page": 76,
+      "note": ""
+    },
+    {
+      "category": "strategy",
+      "summary_zh": "2025Q4法說會以損益自結數為主（例如單季營收約262.8億元、毛利率約48.1%），質性策略細節較少。",
+      "summary_en": "The 2025Q4 investor update focuses on preliminary P&L figures (e.g., about NT$26.28bn quarterly revenue and ~48.1% gross margin) with limited qualitative strategy text.",
+      "source_file": "ir_2025q4.pdf",
+      "source_page": 1,
+      "note": "法說資料偏財務數字與會議資訊。"
+    }
+  ],
+  "segments_candidates": [
+    {
+      "period": "2025",
+      "source_category": "積體電路產品",
+      "revenue_share_pct": 99.76,
+      "source_file": "annual_2025.pdf",
+      "source_page": 76
+    },
+    {
+      "period": "2025",
+      "source_category": "其他",
+      "revenue_share_pct": 0.24,
+      "source_file": "annual_2025.pdf",
+      "source_page": 76
+    }
+  ],
+  "unreadable_pages": [
+    {"source_file": "annual_2025.pdf", "note": "約4頁文字過短或空白"}
+  ]
+}
