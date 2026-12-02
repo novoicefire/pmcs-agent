@@ -2327,25 +2327,30 @@
         });
       }
 
+      // 營收趨勢：依期間切換單季／TTM／年度營收，並套用起訖期間
       function renderTrend() {
         const companies = selectedCompanies();
+        const def = METRIC_DEFS.revenue;
         const labels = [];
+        const maps = {};
         companies.forEach(function (c) {
-          (c.quarters || []).forEach(function (q) {
-            if (inRange(q.date) && labels.indexOf(q.date) === -1) labels.push(q.date);
+          const map = {};
+          seriesPoints(c, def).forEach(function (p) {
+            map[p.label] = p.value;
+            if (labels.indexOf(p.label) === -1) labels.push(p.label);
           });
+          maps[c.stock_id] = map;
         });
         labels.sort();
         const datasets = companies.map(function (c) {
-          const map = {};
-          (c.quarters || []).forEach(function (q) { map[q.date] = q.revenue; });
+          const map = maps[c.stock_id];
           const focal = isFocal(c.stock_id);
           return {
             label: companyName(c),
             data: labels.map(function (d) { return map[d] == null ? null : map[d] / 1e6; }),
             borderColor: companyColor(c.stock_id),
             backgroundColor: companyColor(c.stock_id),
-            tension: 0, pointRadius: 0, pointHoverRadius: 4,
+            tension: 0, pointRadius: state.period === "annual" ? 3 : 0, pointHoverRadius: 4,
             borderWidth: focal ? 3 : 1.5, spanGaps: true,
             order: focal ? 0 : 1,
           };
@@ -2492,7 +2497,8 @@
         document.getElementById("viewCompete").hidden = view !== "compete";
         document.getElementById("viewStrategy").hidden = view !== "strategy";
         document.getElementById("metricControl").hidden = view !== "finance";
-        const hideFinanceFilters = (view !== "overview" && view !== "finance" && view !== "decision");
+        // 期間與起訖期間只影響財務儀表板；總覽與決策面板固定用最新一期資料
+        const hideFinanceFilters = view !== "finance";
         document.getElementById("labelPeriod").parentElement.hidden = hideFinanceFilters;
         document.getElementById("labelRange").parentElement.hidden = hideFinanceFilters;
         const navMap = {
@@ -2576,7 +2582,8 @@
         setText("periodQuarter", t("period_quarter"));
         setText("periodTtm", t("period_ttm"));
         setText("periodAnnual", t("period_annual"));
-        setText("titleTrend", t("chart_revenue_trend"));
+        setText("titleTrend", t(state.period === "ttm" ? "chart_revenue_trend_ttm"
+          : state.period === "annual" ? "chart_revenue_trend_annual" : "chart_revenue_trend"));
         setText("titleCompare", t("chart_metric_compare"));
         setText("titleTable", t("table_title"));
         setText("titleScores", t("scores_title"));

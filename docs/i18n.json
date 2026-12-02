@@ -130,6 +130,8 @@
   "period_annual": { "zh": "年度", "en": "Annual" },
   "metric_select": { "zh": "指標", "en": "Metric" },
   "chart_revenue_trend": { "zh": "營收趨勢（近 20 季）", "en": "Revenue trend (last 20 quarters)" },
+  "chart_revenue_trend_ttm": { "zh": "營收趨勢（近四季累計 TTM）", "en": "Revenue trend (trailing 12 months)" },
+  "chart_revenue_trend_annual": { "zh": "營收趨勢（年度）", "en": "Revenue trend (annual)" },
   "chart_metric_compare": { "zh": "指標比較", "en": "Metric comparison" },
   "table_title": { "zh": "指標明細", "en": "Metric details" },
   "scores_title": { "zh": "構面分數（同組相對 0–100）", "en": "Dimension scores (peer-relative 0–100)" },
