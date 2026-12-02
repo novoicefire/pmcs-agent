@@ -123,6 +123,14 @@
   "jobs_goto": { "zh": "前往職缺探索", "en": "Go to Jobs" },
   "jobs_count_label": { "zh": "PM／PjM 職缺數", "en": "PM/PjM openings" },
   "filter_companies": { "zh": "公司", "en": "Companies" },
+  "company_hint_pestel": {
+    "zh": "只影響下方的產業新聞；PESTEL 為產業層級分析，不隨公司改變。",
+    "en": "Affects the industry news below only; PESTEL is industry-level and does not change by company."
+  },
+  "company_hint_compete": {
+    "zh": "只影響雷達圖、策略群組散布圖與各公司優勢比較；五力為產業層級分析，不隨公司改變。",
+    "en": "Affects the radar, strategic group map and company comparison only; the five forces are industry-level and do not change by company."
+  },
   "filter_period": { "zh": "期間", "en": "Period" },
   "filter_range": { "zh": "起訖期間", "en": "Date range" },
   "period_quarter": { "zh": "單季", "en": "Quarter" },
@@ -150,8 +158,89 @@
   "overview_focal_rank": { "zh": "焦點公司{name}在此情境下排名第 {rank}（{score} 分）。", "en": "The focal company, {name}, ranks #{rank} in this scenario ({score})." },
   "overview_adjust": { "zh": "調整權重", "en": "Adjust weights" },
   "overview_latest_note": {
-    "zh": "毛利率與營收年增率為近四季（TTM），負債比率為當季，資料截至 {date}；排名依目前情境的權重計算。",
-    "en": "Gross margin and revenue YoY are TTM; debt ratio is the latest quarter, as of {date}. Ranking uses the current scenario weights."
+    "zh": "毛利率與營收年增率為近四季（TTM），負債比率為當季，資料截至 {date}；排名依目前情境的權重計算，不受期間篩選影響。",
+    "en": "Gross margin and revenue YoY are TTM; debt ratio is the latest quarter, as of {date}. Ranking uses the current scenario weights and is not affected by the period filter."
+  },
+  "rank_basis_note": {
+    "zh": "分數依最新一期資料（截至 {date}）計算，不受期間篩選影響。",
+    "en": "Scores use the latest data (as of {date}) and are not affected by the period filter."
+  },
+  "strategy_invest_note": {
+    "zh": "策略投入（研發費用率、推銷費用率；只顯示、不納入加權）：資料不足",
+    "en": "Strategic investment (R&D and selling expense ratios; display only, not weighted): insufficient data"
+  },
+  "fw_label": { "zh": "分析架構", "en": "Frameworks" },
+  "fw_pestel": { "zh": "PESTEL", "en": "PESTEL" },
+  "fw_bmc": { "zh": "商業模式圖", "en": "Business Model Canvas" },
+  "fw_forces": { "zh": "五力分析", "en": "Five forces" },
+  "fw_radar": { "zh": "雷達圖", "en": "Radar" },
+  "fw_scatter": { "zh": "策略群組圖", "en": "Strategic groups" },
+  "fw_timeline": { "zh": "策略時間軸", "en": "Strategy timeline" },
+  "fw_hidden_note": { "zh": "此分析已在上方「分析架構」中隱藏。", "en": "This analysis is hidden in Frameworks above." },
+  "scatter_title": { "zh": "策略群組散布圖", "en": "Strategic group map" },
+  "scatter_note": {
+    "zh": "X 軸為近四季營收（對數刻度）、Y 軸為近四季毛利率，資料截至 {date}；位置相近的公司可視為同一策略群組。",
+    "en": "X axis: TTM revenue (log scale); Y axis: TTM gross margin; as of {date}. Companies plotted close together can be read as one strategic group."
+  },
+  "scatter_x": { "zh": "近四季營收（百萬元，對數刻度）", "en": "TTM revenue (NT$ million, log scale)" },
+  "scatter_y": { "zh": "近四季毛利率（%）", "en": "TTM gross margin (%)" },
+  "timeline_title": { "zh": "AI 相關產品布局時間軸", "en": "AI product strategy timeline" },
+  "ai_mix_title": { "zh": "產品別營收結構與 AI 相關占比", "en": "Revenue mix & AI-related share" },
+  "ai_mix_note": {
+    "zh": "依年報產品別營收揭露整理（data/manual/segments.csv）。揭露未細分時，整個分類標為「無法判斷」並以灰色斜線顯示，不自行估算比例。",
+    "en": "Compiled from annual-report revenue disclosures (data/manual/segments.csv). Where disclosure is too coarse, the whole category is marked Undetermined and shown with grey hatching; no split is estimated."
+  },
+  "ai_mix_ai": { "zh": "AI 相關", "en": "AI-related" },
+  "ai_mix_non": { "zh": "非 AI 相關", "en": "Not AI-related" },
+  "ai_mix_undet": { "zh": "無法判斷", "en": "Undetermined" },
+  "ai_mix_share": { "zh": "AI 相關占比", "en": "AI-related share" },
+  "ai_mix_reason_zh_only": {
+    "zh": "判斷理由目前只有中文版。",
+    "en": "Reason recorded in Chinese only (hover to see the original)."
+  },
+  "basis_consolidated": { "zh": "合併報表", "en": "Consolidated" },
+  "basis_standalone": { "zh": "個體報表", "en": "Standalone" },
+  "sources_segments": { "zh": "產品別營收結構", "en": "Revenue mix by product" },
+  "sources_segments_body": {
+    "zh": "由組員依年報產品別營收揭露手動整理（data/manual/segments.csv）。AI 相關與否依 PRD 規則判斷；揭露不夠細時整類標為「無法判斷」，不自行估算比例。",
+    "en": "Compiled by hand from annual-report product revenue disclosures (data/manual/segments.csv). AI relevance follows the PRD rules; where disclosure is too coarse the whole category is marked Undetermined, with no estimated split."
+  },
+  "sources_segments_gen": { "zh": "產品別資料蒐集日", "en": "Revenue mix collected" },
+  "sources_dates": { "zh": "資料日期", "en": "Data dates" },
+  "sources_formulas": { "zh": "指標公式", "en": "Metric formulas" },
+  "formula_revenue_yoy": {
+    "zh": "（本期營收 − 四季前同期營收）÷ 四季前同期營收；TTM 版本以近四季營收合計比較。",
+    "en": "(Revenue − revenue four quarters earlier) ÷ revenue four quarters earlier; the TTM version compares trailing four-quarter totals."
+  },
+  "formula_gross_margin": {
+    "zh": "毛利 ÷ 營收；TTM 為近四季毛利合計 ÷ 近四季營收合計。",
+    "en": "Gross profit ÷ revenue; TTM uses trailing four-quarter totals."
+  },
+  "formula_operating_margin": {
+    "zh": "營業利益 ÷ 營收；TTM 為近四季合計相除。",
+    "en": "Operating income ÷ revenue; TTM uses trailing four-quarter totals."
+  },
+  "formula_debt_ratio": {
+    "zh": "總負債 ÷ 總資產（季末數字）。",
+    "en": "Total liabilities ÷ total assets (quarter-end figures)."
+  },
+  "formula_inventory_days": {
+    "zh": "單季：季末存貨 ÷ 單季銷貨成本 × 90；TTM：季末存貨 ÷ 近四季銷貨成本 × 365。",
+    "en": "Quarter: quarter-end inventory ÷ quarterly COGS × 90; TTM: quarter-end inventory ÷ trailing four-quarter COGS × 365."
+  },
+  "formula_ocf_to_revenue": {
+    "zh": "營業活動現金流量 ÷ 營收；TTM 為近四季合計相除。",
+    "en": "Operating cash flow ÷ revenue; TTM uses trailing four-quarter totals."
+  },
+  "sources_scores": { "zh": "構面分數與綜合分數", "en": "Dimension & composite scores" },
+  "sources_scores_extra": {
+    "zh": "每個構面以同組公司中的最低值為 0、最高值為 100 換算；負債比率與存貨天數越低，分數越高。綜合分數＝各構面分數 × 權重；某構面缺資料時，依有分數的構面權重重新換算。「策略投入」構面目前資料不足，只顯示、不納入加權。",
+    "en": "Each dimension maps the lowest peer value to 0 and the highest to 100; lower debt ratio and inventory days score higher. Composite score = dimension scores × weights; if a dimension is missing, weights are rescaled over the available ones. The strategic-investment dimension has insufficient data and is display-only."
+  },
+  "sources_limits": { "zh": "限制與免責", "en": "Limitations & disclaimer" },
+  "sources_limits_body": {
+    "zh": "構面分數是同組公司之間的相對分數，換一組比較對象分數就會改變；總覽與決策面板的分數依最新一期計算，不受期間篩選影響；標示為「AI 推論」的內容是推論，不是財報或文件事實；職缺以蒐集當日為準。",
+    "en": "Dimension scores are relative to this peer group and change if the peers change; overview and decision scores use the latest period and ignore the period filter; content tagged AI inference is inference, not a statement or document fact; job data reflects the collection date."
   },
   "as_of": { "zh": "資料截至", "en": "As of" },
   "disclaimer": {

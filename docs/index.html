@@ -4,6 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>PMCS Agent</title>
+  <!-- 分頁小圖示：黑底方塊＋紅色底線（直接寫在網頁裡，不需要另外的檔案） -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Cpath d='M9 7h8a6 6 0 0 1 0 12h-4v6H9z M13 11v4h4a2 2 0 0 0 0-4z' fill='%23fafafa' fill-rule='evenodd'/%3E%3Crect x='0' y='28' width='32' height='4' fill='%23ef4444'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <!-- 字型：Archivo Black（標題）、Work Sans（內文）、Space Mono（數字）；中文由 Noto Sans TC 補上 -->
@@ -113,6 +115,7 @@
     }
     .control-group { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
     .control-group.spaced { margin-bottom: 24px; }
+    .field-hint { margin: 0; font-size: 12px; color: var(--ink-muted); }
     .chips { display: flex; flex-wrap: wrap; gap: 8px; }
     .chip {
       position: relative; display: inline-flex; align-items: center; gap: 8px;
@@ -479,11 +482,89 @@
       .force::after { content: none; }
     }
 
-    /* 資料說明 */
-    .source-head { font-weight: 700; color: var(--ink); margin: 16px 0 4px; }
-    .source-head:first-child { margin-top: 0; }
-    .source-meta { margin-top: 16px; font-family: var(--font-mono); font-size: 12px; }
-    .source-terms { margin-top: 12px; }
+    .footnote { margin: 24px 0 0; padding-top: 12px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--ink-muted); }
+    .view-empty { color: var(--ink-muted); font-size: 14px; padding: 48px 0; text-align: center; border-top: 2px solid var(--ink); }
+
+    /* ===== 06 策略時間軸：每家公司一條軌道，色條標出布局期間 ===== */
+    .timeline {
+      display: grid; grid-template-columns: 11rem repeat(var(--years), minmax(0, 1fr));
+      column-gap: 0; row-gap: 0;
+    }
+    .tl-head {
+      font-family: var(--font-mono); font-size: 12px; padding: 0 8px 8px;
+      border-bottom: 2px solid var(--ink); border-left: 1px solid var(--rule);
+    }
+    .tl-head:first-child { border-left: 0; padding-left: 0; font-family: var(--font-body); }
+    .tl-company {
+      grid-column: 1; display: flex; align-items: center; gap: 8px; padding: 16px 12px 8px 0;
+      font-weight: 700; font-size: 14px; border-top: 1px solid var(--rule);
+    }
+    .tl-track { grid-column: 2 / -1; padding: 16px 0 8px; border-top: 1px solid var(--rule); position: relative; }
+    .tl-track-grid { display: grid; grid-template-columns: repeat(var(--years), minmax(0, 1fr)); }
+    .tl-bar {
+      height: 24px; display: flex; align-items: center; padding: 0 8px;
+      font-family: var(--font-mono); font-size: 11px; color: var(--paper); white-space: nowrap; overflow: hidden;
+    }
+    .tl-bar.light { color: var(--ink); }
+    .tl-body { grid-column: 2 / -1; padding: 0 0 20px; max-width: 80ch; }
+    @media (max-width: 760px) {
+      .timeline { grid-template-columns: 6rem repeat(var(--years), minmax(0, 1fr)); }
+      .tl-company { font-size: 13px; }
+      .tl-body { grid-column: 1 / -1; }
+    }
+
+    /* ===== 06 產品別營收結構：100% 堆疊長條，AI 判斷「無法判斷」以灰色斜線顯示 ===== */
+    .mix-legend { display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 13px; margin-bottom: 24px; }
+    .mix-legend span { display: inline-flex; align-items: center; gap: 8px; }
+    .mix-swatch { display: inline-block; width: 14px; height: 14px; flex: 0 0 auto; }
+    .mix-ai { background: var(--ink); }
+    .mix-non { background: var(--paper-shade); }
+    .mix-undet {
+      background: repeating-linear-gradient(135deg, #a3a3a3 0 3px, #d4d4d4 3px 6px);
+    }
+    .mix-company { border-top: 2px solid var(--ink); padding-top: 12px; margin-bottom: 32px; }
+    .mix-company-head { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-bottom: 12px; }
+    .mix-company-head h3 { margin: 0; font-size: 16px; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+    .mix-row {
+      display: grid; grid-template-columns: 4rem minmax(0, 1fr) 9rem; gap: 16px; align-items: center;
+      padding: 8px 0;
+    }
+    .mix-period { font-family: var(--font-mono); font-size: 13px; }
+    .mix-bar { display: flex; height: 24px; border: 2px solid var(--ink); background: var(--paper); }
+    .mix-bar > i { display: block; height: 100%; min-width: 0; }
+    .mix-bar > i + i { box-shadow: inset 2px 0 0 var(--paper); }
+    .mix-share { font-size: 13px; text-align: right; }
+    .mix-share b { display: block; font-family: var(--font-mono); font-weight: 700; font-size: 15px; }
+    .mix-items { list-style: none; margin: 4px 0 0; padding: 0 0 0 calc(4rem + 16px); font-size: 13px; }
+    .mix-items li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 8px; align-items: baseline; padding: 4px 0; border-bottom: 1px solid var(--rule); }
+    .mix-items li .mix-swatch { width: 10px; height: 10px; align-self: center; }
+    .mix-items .mix-pct { font-family: var(--font-mono); }
+    .mix-reason { grid-column: 2 / -1; color: var(--ink-muted); font-size: 12px; }
+    .mix-company .evidence { margin-top: 8px; padding-left: calc(4rem + 16px); }
+    @media (max-width: 760px) {
+      .mix-row { grid-template-columns: 3.5rem minmax(0, 1fr); }
+      .mix-share { grid-column: 1 / -1; text-align: left; }
+      .mix-share b { display: inline; margin-left: 8px; }
+      .mix-items, .mix-company .evidence { padding-left: 0; }
+    }
+
+    /* ===== 09 資料說明：左邊標題、右邊內容的對照排版 ===== */
+    .sources { display: grid; }
+    .source-block {
+      display: grid; grid-template-columns: 14rem minmax(0, 1fr); gap: 8px 32px;
+      padding: 16px 0; border-bottom: 1px solid var(--rule);
+    }
+    .source-block:first-child { padding-top: 0; }
+    .source-block > h3 { margin: 4px 0 0; }
+    .source-block p { margin: 0; font-size: 14px; line-height: 1.7; max-width: 72ch; text-wrap: pretty; }
+    .source-block p + p { margin-top: 8px; }
+    .source-list { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; font-size: 14px; }
+    .source-list li { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: 16px; }
+    .source-list li b { font-weight: 600; }
+    .source-list .mono { font-family: var(--font-mono); font-size: 13px; }
+    @media (max-width: 760px) {
+      .source-block, .source-list li { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+    }
 
     @media (prefers-reduced-motion: reduce) {
       .bar > i, .weight-seg { transition: none; }
@@ -535,6 +616,8 @@
         <div class="control-group">
           <label id="labelCompanies">公司</label>
           <div class="chips" id="companyChips"></div>
+          <!-- 提示：公司選擇只影響本頁的部分區塊時才顯示 -->
+          <p class="field-hint" id="companyHint" hidden></p>
         </div>
         <div class="control-group">
           <label id="labelPeriod">期間</label>
@@ -555,6 +638,11 @@
         <div class="control-group" id="metricControl">
           <label id="labelMetric" for="metricSelect">指標</label>
           <select class="metric" id="metricSelect"></select>
+        </div>
+        <!-- 分析架構選擇（PRD 7.6）：只在 03–06 分析頁顯示 -->
+        <div class="control-group" id="frameworkControl" hidden>
+          <label id="labelFrameworks">分析架構</label>
+          <div class="chips" id="frameworkChips"></div>
         </div>
       </div>
 
@@ -616,6 +704,7 @@
           <div class="panel">
             <h2 id="titleScores">構面分數</h2>
             <div id="scoreBoard" class="score-list"></div>
+            <p class="footnote" id="strategyInvestNote"></p>
           </div>
         </div>
       </div>
@@ -640,6 +729,7 @@
           </div>
           <div class="panel">
             <h2 id="titleRank">綜合排名</h2>
+            <p class="as-of" id="rankBasisNote"></p>
             <div id="rankList" class="rank-list"></div>
           </div>
         </div>
@@ -668,40 +758,54 @@
       </div>
 
       <div id="viewBmc" class="view" hidden>
-        <div class="panel">
+        <div class="panel" id="panelBmc">
           <h2 id="titleBmc">商業模式</h2>
           <div id="bmcGrid" class="bmc-canvas"></div>
         </div>
+        <p class="view-empty" id="bmcEmpty" hidden></p>
       </div>
 
       <div id="viewCompete" class="view" hidden>
-        <div class="panel">
+        <div class="panel" id="panelForces">
           <h2 id="titleCompete">競爭分析</h2>
           <div id="forcesGrid" class="forces"></div>
         </div>
         <div class="grid-2">
-          <div class="panel">
+          <div class="panel" id="panelRadar">
             <h2 id="titleRadar">構面雷達圖</h2>
             <div class="chart-wrap"><canvas id="chartRadar"></canvas></div>
           </div>
-          <div class="panel">
-            <h2 id="titleCompetePeers">優勢與最弱環節</h2>
-            <div id="competePeers" class="analysis-grid"></div>
+          <div class="panel" id="panelScatter">
+            <h2 id="titleScatter">策略群組散布圖</h2>
+            <p class="as-of" id="scatterNote"></p>
+            <div class="chart-wrap"><canvas id="chartScatter"></canvas></div>
           </div>
+        </div>
+        <div class="panel">
+          <h2 id="titleCompetePeers">優勢與最弱環節</h2>
+          <div id="competePeers" class="analysis-grid"></div>
         </div>
       </div>
 
       <div id="viewStrategy" class="view" hidden>
-        <div class="panel">
+        <!-- AI 相關產品布局時間軸：依公司分軌 -->
+        <div class="panel" id="panelTimeline">
           <h2 id="titleStrategy">策略布局</h2>
-          <div id="strategyList" class="job-list"></div>
+          <div id="strategyList"></div>
+        </div>
+        <!-- AI 營收比重：依 segments.csv 的產品別營收結構 -->
+        <div class="panel">
+          <h2 id="titleAiMix">產品別營收結構與 AI 相關占比</h2>
+          <p class="as-of" id="aiMixNote"></p>
+          <div class="mix-legend" id="aiMixLegend"></div>
+          <div id="aiMixList"></div>
         </div>
       </div>
 
       <div id="viewSources" class="view" hidden>
         <div class="panel">
           <h2 id="titleSources">資料說明</h2>
-          <div id="sourcesBody" class="job-kv"></div>
+          <div id="sourcesBody" class="sources"></div>
         </div>
       </div>
 
@@ -800,9 +904,28 @@
         jobCountChart: null,
         jobSkillChart: null,
         radarChart: null,
+        scatterChart: null,
         macroGdpChart: null,
         macroFxChart: null,
+        segments: null,
+        // 分析架構選擇：預設全部顯示
+        frameworks: new Set(["pestel", "bmc", "forces", "radar", "scatter", "timeline"]),
       };
+
+      // 分析架構與它控制的區塊、所在分頁
+      const FRAMEWORKS = [
+        { key: "pestel", i18n: "fw_pestel", el: "pestelGrid", view: "pestel" },
+        { key: "bmc", i18n: "fw_bmc", el: "panelBmc", view: "bmc" },
+        { key: "forces", i18n: "fw_forces", el: "panelForces", view: "compete" },
+        { key: "radar", i18n: "fw_radar", el: "panelRadar", view: "compete" },
+        { key: "scatter", i18n: "fw_scatter", el: "panelScatter", view: "compete" },
+        { key: "timeline", i18n: "fw_timeline", el: "panelTimeline", view: "strategy" },
+      ];
+      const ANALYSIS_VIEWS = ["pestel", "bmc", "compete", "strategy"];
+      // 公司選擇沒有作用的分頁
+      const COMPANY_FREE_VIEWS = ["bmc", "sources"];
+      // 公司選擇只影響部分區塊的分頁，以及對應的提示文字
+      const COMPANY_HINTS = { pestel: "company_hint_pestel", compete: "company_hint_compete" };
 
       const METRIC_DEFS = {
         revenue: { i18n: "metric_revenue", quarterField: "revenue", ttmField: "revenue_ttm", annualField: "revenue", kind: "money", scale: 1e6 },
@@ -964,6 +1087,7 @@
         if (state.jobCountChart) { state.jobCountChart.destroy(); state.jobCountChart = null; }
         if (state.jobSkillChart) { state.jobSkillChart.destroy(); state.jobSkillChart = null; }
         if (state.radarChart) { state.radarChart.destroy(); state.radarChart = null; }
+        if (state.scatterChart) { state.scatterChart.destroy(); state.scatterChart = null; }
         if (state.macroGdpChart) { state.macroGdpChart.destroy(); state.macroGdpChart = null; }
         if (state.macroFxChart) { state.macroFxChart.destroy(); state.macroFxChart = null; }
       }
@@ -1537,21 +1661,321 @@
             plugins: { legend: { position: "bottom" } },
           },
         });
+
+        renderScatter();
+      }
+
+      // ---- 05 策略群組散布圖：X＝近四季營收（對數刻度），Y＝近四季毛利率 ----
+      function latestRevenueTtm(c) {
+        const asOf = c.latest_ttm && c.latest_ttm.as_of;
+        const q = (c.quarters || []).find(function (x) { return x.date === asOf; });
+        return q && q.revenue_ttm != null ? q.revenue_ttm : null;
+      }
+
+      // 在點旁邊直接寫公司名稱（自製小外掛，不另外安裝套件）
+      const pointLabelPlugin = {
+        id: "pmcsPointLabels",
+        afterDatasetsDraw: function (chart) {
+          const ctx = chart.ctx;
+          const area = chart.chartArea;
+          ctx.save();
+          ctx.font = "600 12px " + Chart.defaults.font.family;
+          ctx.textBaseline = "middle";
+          ctx.fillStyle = INK;
+          chart.data.datasets.forEach(function (ds, i) {
+            const meta = chart.getDatasetMeta(i);
+            if (meta.hidden) return;
+            meta.data.forEach(function (pt) {
+              const w = ctx.measureText(ds.label).width;
+              const x = pt.x + 14 + w > area.right ? pt.x - 14 - w : pt.x + 14;
+              ctx.fillText(ds.label, x, pt.y);
+            });
+          });
+          ctx.restore();
+        },
+      };
+
+      function renderScatter() {
+        if (state.scatterChart) { state.scatterChart.destroy(); state.scatterChart = null; }
+        let asOf = "";
+        const datasets = [];
+        selectedCompanies().forEach(function (c) {
+          const x = latestRevenueTtm(c);
+          const y = c.latest_ttm ? c.latest_ttm.gross_margin_ttm : null;
+          if (x == null || y == null) return;
+          if (!asOf) asOf = c.latest_ttm.as_of;
+          const focal = isFocal(c.stock_id);
+          datasets.push({
+            label: companyName(c),
+            data: [{ x: x / 1e6, y: y }],
+            backgroundColor: companyColor(c.stock_id),
+            borderColor: companyColor(c.stock_id),
+            pointStyle: "rect",
+            pointRadius: focal ? 9 : 7,
+            pointHoverRadius: focal ? 11 : 9,
+          });
+        });
+        setText("scatterNote", fillTemplate(t("scatter_note"), { date: asOf || "—" }));
+        if (!datasets.length) return;
+        state.scatterChart = new Chart(document.getElementById("chartScatter"), {
+          type: "scatter",
+          data: { datasets: datasets },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            layout: { padding: { top: 8, right: 16 } },
+            plugins: {
+              legend: { display: false },
+              tooltip: {
+                callbacks: {
+                  label: function (ctx) {
+                    return ctx.dataset.label + "：" + t("metric_revenue") + " "
+                      + ctx.parsed.x.toLocaleString(undefined, { maximumFractionDigits: 0 }) + " " + t("unit_million")
+                      + "；" + t("metric_gross_margin") + " " + ctx.parsed.y + "%";
+                  },
+                },
+              },
+            },
+            scales: {
+              x: {
+                type: "logarithmic",
+                title: { display: true, text: t("scatter_x") },
+                ticks: {
+                  // 對數刻度只標 1、2、5 開頭的數字，避免擠在一起
+                  callback: function (v) {
+                    const lead = Math.round(v / Math.pow(10, Math.floor(Math.log10(v))));
+                    return [1, 2, 5].indexOf(lead) >= 0 ? Number(v).toLocaleString() : "";
+                  },
+                },
+              },
+              y: {
+                title: { display: true, text: t("scatter_y") },
+                ticks: { callback: function (v) { return v + "%"; } },
+              },
+            },
+          },
+          plugins: [pointLabelPlugin],
+        });
+      }
+
+      // ---- 06 策略時間軸：期間文字（如 2024-2025）轉成起訖年份 ----
+      function parseYears(period) {
+        const m = String(period || "").match(/(\d{4})(?:\s*[-–~～至]\s*(\d{4}))?/);
+        if (!m) return null;
+        const s = Number(m[1]);
+        const e = m[2] ? Number(m[2]) : s;
+        return { start: Math.min(s, e), end: Math.max(s, e) };
       }
 
       function renderStrategy() {
         const host = document.getElementById("strategyList");
         host.textContent = "";
-        ((state.analysis && state.analysis.strategy) || []).forEach(function (item) {
-          if (!state.selected.has(String(item.company_code))) return;
-          appendAnalysisCard(
-            host,
-            companyLabelByCode(item.company_code) + " · " + (item.period || ""),
-            bilingual(item.text),
-            item.tag,
-            null,
-            item.evidence
-          );
+        const order = configCompanies().map(function (c) { return String(c.code); });
+        const items = ((state.analysis && state.analysis.strategy) || [])
+          .filter(function (x) { return state.selected.has(String(x.company_code)); })
+          .map(function (x) { return { item: x, span: parseYears(x.period) }; })
+          .sort(function (a, b) {
+            return (order.indexOf(String(a.item.company_code)) - order.indexOf(String(b.item.company_code)))
+              || ((a.span ? a.span.start : 0) - (b.span ? b.span.start : 0));
+          });
+        if (!items.length) {
+          host.appendChild(buildEmptyNote());
+          return;
+        }
+        const spans = items.filter(function (x) { return x.span; }).map(function (x) { return x.span; });
+        // 期間都看不懂時，退回一般卡片
+        if (!spans.length) {
+          const list = document.createElement("div");
+          list.className = "job-list";
+          items.forEach(function (x) {
+            appendAnalysisCard(list, companyLabelByCode(x.item.company_code) + " · " + (x.item.period || ""),
+              bilingual(x.item.text), x.item.tag, null, x.item.evidence);
+          });
+          host.appendChild(list);
+          return;
+        }
+        const minY = Math.min.apply(null, spans.map(function (s) { return s.start; }));
+        const maxY = Math.max.apply(null, spans.map(function (s) { return s.end; }));
+        const years = [];
+        for (let y = minY; y <= maxY; y++) years.push(y);
+
+        const tl = document.createElement("div");
+        tl.className = "timeline";
+        tl.style.setProperty("--years", String(years.length));
+        const corner = document.createElement("div");
+        corner.className = "tl-head overline";
+        corner.textContent = t("col_company");
+        tl.appendChild(corner);
+        years.forEach(function (y) {
+          const h = document.createElement("div");
+          h.className = "tl-head";
+          h.textContent = String(y);
+          tl.appendChild(h);
+        });
+
+        items.forEach(function (x) {
+          const code = String(x.item.company_code);
+          const company = document.createElement("div");
+          company.className = "tl-company";
+          company.appendChild(makeSwatch(code));
+          company.appendChild(document.createTextNode(companyLabelByCode(code)));
+
+          const track = document.createElement("div");
+          track.className = "tl-track";
+          const grid = document.createElement("div");
+          grid.className = "tl-track-grid";
+          grid.style.setProperty("--years", String(years.length));
+          const bar = document.createElement("div");
+          const color = companyColor(code);
+          bar.className = LIGHT_TONES.indexOf(color) >= 0 ? "tl-bar light" : "tl-bar";
+          bar.style.background = color;
+          const span = x.span || { start: minY, end: maxY };
+          bar.style.gridColumn = (span.start - minY + 1) + " / " + (span.end - minY + 2);
+          bar.textContent = x.item.period || "—";
+          grid.appendChild(bar);
+          track.appendChild(grid);
+
+          const body = document.createElement("div");
+          body.className = "tl-body";
+          body.appendChild(buildEntry(bilingual(x.item.text), x.item.tag, null, x.item.evidence));
+
+          tl.appendChild(company);
+          tl.appendChild(track);
+          tl.appendChild(body);
+        });
+        host.appendChild(tl);
+      }
+
+      // ---- 06 產品別營收結構：AI 判斷照 segments.csv，不自行估算 ----
+      function aiStatus(v) {
+        const s = String(v || "").toLowerCase();
+        if (["1", "true", "yes", "y", "ai", "ai_related"].indexOf(s) >= 0) return "ai";
+        if (["0", "false", "no", "n", "non_ai"].indexOf(s) >= 0) return "non";
+        return "undet";
+      }
+
+      function aiStatusLabel(status) {
+        if (status === "ai") return t("ai_mix_ai");
+        if (status === "non") return t("ai_mix_non");
+        return t("ai_mix_undet");
+      }
+
+      function renderAiMix() {
+        const host = document.getElementById("aiMixList");
+        const legend = document.getElementById("aiMixLegend");
+        host.textContent = "";
+        legend.textContent = "";
+        setText("aiMixNote", t("ai_mix_note"));
+        ["ai", "non", "undet"].forEach(function (status) {
+          const item = document.createElement("span");
+          const sw = document.createElement("i");
+          sw.className = "mix-swatch mix-" + status;
+          item.appendChild(sw);
+          item.appendChild(document.createTextNode(aiStatusLabel(status)));
+          legend.appendChild(item);
+        });
+
+        const rows = (state.segments && state.segments.rows) || [];
+        const codes = configCompanies().map(function (c) { return String(c.code); })
+          .filter(function (code) { return state.selected.has(code); });
+        if (!rows.length) {
+          host.appendChild(buildEmptyNote());
+          return;
+        }
+        const en = state.lang === "en";
+        codes.forEach(function (code) {
+          const list = rows.filter(function (r) { return String(r.company_code) === code; });
+          const block = document.createElement("section");
+          block.className = "mix-company";
+          const head = document.createElement("div");
+          head.className = "mix-company-head";
+          const h = document.createElement("h3");
+          h.appendChild(makeSwatch(code));
+          h.appendChild(document.createTextNode(companyLabelByCode(code)));
+          head.appendChild(h);
+          const badges = buildBadges("document_fact", null);
+          if (list.length && badges) head.appendChild(badges);
+          block.appendChild(head);
+          if (!list.length) {
+            block.appendChild(buildEmptyNote());
+            host.appendChild(block);
+            return;
+          }
+
+          const periods = Array.from(new Set(list.map(function (r) { return r.period; }))).sort();
+          periods.forEach(function (p) {
+            const pr = list.filter(function (r) { return r.period === p; });
+            const row = document.createElement("div");
+            row.className = "mix-row";
+            const period = document.createElement("span");
+            period.className = "mix-period";
+            period.textContent = p || "—";
+            const bar = document.createElement("div");
+            bar.className = "mix-bar";
+            pr.forEach(function (r) {
+              const seg = document.createElement("i");
+              const status = aiStatus(r.ai_related);
+              seg.className = "mix-" + status;
+              seg.style.flex = "0 0 " + Math.max(0, Math.min(100, Number(r.revenue_share_pct) || 0)) + "%";
+              seg.title = ((en && r.category_en) || r.category_zh) + " " + (r.revenue_share_pct == null ? "—" : r.revenue_share_pct + "%")
+                + " · " + aiStatusLabel(status);
+              bar.appendChild(seg);
+            });
+            // AI 相關占比：只要有一項無法判斷，整期就是無法判斷
+            const anyUndet = pr.some(function (r) { return aiStatus(r.ai_related) === "undet"; });
+            const aiSum = pr.reduce(function (s, r) {
+              return s + (aiStatus(r.ai_related) === "ai" ? (Number(r.revenue_share_pct) || 0) : 0);
+            }, 0);
+            const share = document.createElement("div");
+            share.className = "mix-share";
+            share.appendChild(document.createTextNode(t("ai_mix_share")));
+            const val = document.createElement("b");
+            val.textContent = anyUndet ? t("ai_mix_undet") : fmtPct(aiSum);
+            share.appendChild(val);
+            row.appendChild(period);
+            row.appendChild(bar);
+            row.appendChild(share);
+            block.appendChild(row);
+
+            const ul = document.createElement("ul");
+            ul.className = "mix-items";
+            pr.forEach(function (r) {
+              const status = aiStatus(r.ai_related);
+              const li = document.createElement("li");
+              const sw = document.createElement("i");
+              sw.className = "mix-swatch mix-" + status;
+              const name = document.createElement("span");
+              name.textContent = (en && r.category_en) || r.category_zh || "—";
+              const pct = document.createElement("span");
+              pct.className = "mix-pct";
+              pct.textContent = fmtPct(r.revenue_share_pct);
+              li.appendChild(sw);
+              li.appendChild(name);
+              li.appendChild(pct);
+              const reasonText = en ? (r.reason_en || (r.reason_zh ? t("ai_mix_reason_zh_only") : "")) : r.reason_zh;
+              if (reasonText) {
+                const reason = document.createElement("span");
+                reason.className = "mix-reason";
+                reason.textContent = reasonText;
+                if (en && !r.reason_en && r.reason_zh) reason.title = r.reason_zh;
+                li.appendChild(reason);
+              }
+              ul.appendChild(li);
+            });
+            block.appendChild(ul);
+          });
+
+          // 來源：同一份檔案同一頁只列一次
+          const seen = {};
+          const evidence = [];
+          list.forEach(function (r) {
+            const k = r.source_file + "#" + r.source_page;
+            if (!r.source_file || seen[k]) return;
+            seen[k] = true;
+            evidence.push({ company: code, source_file: r.source_file, source_page: r.source_page });
+          });
+          appendEvidence(block, evidence);
+          host.appendChild(block);
         });
       }
 
@@ -1916,52 +2340,93 @@
         box.appendChild(btn);
       }
 
+      // 09 資料說明：每一區左邊是標題，右邊是內容
       function renderSources() {
         const host = document.getElementById("sourcesBody");
         host.textContent = "";
-        function addBlock(titleKey, bodyKey) {
-          const h = document.createElement("div");
-          h.className = "source-head";
+        const en = state.lang === "en";
+
+        function addBlock(titleKey, content) {
+          const block = document.createElement("section");
+          block.className = "source-block";
+          const h = document.createElement("h3");
+          h.className = "overline";
           h.textContent = t(titleKey);
-          const p = document.createElement("div");
-          p.textContent = t(bodyKey);
-          host.appendChild(h);
-          host.appendChild(p);
+          const body = document.createElement("div");
+          (Array.isArray(content) ? content : [content]).forEach(function (c) {
+            if (typeof c === "string") {
+              const p = document.createElement("p");
+              p.textContent = c;
+              body.appendChild(p);
+            } else if (c) {
+              body.appendChild(c);
+            }
+          });
+          block.appendChild(h);
+          block.appendChild(body);
+          host.appendChild(block);
         }
-        addBlock("sources_financial", "sources_financial_body");
-        addBlock("sources_docs", "sources_docs_body");
-        addBlock("sources_jobs", "sources_jobs_body");
-        addBlock("sources_macro", "sources_macro_body");
 
-        const stmtTitle = document.createElement("div");
-        stmtTitle.className = "source-head";
-        stmtTitle.textContent = t("sources_statement");
-        host.appendChild(stmtTitle);
-        const companies = [];
-        if (state.config.focal) companies.push(state.config.focal);
-        (state.config.competitors || []).forEach(function (c) { companies.push(c); });
-        companies.forEach(function (c) {
-          const line = document.createElement("div");
-          const name = state.lang === "en" ? (c.name_en || c.name_zh) : (c.name_zh || c.name_en);
-          const basis = c.statement === "consolidated"
-            ? (state.lang === "en" ? "consolidated" : "合併")
-            : (state.lang === "en" ? "standalone" : "個體");
-          const reason = state.lang === "en" ? (c.reason_en || "") : (c.reason_zh || "");
-          line.textContent = name + " (" + c.code + ")：" + basis + " — " + reason;
-          host.appendChild(line);
+        // 兩欄清單：左邊名稱、右邊說明
+        function makeList(pairs, monoValue) {
+          const ul = document.createElement("ul");
+          ul.className = "source-list";
+          pairs.forEach(function (pair) {
+            const li = document.createElement("li");
+            const k = document.createElement("b");
+            k.textContent = pair[0];
+            const v = document.createElement("span");
+            if (monoValue) v.className = "mono";
+            v.textContent = pair[1];
+            li.appendChild(k);
+            li.appendChild(v);
+            ul.appendChild(li);
+          });
+          return ul;
+        }
+
+        addBlock("sources_financial", t("sources_financial_body"));
+        addBlock("sources_docs", t("sources_docs_body"));
+        addBlock("sources_macro", t("sources_macro_body"));
+        addBlock("sources_jobs", t("sources_jobs_body"));
+        addBlock("sources_segments", t("sources_segments_body"));
+
+        // 報表口徑：每家公司一行
+        const basisPairs = configCompanies().map(function (c) {
+          const full = state.config.focal && String(state.config.focal.code) === String(c.code)
+            ? state.config.focal
+            : (state.config.competitors || []).find(function (x) { return String(x.code) === String(c.code); }) || {};
+          const basis = full.statement === "consolidated" ? t("basis_consolidated") : t("basis_standalone");
+          const reason = en ? (full.reason_en || "") : (full.reason_zh || "");
+          return [companyLabelByCode(c.code), basis + (reason ? " — " + reason : "")];
         });
+        addBlock("sources_statement", makeList(basisPairs, false));
 
-        const meta = document.createElement("div");
-        meta.className = "source-meta";
-        const metricsAt = (state.metrics && state.metrics.meta && state.metrics.meta.generated_at) || "—";
-        const jobsAt = (state.jobs && state.jobs.generated_at) || "—";
-        meta.textContent = t("sources_metrics_gen") + "：" + metricsAt + "｜" + t("sources_jobs_gen") + "：" + jobsAt;
-        host.appendChild(meta);
+        // 指標公式（與 scripts/03_metrics.py 的計算一致）
+        addBlock("sources_formulas", makeList([
+          [t("metric_revenue_yoy"), t("formula_revenue_yoy")],
+          [t("metric_gross_margin"), t("formula_gross_margin")],
+          [t("metric_operating_margin"), t("formula_operating_margin")],
+          [t("metric_debt_ratio"), t("formula_debt_ratio")],
+          [t("metric_inventory_days"), t("formula_inventory_days")],
+          [t("metric_ocf_to_revenue"), t("formula_ocf_to_revenue")],
+        ], false));
 
-        const terms = document.createElement("div");
-        terms.className = "source-terms";
-        terms.textContent = t("sources_terms");
-        host.appendChild(terms);
+        const meta = state.metrics && state.metrics.meta;
+        addBlock("sources_scores", [
+          meta ? ((en ? meta.dimension_score_note_en : meta.dimension_score_note_zh) || "") : "",
+          t("sources_scores_extra"),
+        ]);
+
+        // 資料日期
+        const segAt = (state.segments && state.segments.rows && state.segments.rows[0] && state.segments.rows[0].collected_date) || "—";
+        addBlock("sources_dates", makeList([
+          [t("sources_metrics_gen"), (meta && meta.generated_at) || "—"],
+          [t("sources_jobs_gen"), (state.jobs && state.jobs.generated_at) || "—"],
+          [t("sources_segments_gen"), segAt],
+        ], true));
+
+        addBlock("sources_limits", [t("sources_limits_body"), t("sources_terms")]);
       }
 
       function seriesPoints(company, def) {
@@ -2438,7 +2903,7 @@
           if (a.date === b.date) return a.company.localeCompare(b.company);
           return a.date < b.date ? 1 : -1;
         });
-        rows.slice(0, 80).forEach(function (r) {
+        rows.forEach(function (r) {
           const tr = document.createElement("tr");
           ["date", "company"].forEach(function (k) {
             const td = document.createElement("td");
@@ -2501,6 +2966,18 @@
         const hideFinanceFilters = view !== "finance";
         document.getElementById("labelPeriod").parentElement.hidden = hideFinanceFilters;
         document.getElementById("labelRange").parentElement.hidden = hideFinanceFilters;
+        document.getElementById("frameworkControl").hidden = ANALYSIS_VIEWS.indexOf(view) < 0;
+        // 商業模式只分析焦點公司、資料說明與公司無關：這兩頁不顯示公司選擇
+        document.getElementById("labelCompanies").parentElement.hidden = COMPANY_FREE_VIEWS.indexOf(view) >= 0;
+        // 03、05 的產業層級分析不受公司選擇影響，提示使用者實際影響哪些區塊
+        const hintKey = COMPANY_HINTS[view];
+        const hint = document.getElementById("companyHint");
+        hint.hidden = !hintKey;
+        hint.textContent = hintKey ? t(hintKey) : "";
+        // 篩選列裡的控制項全部隱藏時，整條篩選列也隱藏
+        const toolbar = document.querySelector(".toolbar");
+        toolbar.hidden = Array.prototype.every.call(toolbar.children, function (el) { return el.hidden; });
+        applyFrameworks();
         const navMap = {
           overview: "navOverview",
           finance: "navFinance",
@@ -2536,7 +3013,51 @@
         }
         if (view === "bmc") renderBmc();
         if (view === "compete") renderCompete();
-        if (view === "strategy") renderStrategy();
+        if (view === "strategy") {
+          renderStrategy();
+          renderAiMix();
+        }
+      }
+
+      // 分析架構選擇：建立勾選按鈕（只顯示目前分頁有的架構）
+      function buildFrameworkChips() {
+        const wrap = document.getElementById("frameworkChips");
+        wrap.textContent = "";
+        FRAMEWORKS.forEach(function (fw) {
+          if (fw.view !== state.view) return;
+          const label = document.createElement("label");
+          label.className = "chip";
+          const input = document.createElement("input");
+          input.type = "checkbox";
+          input.checked = state.frameworks.has(fw.key);
+          input.addEventListener("change", function () {
+            if (input.checked) state.frameworks.add(fw.key);
+            else state.frameworks.delete(fw.key);
+            // 重畫目前分頁，讓重新顯示的圖表取得正確尺寸
+            setView(state.view);
+          });
+          const span = document.createElement("span");
+          span.textContent = t(fw.i18n);
+          label.appendChild(input);
+          label.appendChild(span);
+          wrap.appendChild(label);
+        });
+      }
+
+      // 依勾選狀態顯示或隱藏各分析區塊
+      function applyFrameworks() {
+        FRAMEWORKS.forEach(function (fw) {
+          const el = document.getElementById(fw.el);
+          if (el) el.hidden = !state.frameworks.has(fw.key);
+        });
+        const bmcEmpty = document.getElementById("bmcEmpty");
+        bmcEmpty.hidden = state.frameworks.has("bmc");
+        bmcEmpty.textContent = t("fw_hidden_note");
+        // 雷達圖與散布圖並排；只剩一個時改成整列
+        const pair = document.getElementById("panelRadar").parentElement;
+        const shown = ["radar", "scatter"].filter(function (k) { return state.frameworks.has(k); }).length;
+        pair.style.gridTemplateColumns = shown < 2 ? "minmax(0, 1fr)" : "";
+        if (ANALYSIS_VIEWS.indexOf(state.view) >= 0) buildFrameworkChips();
       }
 
       function applyI18n() {
@@ -2571,7 +3092,11 @@
         setText("titleNews", t("news_title"));
         setText("titleBmc", t("bmc_title"));
         setText("titleCompete", t("forces_title"));
-        setText("titleStrategy", t("strategy_title"));
+        setText("titleStrategy", t("timeline_title"));
+        setText("titleScatter", t("scatter_title"));
+        setText("titleAiMix", t("ai_mix_title"));
+        setText("labelFrameworks", t("fw_label"));
+        setText("strategyInvestNote", t("strategy_invest_note"));
         setText("titleRadar", t("chart_radar"));
         setText("titleCompetePeers", t("compete_peers_title"));
         setText("labelCompanies", t("filter_companies"));
@@ -2660,26 +3185,14 @@
         const asOf = state.metrics.companies[0] && state.metrics.companies[0].latest_ttm
           ? state.metrics.companies[0].latest_ttm.as_of : "";
         setText("asOfValue", asOf || "—");
+        setText("rankBasisNote", fillTemplate(t("rank_basis_note"), { date: asOf || "—" }));
         renderOverview();
         renderRanks();
         renderScores();
         renderTable();
         renderEmployerJobs();
         renderScenarioConclusion();
-        if (state.view === "finance") {
-          renderTrend();
-          renderCompare();
-        }
-        if (state.view === "jobs") renderJobs();
-        if (state.view === "sources") renderSources();
-        if (state.view === "pestel") {
-          renderMacroCharts();
-          renderPestel();
-          renderNews();
-        }
-        if (state.view === "bmc") renderBmc();
-        if (state.view === "compete") renderCompete();
-        if (state.view === "strategy") renderStrategy();
+        // 目前分頁的圖表與內容由 setView 負責畫
         setView(state.view);
       }
 
@@ -2784,7 +3297,8 @@
         const status = document.getElementById("status");
         status.hidden = false;
         status.classList.remove("error");
-        status.textContent = "Loading…";
+        // 語言對照表還沒載入，先依上次選的語言顯示
+        status.textContent = state.lang === "en" ? "Loading data…" : "載入資料中…";
         try {
           const pair = await Promise.all([
             loadJson("./i18n.json"),
@@ -2804,6 +3318,8 @@
           state.news = pair[5];
           state.macro = pair[6];
           state.docSources = pair[7];
+          // 產品別營收結構是選用資料：讀不到就顯示「資料不足」，不影響其他分頁
+          state.segments = await loadJson("./data/segments.json").catch(function () { return null; });
           if (state.config.scenarios && state.config.scenarios.investment) {
             applyScenario("investment");
           }
