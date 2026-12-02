@@ -4,8 +4,8 @@
     "theme_zh": "AI 相關產品",
     "theme_en": "AI-related products",
     "focal": "2454",
-    "note_zh": "尚無 data/macro/news.csv 與總體經濟數列；相關面向標示資料不足。職缺分析待 jobs.csv 蒐集後另產 jobs.json。",
-    "note_en": "No news.csv or macro series yet; those facets are marked insufficient data. Job analysis awaits jobs.csv."
+    "note_zh": "尚無 data/macro/news.csv 與總體經濟數列；相關面向標示資料不足。職缺已整理於 data/jobs.json。",
+    "note_en": "No news.csv or macro series yet; those facets are marked insufficient data. Jobs are organised in data/jobs.json."
   },
   "pestel": [
     {
@@ -413,8 +413,8 @@
       "en": "Under this team's weights (growth 25 / profitability 30 / strength 15 / efficiency 10 / cash flow 20), ASMedia ranks ahead on relative profitability and balance-sheet scores; MediaTek has the broadest AI product narrative but weaker relative cash-flow scores. Learning comparison only—not investment advice."
     },
     "employer": {
-      "zh": "在本組設定的權重下（成長30／獲利20／穩健30／效率10／現金流10），財務穩健權重提高，祥碩與聯詠相對有利；職缺面資料不足（jobs.csv尚未填寫），無法對照實際PM／PjM職缺。",
-      "en": "Under this team's weights (growth 30 / profitability 20 / strength 30 / efficiency 10 / cash flow 10), higher weight on financial strength favors ASMedia and Novatek relatively; job openings are insufficient data until jobs.csv is filled."
+      "zh": "在本組設定的權重下（成長30／獲利20／穩健30／效率10／現金流10），財務穩健權重提高，祥碩與聯詠相對有利；職缺面可見聯發科偏PM、瑞昱偏PjM，祥碩搜尋當日無公開PM／PjM職缺（見職缺探索）。",
+      "en": "Under this team's weights (growth 30 / profitability 20 / strength 30 / efficiency 10 / cash flow 10), higher weight on financial strength favors ASMedia and Novatek; job openings skew PM at MediaTek and PjM at Realtek, with no public PM/PjM openings for ASMedia on the search date (see Jobs)."
     },
     "partner": {
       "zh": "在本組設定的權重下（成長10／獲利20／穩健35／效率20／現金流15），更看重財務穩健與經營效率，祥碩相對突出；若合作主題是AI運算平台，聯發科文件揭露的雲端／邊緣布局較完整，但屬文件事實而非保證。",

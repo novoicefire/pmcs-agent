@@ -221,6 +221,31 @@
       border-radius: 999px; padding: 0.4rem 0.85rem; font: inherit; cursor: pointer; color: var(--ink);
     }
     .employer-jobs button:hover { border-color: var(--ink); }
+    .analysis-grid {
+      display: grid; gap: 0.75rem;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+    .analysis-card {
+      border: 1px solid var(--line); border-radius: 12px; padding: 0.85rem 0.95rem;
+      background: var(--white);
+    }
+    .analysis-card h3 {
+      margin: 0 0 0.45rem; font-size: 0.95rem; font-weight: 600;
+    }
+    .analysis-card p {
+      margin: 0.35rem 0; font-size: 0.9rem; line-height: 1.55; color: var(--ink);
+    }
+    .analysis-card .evidence {
+      margin-top: 0.45rem; font-size: 0.78rem; color: var(--ink-soft);
+      font-family: var(--font-mono);
+    }
+    .bmc-grid {
+      display: grid; gap: 0.65rem;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+    @media (max-width: 900px) {
+      .bmc-grid { grid-template-columns: 1fr; }
+    }
     @media (prefers-reduced-motion: reduce) { .bar > i { transition: none; } }
   </style>
 </head>
@@ -243,10 +268,13 @@
     <nav class="tabs" aria-label="Sections">
       <button type="button" id="navOverview" data-view="overview">總覽</button>
       <button type="button" id="navFinance" data-view="finance" aria-current="page">財務儀表板</button>
+      <button type="button" id="navPestel" data-view="pestel">總體環境</button>
+      <button type="button" id="navBmc" data-view="bmc">商業模式</button>
+      <button type="button" id="navCompete" data-view="compete">競爭分析</button>
+      <button type="button" id="navStrategy" data-view="strategy">策略布局</button>
       <button type="button" id="navJobs" data-view="jobs">職缺探索</button>
       <button type="button" id="navDecision" data-view="decision">決策面板</button>
       <button type="button" id="navSources" data-view="sources">資料說明</button>
-      <button type="button" disabled id="navLater">後續里程碑</button>
     </nav>
 
     <div id="status" class="panel status" hidden></div>
@@ -339,11 +367,51 @@
               <strong id="weightsTotalValue">100%</strong>
             </div>
             <div id="employerJobsBox" class="employer-jobs" hidden></div>
+            <div id="scenarioConclusionBox" class="employer-jobs" hidden></div>
           </div>
           <div class="panel">
             <h2 id="titleRank">綜合排名</h2>
             <div id="rankList" class="rank-list"></div>
           </div>
+        </div>
+      </div>
+
+      <div id="viewPestel" class="view" hidden>
+        <div class="panel">
+          <h2 id="titlePestel">總體環境</h2>
+          <p class="as-of" id="pestelNote"></p>
+          <div id="pestelGrid" class="analysis-grid"></div>
+        </div>
+      </div>
+
+      <div id="viewBmc" class="view" hidden>
+        <div class="panel">
+          <h2 id="titleBmc">商業模式</h2>
+          <div id="bmcGrid" class="bmc-grid"></div>
+        </div>
+      </div>
+
+      <div id="viewCompete" class="view" hidden>
+        <div class="panel">
+          <h2 id="titleCompete">競爭分析</h2>
+          <div id="forcesGrid" class="analysis-grid"></div>
+        </div>
+        <div class="grid-2">
+          <div class="panel">
+            <h2 id="titleRadar">構面雷達圖</h2>
+            <div class="chart-wrap"><canvas id="chartRadar"></canvas></div>
+          </div>
+          <div class="panel">
+            <h2 id="titleCompetePeers">優勢與最弱環節</h2>
+            <div id="competePeers" class="analysis-grid"></div>
+          </div>
+        </div>
+      </div>
+
+      <div id="viewStrategy" class="view" hidden>
+        <div class="panel">
+          <h2 id="titleStrategy">策略布局</h2>
+          <div id="strategyList" class="job-list"></div>
         </div>
       </div>
 
@@ -426,6 +494,7 @@
         trendChart: null,
         compareChart: null,
         jobs: null,
+        analysis: null,
         jobType: "all",
         jobLocation: "all",
         jobExperience: "all",
@@ -433,6 +502,7 @@
         jobQuery: "",
         jobCountChart: null,
         jobSkillChart: null,
+        radarChart: null,
       };
 
       const METRIC_DEFS = {
@@ -579,6 +649,220 @@
         if (state.compareChart) { state.compareChart.destroy(); state.compareChart = null; }
         if (state.jobCountChart) { state.jobCountChart.destroy(); state.jobCountChart = null; }
         if (state.jobSkillChart) { state.jobSkillChart.destroy(); state.jobSkillChart = null; }
+        if (state.radarChart) { state.radarChart.destroy(); state.radarChart = null; }
+      }
+
+      function bilingual(obj) {
+        if (!obj) return "";
+        return state.lang === "en" ? (obj.en || obj.zh || "") : (obj.zh || obj.en || "");
+      }
+
+      function tagLabel(tag) {
+        if (tag === "statement_fact") return t("tag_statement");
+        if (tag === "document_fact") return t("tag_document");
+        if (tag === "ai_inference") return t("tag_inference");
+        return tag || "";
+      }
+
+      function impactLabel(impact) {
+        if (impact === "opportunity") return t("impact_opportunity");
+        if (impact === "threat") return t("impact_threat");
+        return impact || "";
+      }
+
+      function intensityLabel(level) {
+        if (level === "high") return t("intensity_high");
+        if (level === "medium") return t("intensity_medium");
+        if (level === "low") return t("intensity_low");
+        return level || "";
+      }
+
+      function formatEvidence(list) {
+        if (!list || !list.length) return "";
+        return list.map(function (ev) {
+          const bits = [];
+          if (ev.source_file) bits.push(ev.source_file + (ev.source_page != null ? " p." + ev.source_page : ""));
+          else if (ev.file) bits.push(ev.file + (ev.as_of ? " @" + ev.as_of : ""));
+          else if (ev.company) bits.push(String(ev.company));
+          return bits.join(" ");
+        }).filter(Boolean).join("；");
+      }
+
+      function appendAnalysisCard(host, title, body, tag, impact, evidence) {
+        const card = document.createElement("article");
+        card.className = "analysis-card";
+        const h = document.createElement("h3");
+        h.textContent = title;
+        card.appendChild(h);
+        const badges = document.createElement("div");
+        badges.className = "job-badges";
+        if (tag) {
+          const b1 = document.createElement("span");
+          b1.className = "job-badge";
+          b1.textContent = tagLabel(tag);
+          badges.appendChild(b1);
+        }
+        if (impact) {
+          const b2 = document.createElement("span");
+          b2.className = impact === "opportunity" ? "job-badge type-pm" : "job-badge ai-yes";
+          b2.textContent = impactLabel(impact);
+          badges.appendChild(b2);
+        }
+        if (badges.childNodes.length) card.appendChild(badges);
+        const p = document.createElement("p");
+        p.textContent = body;
+        card.appendChild(p);
+        const evText = formatEvidence(evidence);
+        if (evText) {
+          const ev = document.createElement("div");
+          ev.className = "evidence";
+          ev.textContent = t("evidence_label") + "：" + evText;
+          card.appendChild(ev);
+        }
+        host.appendChild(card);
+      }
+
+      function renderPestel() {
+        const host = document.getElementById("pestelGrid");
+        host.textContent = "";
+        const meta = state.analysis && state.analysis.meta;
+        setText("pestelNote", meta
+          ? ((state.lang === "en" ? meta.note_en : meta.note_zh) || "")
+          : "");
+        const items = (state.analysis && state.analysis.pestel) || [];
+        const order = ["political", "economic", "social", "technological", "environmental", "legal"];
+        order.forEach(function (factor) {
+          items.filter(function (x) { return x.factor === factor; }).forEach(function (item) {
+            appendAnalysisCard(
+              host,
+              t("pestel_" + factor),
+              bilingual(item.text),
+              item.tag,
+              item.impact,
+              item.evidence
+            );
+          });
+        });
+      }
+
+      function renderBmc() {
+        const host = document.getElementById("bmcGrid");
+        host.textContent = "";
+        ((state.analysis && state.analysis.bmc) || []).forEach(function (item) {
+          appendAnalysisCard(
+            host,
+            t("bmc_" + item.block) || item.block,
+            bilingual(item.text),
+            item.tag,
+            null,
+            item.evidence
+          );
+        });
+      }
+
+      function renderCompete() {
+        const forcesHost = document.getElementById("forcesGrid");
+        forcesHost.textContent = "";
+        ((state.analysis && state.analysis.five_forces) || []).forEach(function (item) {
+          const title = (t("force_" + item.force) || item.force)
+            + "（" + t("intensity_label") + "：" + intensityLabel(item.intensity) + "）";
+          appendAnalysisCard(forcesHost, title, bilingual(item.text), item.tag, null, item.evidence);
+        });
+
+        const peers = document.getElementById("competePeers");
+        peers.textContent = "";
+        ((state.analysis && state.analysis.competitors) || []).forEach(function (c) {
+          if (!state.selected.has(String(c.company_code))) return;
+          const card = document.createElement("article");
+          card.className = "analysis-card";
+          const h = document.createElement("h3");
+          h.textContent = companyLabelByCode(c.company_code);
+          card.appendChild(h);
+          const badge = document.createElement("span");
+          badge.className = "job-badge";
+          badge.textContent = tagLabel(c.tag);
+          card.appendChild(badge);
+          const s = document.createElement("p");
+          s.textContent = t("strength_label") + "：" + (state.lang === "en" ? c.strength_en : c.strength_zh);
+          const w = document.createElement("p");
+          w.textContent = t("weakness_label") + "：" + (state.lang === "en" ? c.weakness_en : c.weakness_zh);
+          card.appendChild(s);
+          card.appendChild(w);
+          const evText = formatEvidence(c.evidence);
+          if (evText) {
+            const ev = document.createElement("div");
+            ev.className = "evidence";
+            ev.textContent = t("evidence_label") + "：" + evText;
+            card.appendChild(ev);
+          }
+          peers.appendChild(card);
+        });
+
+        if (state.radarChart) { state.radarChart.destroy(); state.radarChart = null; }
+        const companies = selectedCompanies();
+        const labels = DIMS.map(function (d) { return t(d[1]); });
+        state.radarChart = new Chart(document.getElementById("chartRadar"), {
+          type: "radar",
+          data: {
+            labels: labels,
+            datasets: companies.map(function (c, idx) {
+              return {
+                label: companyName(c),
+                data: DIMS.map(function (d) {
+                  const sc = c.dimension_scores ? c.dimension_scores[d[0]] : null;
+                  return sc == null ? 0 : sc;
+                }),
+                borderColor: COLORS[idx % COLORS.length],
+                backgroundColor: COLORS[idx % COLORS.length] + "33",
+                pointBackgroundColor: COLORS[idx % COLORS.length],
+              };
+            }),
+          },
+          options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            scales: { r: { min: 0, max: 100, ticks: { stepSize: 20 } } },
+            plugins: { legend: { position: "bottom" } },
+          },
+        });
+      }
+
+      function renderStrategy() {
+        const host = document.getElementById("strategyList");
+        host.textContent = "";
+        ((state.analysis && state.analysis.strategy) || []).forEach(function (item) {
+          if (!state.selected.has(String(item.company_code))) return;
+          appendAnalysisCard(
+            host,
+            companyLabelByCode(item.company_code) + " · " + (item.period || ""),
+            bilingual(item.text),
+            item.tag,
+            null,
+            item.evidence
+          );
+        });
+      }
+
+      function renderScenarioConclusion() {
+        const box = document.getElementById("scenarioConclusionBox");
+        const scenarios = state.analysis && state.analysis.scenarios;
+        if (!scenarios || !scenarios[state.scenario]) {
+          box.hidden = true;
+          box.textContent = "";
+          return;
+        }
+        box.hidden = false;
+        box.textContent = "";
+        const title = document.createElement("div");
+        title.style.fontWeight = "600";
+        title.style.marginBottom = "0.35rem";
+        title.textContent = t("scenario_conclusion");
+        const body = document.createElement("div");
+        body.style.fontSize = "0.9rem";
+        body.style.lineHeight = "1.55";
+        body.textContent = bilingual(scenarios[state.scenario]);
+        box.appendChild(title);
+        box.appendChild(body);
       }
 
       function configCompanies() {
@@ -1058,6 +1342,7 @@
             renderRanks();
             renderOverview();
             renderEmployerJobs();
+            renderScenarioConclusion();
           });
           const out = document.createElement("output");
           out.setAttribute("data-out", key);
@@ -1086,6 +1371,7 @@
             renderRanks();
             renderOverview();
             renderEmployerJobs();
+            renderScenarioConclusion();
           });
           wrap.appendChild(btn);
         });
@@ -1333,11 +1619,27 @@
         document.getElementById("viewDecision").hidden = view !== "decision";
         document.getElementById("viewJobs").hidden = view !== "jobs";
         document.getElementById("viewSources").hidden = view !== "sources";
+        document.getElementById("viewPestel").hidden = view !== "pestel";
+        document.getElementById("viewBmc").hidden = view !== "bmc";
+        document.getElementById("viewCompete").hidden = view !== "compete";
+        document.getElementById("viewStrategy").hidden = view !== "strategy";
         document.getElementById("metricControl").hidden = view !== "finance";
-        document.getElementById("labelPeriod").parentElement.hidden = (view === "jobs" || view === "sources");
-        document.getElementById("labelRange").parentElement.hidden = (view === "jobs" || view === "sources");
-        ["overview", "finance", "jobs", "decision", "sources"].forEach(function (v) {
-          const btn = document.getElementById("nav" + v.charAt(0).toUpperCase() + v.slice(1));
+        const hideFinanceFilters = (view !== "overview" && view !== "finance" && view !== "decision");
+        document.getElementById("labelPeriod").parentElement.hidden = hideFinanceFilters;
+        document.getElementById("labelRange").parentElement.hidden = hideFinanceFilters;
+        const navMap = {
+          overview: "navOverview",
+          finance: "navFinance",
+          pestel: "navPestel",
+          bmc: "navBmc",
+          compete: "navCompete",
+          strategy: "navStrategy",
+          jobs: "navJobs",
+          decision: "navDecision",
+          sources: "navSources",
+        };
+        Object.keys(navMap).forEach(function (v) {
+          const btn = document.getElementById(navMap[v]);
           if (!btn) return;
           if (state.view === v) btn.setAttribute("aria-current", "page");
           else btn.removeAttribute("aria-current");
@@ -1347,15 +1649,16 @@
           renderTrend();
           renderCompare();
         }
-        if (view === "jobs") {
-          renderJobs();
-        }
+        if (view === "jobs") renderJobs();
         if (view === "decision") {
           renderEmployerJobs();
+          renderScenarioConclusion();
         }
-        if (view === "sources") {
-          renderSources();
-        }
+        if (view === "sources") renderSources();
+        if (view === "pestel") renderPestel();
+        if (view === "bmc") renderBmc();
+        if (view === "compete") renderCompete();
+        if (view === "strategy") renderStrategy();
       }
 
       function applyI18n() {
@@ -1368,11 +1671,20 @@
         setText("btnEn", t("lang_en"));
         setText("navOverview", t("nav_overview"));
         setText("navFinance", t("nav_finance"));
+        setText("navPestel", t("nav_pestel"));
+        setText("navBmc", t("nav_bmc"));
+        setText("navCompete", t("nav_compete"));
+        setText("navStrategy", t("nav_strategy"));
         setText("navJobs", t("nav_jobs"));
         setText("navDecision", t("nav_decision"));
         setText("navSources", t("nav_sources"));
-        setText("navLater", t("nav_later"));
         setText("titleSources", t("sources_title"));
+        setText("titlePestel", t("pestel_title"));
+        setText("titleBmc", t("bmc_title"));
+        setText("titleCompete", t("compete_title"));
+        setText("titleStrategy", t("strategy_title"));
+        setText("titleRadar", t("chart_radar"));
+        setText("titleCompetePeers", t("compete_title"));
         setText("labelCompanies", t("filter_companies"));
         setText("labelPeriod", t("filter_period"));
         setText("labelRange", t("filter_range"));
@@ -1457,16 +1769,17 @@
         renderScores();
         renderTable();
         renderEmployerJobs();
+        renderScenarioConclusion();
         if (state.view === "finance") {
           renderTrend();
           renderCompare();
         }
-        if (state.view === "jobs") {
-          renderJobs();
-        }
-        if (state.view === "sources") {
-          renderSources();
-        }
+        if (state.view === "jobs") renderJobs();
+        if (state.view === "sources") renderSources();
+        if (state.view === "pestel") renderPestel();
+        if (state.view === "bmc") renderBmc();
+        if (state.view === "compete") renderCompete();
+        if (state.view === "strategy") renderStrategy();
         setView(state.view);
       }
 
@@ -1493,6 +1806,10 @@
         });
         document.getElementById("navOverview").addEventListener("click", function () { setView("overview"); });
         document.getElementById("navFinance").addEventListener("click", function () { setView("finance"); });
+        document.getElementById("navPestel").addEventListener("click", function () { setView("pestel"); });
+        document.getElementById("navBmc").addEventListener("click", function () { setView("bmc"); });
+        document.getElementById("navCompete").addEventListener("click", function () { setView("compete"); });
+        document.getElementById("navStrategy").addEventListener("click", function () { setView("strategy"); });
         document.getElementById("navJobs").addEventListener("click", function () { setView("jobs"); });
         document.getElementById("navDecision").addEventListener("click", function () { setView("decision"); });
         document.getElementById("navSources").addEventListener("click", function () { setView("sources"); });
@@ -1552,11 +1869,13 @@
             loadJson("./data/config.json"),
             loadJson("./data/metrics.json"),
             loadJson("./data/jobs.json"),
+            loadJson("./data/analysis.json"),
           ]);
           state.i18n = pair[0];
           state.config = pair[1];
           state.metrics = pair[2];
           state.jobs = pair[3];
+          state.analysis = pair[4];
           if (state.config.scenarios && state.config.scenarios.investment) {
             applyScenario("investment");
           }
