@@ -70,9 +70,11 @@
   },
   "sources_macro": { "zh": "總體與新聞", "en": "Macro & news" },
   "sources_macro_body": {
-    "zh": "本組目前尚未匯入總體經濟數列與 news.csv；相關分析標示資料不足。",
-    "en": "This team has not yet imported macro series or news.csv; related analysis is marked insufficient data."
+    "zh": "產業新聞見 data/macro/news.csv（每家公司至少 5 則，含連結與 PESTEL 分類）。官方 GDP／匯率等總體數列尚未匯入，量化對照仍標資料不足。",
+    "en": "Industry news is in data/macro/news.csv (≥5 items per company with links and PESTEL tags). Official GDP/FX series are not imported yet, so quantitative macro comparisons remain insufficient."
   },
+  "news_title": { "zh": "產業新聞（手動蒐集）", "en": "Industry news (collected by hand)" },
+  "news_empty": { "zh": "沒有符合目前公司篩選的新聞。", "en": "No news matches the selected companies." },
   "sources_statement": { "zh": "報表口徑", "en": "Statement basis" },
   "sources_metrics_gen": { "zh": "指標產生日", "en": "Metrics generated" },
   "sources_jobs_gen": { "zh": "職缺整理日", "en": "Jobs organised" },

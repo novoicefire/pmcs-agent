@@ -4,8 +4,8 @@
     "theme_zh": "AI 相關產品",
     "theme_en": "AI-related products",
     "focal": "2454",
-    "note_zh": "尚無 data/macro/news.csv 與總體經濟數列；相關面向標示資料不足。職缺已整理於 data/jobs.json。",
-    "note_en": "No news.csv or macro series yet; those facets are marked insufficient data. Jobs are organised in data/jobs.json."
+    "note_zh": "產業新聞已整理於 data/macro/news.csv（每家5則）；官方總體經濟數列（GDP／匯率圖）仍未匯入，相關量化對照標示資料不足。職缺見 data/jobs.json。",
+    "note_en": "Industry news is in data/macro/news.csv (5 items per company); official macro series (GDP/FX charts) are still missing, so quantitative macro comparisons remain insufficient. Jobs: data/jobs.json."
   },
   "pestel": [
     {
@@ -79,12 +79,15 @@
     {
       "factor": "social",
       "impact": "opportunity",
-      "tag": "ai_inference",
+      "tag": "document_fact",
       "text": {
-        "zh": "資料不足：尚未建立 data/macro/news.csv，無法用產業新聞補強社會趨勢證據。",
-        "en": "Insufficient data: data/macro/news.csv is not yet available to support social-trend evidence from industry news."
+        "zh": "產業新聞顯示終端與智慧家庭場景持續導入邊緣AI：瑞昱於展會強調AIoT攝影機／家庭娛樂SoC，祥碩則展示可外接GPU的USB4邊緣算力擴充，反映消費與邊緣裝置對即時AI體驗的需求上升。",
+        "en": "Industry news shows edge-AI entering end devices and smart-home scenes: Realtek highlights AIoT camera/home-entertainment SoCs at trade shows, while ASMedia shows USB4 eGPU expansion—signaling rising demand for on-device AI experiences."
       },
-      "evidence": []
+      "evidence": [
+        { "file": "data/macro/news.csv", "url": "https://www.realtek.com/Article/NewsDetail?app_id=18&id=4772", "date": "2026-03-10" },
+        { "file": "data/macro/news.csv", "url": "https://www.asmedia.com.tw/zh-Hant/news-main/260105.html", "date": "2026-01-05" }
+      ]
     },
     {
       "factor": "technological",
@@ -136,12 +139,15 @@
     {
       "factor": "legal",
       "impact": "threat",
-      "tag": "ai_inference",
+      "tag": "document_fact",
       "text": {
-        "zh": "資料不足：本次摘錄未涵蓋出口管制、隱私或AI專法之具體法律事件；僅能 generically 認知半導體出口與合規為潛在風險，證據不足故不展開。",
-        "en": "Insufficient data: extracts do not cover concrete export-control, privacy or AI-law cases; semiconductor compliance is a potential risk but lacks evidence here."
+        "zh": "聯詠法說相關報導提到美國關稅與政策變化會影響客戶拉貨與展望，顯示貿易／關稅規則變動仍是同組營運需追蹤的政策法律風險；惟本組未另蒐集正式法規條文全文。",
+        "en": "Novatek earnings coverage notes U.S. tariffs and policy shifts affecting pull-ins and outlooks, so trade/tariff rules remain a tracked policy-legal risk; this team did not collect full statute texts."
       },
-      "evidence": []
+      "evidence": [
+        { "file": "data/macro/news.csv", "url": "https://money.udn.com/money/story/5612/8921933", "date": "2025-08-06" },
+        { "file": "data/macro/news.csv", "url": "https://news.cnyes.com/news/id/5965054", "date": "2025-05-07" }
+      ]
     }
   ],
   "bmc": [

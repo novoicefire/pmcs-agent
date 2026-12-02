@@ -382,6 +382,10 @@
           <p class="as-of" id="pestelNote"></p>
           <div id="pestelGrid" class="analysis-grid"></div>
         </div>
+        <div class="panel">
+          <h2 id="titleNews">產業新聞</h2>
+          <div id="newsList" class="job-list"></div>
+        </div>
       </div>
 
       <div id="viewBmc" class="view" hidden>
@@ -495,6 +499,7 @@
         compareChart: null,
         jobs: null,
         analysis: null,
+        news: null,
         jobType: "all",
         jobLocation: "all",
         jobExperience: "all",
@@ -682,10 +687,76 @@
         return list.map(function (ev) {
           const bits = [];
           if (ev.source_file) bits.push(ev.source_file + (ev.source_page != null ? " p." + ev.source_page : ""));
+          else if (ev.url) bits.push((ev.file || "news") + (ev.date ? " @" + ev.date : ""));
           else if (ev.file) bits.push(ev.file + (ev.as_of ? " @" + ev.as_of : ""));
           else if (ev.company) bits.push(String(ev.company));
           return bits.join(" ");
         }).filter(Boolean).join("；");
+      }
+
+      function pestelFactorLabel(factor) {
+        const key = "pestel_" + factor;
+        return t(key) !== key ? t(key) : factor;
+      }
+
+      function renderNews() {
+        const host = document.getElementById("newsList");
+        host.textContent = "";
+        const items = ((state.news && state.news.items) || []).filter(function (n) {
+          return state.selected.has(String(n.company_code));
+        }).slice().sort(function (a, b) {
+          return String(b.date).localeCompare(String(a.date));
+        });
+        if (!items.length) {
+          const empty = document.createElement("div");
+          empty.className = "job-empty";
+          empty.textContent = t("news_empty");
+          host.appendChild(empty);
+          return;
+        }
+        items.forEach(function (n) {
+          const card = document.createElement("article");
+          card.className = "job-card";
+          const head = document.createElement("div");
+          head.className = "job-card-head";
+          const title = document.createElement("h3");
+          title.className = "job-card-title";
+          title.textContent = n.title || "—";
+          const badges = document.createElement("div");
+          badges.className = "job-badges";
+          const b1 = document.createElement("span");
+          b1.className = "job-badge";
+          b1.textContent = pestelFactorLabel(n.pestel_factor);
+          badges.appendChild(b1);
+          head.appendChild(title);
+          head.appendChild(badges);
+          card.appendChild(head);
+          const kv = document.createElement("div");
+          kv.className = "job-kv";
+          function addLine(label, value) {
+            const line = document.createElement("div");
+            const strong = document.createElement("b");
+            strong.textContent = label + "：";
+            line.appendChild(strong);
+            line.appendChild(document.createTextNode(value == null || value === "" ? "—" : String(value)));
+            kv.appendChild(line);
+          }
+          addLine(t("col_company"), companyLabelByCode(n.company_code));
+          addLine(t("jobs_collected"), n.date);
+          addLine(t("jobs_source"), n.source);
+          if (n.notes) addLine(t("analysis_note"), n.notes);
+          card.appendChild(kv);
+          if (n.url) {
+            const link = document.createElement("a");
+            link.className = "job-link";
+            link.href = n.url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = t("jobs_open_link");
+            card.appendChild(link);
+          }
+          host.appendChild(card);
+        });
       }
 
       function appendAnalysisCard(host, title, body, tag, impact, evidence) {
@@ -1655,7 +1726,10 @@
           renderScenarioConclusion();
         }
         if (view === "sources") renderSources();
-        if (view === "pestel") renderPestel();
+        if (view === "pestel") {
+          renderPestel();
+          renderNews();
+        }
         if (view === "bmc") renderBmc();
         if (view === "compete") renderCompete();
         if (view === "strategy") renderStrategy();
@@ -1680,6 +1754,7 @@
         setText("navSources", t("nav_sources"));
         setText("titleSources", t("sources_title"));
         setText("titlePestel", t("pestel_title"));
+        setText("titleNews", t("news_title"));
         setText("titleBmc", t("bmc_title"));
         setText("titleCompete", t("compete_title"));
         setText("titleStrategy", t("strategy_title"));
@@ -1776,7 +1851,10 @@
         }
         if (state.view === "jobs") renderJobs();
         if (state.view === "sources") renderSources();
-        if (state.view === "pestel") renderPestel();
+        if (state.view === "pestel") {
+          renderPestel();
+          renderNews();
+        }
         if (state.view === "bmc") renderBmc();
         if (state.view === "compete") renderCompete();
         if (state.view === "strategy") renderStrategy();
@@ -1870,12 +1948,14 @@
             loadJson("./data/metrics.json"),
             loadJson("./data/jobs.json"),
             loadJson("./data/analysis.json"),
+            loadJson("./data/news.json"),
           ]);
           state.i18n = pair[0];
           state.config = pair[1];
           state.metrics = pair[2];
           state.jobs = pair[3];
           state.analysis = pair[4];
+          state.news = pair[5];
           if (state.config.scenarios && state.config.scenarios.investment) {
             applyScenario("investment");
           }
