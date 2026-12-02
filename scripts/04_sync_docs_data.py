@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC_FILES = [
     ROOT / "data" / "metrics.json",
     ROOT / "data" / "analysis.json",
+    ROOT / "data" / "manual" / "doc_sources.json",
     ROOT / "config.json",
 ]
 DEST = ROOT / "docs" / "data"

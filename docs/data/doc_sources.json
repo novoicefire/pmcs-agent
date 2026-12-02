@@ -1,0 +1,62 @@
+{
+  "_note_zh": "訪客看不到本機 PDF；此表對應到公開資訊觀測站或公司投資人關係頁。檔名仍供組內追溯。",
+  "_note_en": "Visitors cannot open local PDFs; map each file to a public MOPS or IR page. Filenames remain for team traceability.",
+  "documents": [
+    {
+      "company_code": "2454",
+      "source_file": "annual_2025.pdf",
+      "label_zh": "聯發科 2025 年報（公開資訊觀測站）",
+      "label_en": "MediaTek 2025 annual report (MOPS)",
+      "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=2454&filename=2025_2454_20260529F04.pdf"
+    },
+    {
+      "company_code": "2454",
+      "source_file": "ir_2025q4.pdf",
+      "label_zh": "聯發科法說會簡報（投資人關係）",
+      "label_en": "MediaTek investor presentation (IR)",
+      "url": "https://www.mediatek.com/investor-relations"
+    },
+    {
+      "company_code": "3034",
+      "source_file": "annual_2025.pdf",
+      "label_zh": "聯詠 2025 年報（公開資訊觀測站）",
+      "label_en": "Novatek 2025 annual report (MOPS)",
+      "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=3034&filename=2025_3034_20260529F04.pdf"
+    },
+    {
+      "company_code": "3034",
+      "source_file": "ir_2025q4.pdf",
+      "label_zh": "聯詠法說會簡報（投資人關係）",
+      "label_en": "Novatek investor presentation (IR)",
+      "url": "https://www.novatek.com.tw/zh-tw/investor"
+    },
+    {
+      "company_code": "2379",
+      "source_file": "annual_2025.pdf",
+      "label_zh": "瑞昱 2025 年報（公開資訊觀測站）",
+      "label_en": "Realtek 2025 annual report (MOPS)",
+      "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=2379&filename=2025_2379_20260527F04.pdf"
+    },
+    {
+      "company_code": "2379",
+      "source_file": "ir_2025q4.pdf",
+      "label_zh": "瑞昱法說會簡報（投資人關係）",
+      "label_en": "Realtek investor presentation (IR)",
+      "url": "https://www.realtek.com/zh/investor-relations"
+    },
+    {
+      "company_code": "5269",
+      "source_file": "annual_2025.pdf",
+      "label_zh": "祥碩 2025 年報（公開資訊觀測站）",
+      "label_en": "ASMedia 2025 annual report (MOPS)",
+      "url": "https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=F&co_id=5269&filename=2025_5269_20260617F04.pdf"
+    },
+    {
+      "company_code": "5269",
+      "source_file": "ir_2025q1.pdf",
+      "label_zh": "祥碩法說會簡報（投資人關係）",
+      "label_en": "ASMedia investor presentation (IR)",
+      "url": "https://www.asmedia.com.tw/zh-Hant/investor"
+    }
+  ]
+}

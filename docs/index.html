@@ -236,9 +236,13 @@
       margin: 0.35rem 0; font-size: 0.9rem; line-height: 1.55; color: var(--ink);
     }
     .analysis-card .evidence {
-      margin-top: 0.45rem; font-size: 0.78rem; color: var(--ink-soft);
-      font-family: var(--font-mono);
+      margin-top: 0.45rem; font-size: 0.82rem; color: var(--ink-soft);
+      line-height: 1.45;
     }
+    .analysis-card .evidence a {
+      color: var(--teal); text-decoration: none; font-weight: 500;
+    }
+    .analysis-card .evidence a:hover { text-decoration: underline; }
     .bmc-grid {
       display: grid; gap: 0.65rem;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -511,6 +515,7 @@
         analysis: null,
         news: null,
         macro: null,
+        docSources: null,
         jobType: "all",
         jobLocation: "all",
         jobExperience: "all",
@@ -762,63 +767,134 @@
         return hit && hit.title ? hit.title : "";
       }
 
-      // 依 PRD：文件事實顯示檔名＋頁碼；財報顯示公司＋期間；新聞顯示日期／標題（不顯示內部路徑）
-      function formatEvidence(list) {
-        if (!list || !list.length) return "";
+      function companyCodeFromEvidence(ev) {
+        if (ev && ev.company) return String(ev.company);
+        const file = String((ev && ev.file) || "");
+        const m = file.match(/data\/docs\/(\d+)\//);
+        return m ? m[1] : "";
+      }
+
+      function lookupDocSource(companyCode, sourceFile) {
+        const docs = (state.docSources && state.docSources.documents) || [];
+        let hit = docs.find(function (d) {
+          return String(d.company_code) === String(companyCode) && d.source_file === sourceFile;
+        });
+        if (hit) return hit;
+        if (sourceFile && String(sourceFile).indexOf("ir_") === 0) {
+          hit = docs.find(function (d) {
+            return String(d.company_code) === String(companyCode)
+              && String(d.source_file).indexOf("ir_") === 0;
+          });
+        }
+        return hit || null;
+      }
+
+      // 訪客向來源：可點公開連結；仍附頁碼／檔名供追溯（PRD 文件事實）
+      function describeEvidenceItem(ev) {
+        if (!ev) return null;
         const en = state.lang === "en";
-        const sep = en ? "; " : "；";
-        return list.map(function (ev) {
-          if (!ev) return "";
-          if (ev.source_file) {
-            if (ev.source_page == null || ev.source_page === "") return ev.source_file;
-            return en
-              ? (ev.source_file + ", p." + ev.source_page)
-              : (ev.source_file + "，第 " + ev.source_page + " 頁");
+        if (ev.source_file) {
+          const code = companyCodeFromEvidence(ev);
+          const doc = lookupDocSource(code, ev.source_file);
+          const page = (ev.source_page != null && ev.source_page !== "")
+            ? (en ? (", p." + ev.source_page) : ("，第 " + ev.source_page + " 頁"))
+            : "";
+          const label = doc
+            ? ((en ? doc.label_en : doc.label_zh) + page)
+            : (ev.source_file + page);
+          return {
+            text: label,
+            url: doc && doc.url ? doc.url : "",
+            title: ev.source_file + (ev.source_page != null ? " p." + ev.source_page : ""),
+          };
+        }
+        const file = String(ev.file || "");
+        if (ev.url || file.indexOf("news.csv") >= 0) {
+          const title = newsTitleFor(ev);
+          const date = ev.date || "";
+          let text;
+          if (title && date) {
+            text = en ? ("News (" + date + "): " + title) : ("產業新聞（" + date + "）：" + title);
+          } else if (title) {
+            text = en ? ("News: " + title) : ("產業新聞：" + title);
+          } else if (date) {
+            text = en ? ("Industry news dated " + date) : ("產業新聞（" + date + "）");
+          } else {
+            text = en ? "Industry news" : "產業新聞";
           }
-          const file = String(ev.file || "");
-          if (ev.url || file.indexOf("news.csv") >= 0) {
-            const title = newsTitleFor(ev);
-            const date = ev.date || "";
-            if (title && date) {
-              return en
-                ? ("News (" + date + "): " + title)
-                : ("產業新聞（" + date + "）：" + title);
-            }
-            if (title) return en ? ("News: " + title) : ("產業新聞：" + title);
-            if (date) return en ? ("Industry news dated " + date) : ("產業新聞（" + date + "）");
-            return en ? "Industry news" : "產業新聞";
+          return { text: text, url: ev.url || "", title: "" };
+        }
+        if (file.indexOf("metrics.json") >= 0) {
+          const co = resolveCompanyLabel(ev.company);
+          const asOf = ev.as_of || "";
+          let text;
+          if (co && asOf) {
+            text = en
+              ? ("Financial metrics — " + co + ", as of " + asOf)
+              : ("財報指標 — " + co + "，截至 " + asOf);
+          } else if (asOf) {
+            text = en
+              ? ("Financial metrics as of " + asOf)
+              : ("財報指標，截至 " + asOf);
+          } else if (co) {
+            text = en ? ("Financial metrics — " + co) : ("財報指標 — " + co);
+          } else {
+            text = en ? "Financial metrics" : "財報指標";
           }
-          if (file.indexOf("metrics.json") >= 0) {
-            const co = resolveCompanyLabel(ev.company);
-            const asOf = ev.as_of || "";
-            if (co && asOf) {
-              return en
-                ? ("Financial metrics — " + co + ", as of " + asOf)
-                : ("財報指標 — " + co + "，截至 " + asOf);
-            }
-            if (asOf) {
-              return en
-                ? ("Financial metrics as of " + asOf)
-                : ("財報指標，截至 " + asOf);
-            }
-            if (co) return en ? ("Financial metrics — " + co) : ("財報指標 — " + co);
-            return en ? "Financial metrics" : "財報指標";
-          }
-          if (file.indexOf("macro") >= 0) {
-            return en
+          return { text: text, url: "", title: "" };
+        }
+        if (file.indexOf("macro") >= 0) {
+          const sources = (state.macro && state.macro.sources) || [];
+          const first = sources[0] || null;
+          return {
+            text: en
               ? "DGBAS open macro data (GDP / FX)"
-              : "行政院主計總處總體經濟公開資料（經濟成長／匯率）";
+              : "行政院主計總處總體經濟公開資料（經濟成長／匯率）",
+            url: first && first.url ? first.url : "https://data.gov.tw/dataset/6799",
+            title: "",
+          };
+        }
+        if (file.indexOf("segments") >= 0) {
+          return {
+            text: en
+              ? "Product revenue mix (from annual report disclosures)"
+              : "產品別營收比重（來自年報揭露）",
+            url: "",
+            title: "",
+          };
+        }
+        const bits = [];
+        if (ev.company) bits.push(resolveCompanyLabel(ev.company));
+        if (ev.as_of) bits.push(en ? ("as of " + ev.as_of) : ("截至 " + ev.as_of));
+        if (!bits.length) return null;
+        return { text: bits.join(en ? ", " : "，"), url: "", title: "" };
+      }
+
+      function appendEvidence(host, list) {
+        if (!list || !list.length) return;
+        const items = list.map(describeEvidenceItem).filter(Boolean);
+        if (!items.length) return;
+        const ev = document.createElement("div");
+        ev.className = "evidence";
+        ev.appendChild(document.createTextNode(t("evidence_label") + "："));
+        items.forEach(function (item, idx) {
+          if (idx > 0) ev.appendChild(document.createTextNode(state.lang === "en" ? "; " : "；"));
+          if (item.url) {
+            const a = document.createElement("a");
+            a.href = item.url;
+            a.target = "_blank";
+            a.rel = "noopener noreferrer";
+            a.textContent = item.text;
+            if (item.title) a.title = item.title;
+            ev.appendChild(a);
+          } else {
+            const span = document.createElement("span");
+            span.textContent = item.text;
+            if (item.title) span.title = item.title;
+            ev.appendChild(span);
           }
-          if (file.indexOf("segments") >= 0) {
-            return en
-              ? "Product revenue mix (manual table)"
-              : "產品別營收比重（手動整理）";
-          }
-          const bits = [];
-          if (ev.company) bits.push(resolveCompanyLabel(ev.company));
-          if (ev.as_of) bits.push(en ? ("as of " + ev.as_of) : ("截至 " + ev.as_of));
-          return bits.join(en ? ", " : "，");
-        }).filter(Boolean).join(sep);
+        });
+        host.appendChild(ev);
       }
 
       function pestelFactorLabel(factor) {
@@ -910,13 +986,7 @@
         const p = document.createElement("p");
         p.textContent = body;
         card.appendChild(p);
-        const evText = formatEvidence(evidence);
-        if (evText) {
-          const ev = document.createElement("div");
-          ev.className = "evidence";
-          ev.textContent = t("evidence_label") + "：" + evText;
-          card.appendChild(ev);
-        }
+        appendEvidence(card, evidence);
         host.appendChild(card);
       }
 
@@ -986,13 +1056,7 @@
           w.textContent = t("weakness_label") + "：" + (state.lang === "en" ? c.weakness_en : c.weakness_zh);
           card.appendChild(s);
           card.appendChild(w);
-          const evText = formatEvidence(c.evidence);
-          if (evText) {
-            const ev = document.createElement("div");
-            ev.className = "evidence";
-            ev.textContent = t("evidence_label") + "：" + evText;
-            card.appendChild(ev);
-          }
+          appendEvidence(card, c.evidence);
           peers.appendChild(card);
         });
 
@@ -2081,6 +2145,7 @@
             loadJson("./data/analysis.json"),
             loadJson("./data/news.json"),
             loadJson("./data/macro.json"),
+            loadJson("./data/doc_sources.json"),
           ]);
           state.i18n = pair[0];
           state.config = pair[1];
@@ -2089,6 +2154,7 @@
           state.analysis = pair[4];
           state.news = pair[5];
           state.macro = pair[6];
+          state.docSources = pair[7];
           if (state.config.scenarios && state.config.scenarios.investment) {
             applyScenario("investment");
           }
