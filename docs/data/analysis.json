@@ -17,7 +17,11 @@
         "en": "MediaTek’s annual report notes that the global supply chain must cope with uncertainty from shifting international trade policies, a political/trade risk."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 5
+        }
       ]
     },
     {
@@ -29,7 +33,11 @@
         "en": "Novatek’s shareholder letter cites ongoing geopolitical conflict and rising protectionism as severe supply-chain challenges."
       },
       "evidence": [
-        { "file": "data/docs/3034/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 }
+        {
+          "file": "data/docs/3034/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 5
+        }
       ]
     },
     {
@@ -37,10 +45,16 @@
       "impact": "opportunity",
       "tag": "statement_fact",
       "text": {
-        "zh": "截至2026-09-30，聯發科近四季（TTM）營收年增率為6.12%、毛利率46.24%（metrics.json），顯示在焦點公司層級仍有成長與獲利空間。",
-        "en": "As of 2026-09-30, MediaTek’s TTM revenue YoY was 6.12% and gross margin 46.24% (metrics.json), showing growth and profitability at the focal firm."
+        "zh": "截至2026-09-30，聯發科近四季（TTM）營收年增率為6.12%、毛利率46.24%，顯示在焦點公司層級仍有成長與獲利空間。",
+        "en": "As of 2026-09-30, MediaTek’s TTM revenue YoY was 6.12% and gross margin 46.24%, showing growth and profitability at the focal firm."
       },
-      "evidence": [{ "file": "data/metrics.json", "company": "2454", "as_of": "2026-09-30" }]
+      "evidence": [
+        {
+          "file": "data/metrics.json",
+          "company": "2454",
+          "as_of": "2026-09-30"
+        }
+      ]
     },
     {
       "factor": "economic",
@@ -51,7 +65,11 @@
         "en": "Novatek notes TWD appreciation and rising material costs, which lowered 2025 gross and operating margins versus the prior year."
       },
       "evidence": [
-        { "file": "data/docs/3034/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 }
+        {
+          "file": "data/docs/3034/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 5
+        }
       ]
     },
     {
@@ -59,12 +77,17 @@
       "impact": "opportunity",
       "tag": "ai_inference",
       "text": {
-        "zh": "同組中瑞昱TTM營收年增12.39%最高、祥碩營業利益率22.91%最高（metrics.json，截至2026-09-30）。對照主計總處近季經濟成長率多維持正成長、新台幣對美元季平均匯率亦有波動，顯示同組分化表現同時受到總體景氣與匯率環境影響。",
-        "en": "Among peers, Realtek leads TTM revenue YoY (12.39%) and ASMedia operating margin (22.91%) as of 2026-09-30 (metrics.json). Against DGBAS recent positive GDP growth and moving USD/TWD quarterly averages, peer divergence sits inside broader growth and FX conditions."
+        "zh": "同組中瑞昱TTM營收年增12.39%最高、祥碩營業利益率22.91%最高（截至2026-09-30）。對照主計總處近季經濟成長率多維持正成長、新台幣對美元季平均匯率亦有波動，顯示同組分化表現同時受到總體景氣與匯率環境影響。",
+        "en": "Among peers, Realtek leads TTM revenue YoY (12.39%) and ASMedia operating margin (22.91%) as of 2026-09-30. Against DGBAS recent positive GDP growth and moving USD/TWD quarterly averages, peer divergence sits inside broader growth and FX conditions."
       },
       "evidence": [
-        { "file": "data/metrics.json", "as_of": "2026-09-30" },
-        { "file": "data/macro/macro.json" }
+        {
+          "file": "data/metrics.json",
+          "as_of": "2026-09-30"
+        },
+        {
+          "file": "data/macro/macro.json"
+        }
       ]
     },
     {
@@ -76,7 +99,11 @@
         "en": "MediaTek documents note that generative-AI uses (text/image generation, translation/summaries) raise consumer demand for high-performance, low-latency, low-power devices."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 66 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 66
+        }
       ]
     },
     {
@@ -88,8 +115,16 @@
         "en": "Industry news shows edge-AI entering end devices and smart-home scenes: Realtek highlights AIoT camera/home-entertainment SoCs at trade shows, while ASMedia shows USB4 eGPU expansion—signaling rising demand for on-device AI experiences."
       },
       "evidence": [
-        { "file": "data/macro/news.csv", "url": "https://www.realtek.com/Article/NewsDetail?app_id=18&id=4772", "date": "2026-03-10" },
-        { "file": "data/macro/news.csv", "url": "https://www.asmedia.com.tw/zh-Hant/news-main/260105.html", "date": "2026-01-05" }
+        {
+          "file": "data/macro/news.csv",
+          "url": "https://www.realtek.com/Article/NewsDetail?app_id=18&id=4772",
+          "date": "2026-03-10"
+        },
+        {
+          "file": "data/macro/news.csv",
+          "url": "https://www.asmedia.com.tw/zh-Hant/news-main/260105.html",
+          "date": "2026-01-05"
+        }
       ]
     },
     {
@@ -101,7 +136,11 @@
         "en": "MediaTek pursues edge and cloud AI: flagship SoCs integrate GPU/NPU and Agentic AI, while expanding enterprise AI-accelerator ASICs and custom data-center silicon."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 5
+        }
       ]
     },
     {
@@ -113,8 +152,16 @@
         "en": "Novatek’s SoC roadmap includes edge-AI inference and AI picture-quality/vision chips; Realtek lists IoT AI wireless-camera SoCs—peers are also extending into edge AI."
       },
       "evidence": [
-        { "file": "data/docs/3034/extract.json", "source_file": "annual_2025.pdf", "source_page": 82 },
-        { "file": "data/docs/2379/extract.json", "source_file": "annual_2025.pdf", "source_page": 76 }
+        {
+          "file": "data/docs/3034/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 82
+        },
+        {
+          "file": "data/docs/2379/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 76
+        }
       ]
     },
     {
@@ -126,7 +173,11 @@
         "en": "MediaTek’s annual report cites architecture changes, algorithm optimization and advanced process nodes to cut product energy use as a low-carbon product direction."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 42 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 42
+        }
       ]
     },
     {
@@ -148,8 +199,16 @@
         "en": "Novatek earnings coverage notes U.S. tariffs and policy shifts affecting pull-ins and outlooks, so trade/tariff rules remain a tracked policy-legal risk; this team did not collect full statute texts."
       },
       "evidence": [
-        { "file": "data/macro/news.csv", "url": "https://money.udn.com/money/story/5612/8921933", "date": "2025-08-06" },
-        { "file": "data/macro/news.csv", "url": "https://news.cnyes.com/news/id/5965054", "date": "2025-05-07" }
+        {
+          "file": "data/macro/news.csv",
+          "url": "https://money.udn.com/money/story/5612/8921933",
+          "date": "2025-08-06"
+        },
+        {
+          "file": "data/macro/news.csv",
+          "url": "https://news.cnyes.com/news/id/5965054",
+          "date": "2025-05-07"
+        }
       ]
     }
   ],
@@ -162,7 +221,11 @@
         "en": "Highly integrated SoCs with connectivity, multimedia and AI capabilities cover mainstream-to-flagship needs and extend into custom ASICs."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 65 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 65
+        }
       ]
     },
     {
@@ -173,7 +236,11 @@
         "en": "End markets include phones, tablets, TVs, smart home, IoT, automotive and data-center/cloud providers."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 5
+        }
       ]
     },
     {
@@ -184,7 +251,11 @@
         "en": "Sales are mainly export (about 94.26% in 2025), via global brand and system customers."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 69 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 69
+        }
       ]
     },
     {
@@ -195,7 +266,11 @@
         "en": "Emphasizes long-term customer partnerships, rapid production ramps, and deeper ties with global customers and partners."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 69 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 69
+        }
       ]
     },
     {
@@ -206,7 +281,11 @@
         "en": "Revenue is almost entirely chip sales (98.22%), with the rest from technical services and licensing (1.78%)."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 65 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 65
+        }
       ]
     },
     {
@@ -217,7 +296,11 @@
         "en": "Key resources are IC-design talent, proprietary IP (connectivity, multimedia, AI, SerDes) and advanced-node design capability."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 68 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 68
+        }
       ]
     },
     {
@@ -228,7 +311,11 @@
         "en": "Core activities are chip R&D/design, coordinating foundry/OSAT production, and roadmap/standards work."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 66 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 66
+        }
       ]
     },
     {
@@ -239,7 +326,11 @@
         "en": "Key partners include foundry and OSAT suppliers, plus cross-industry partners such as NVIDIA and DENSO."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 5
+        }
       ]
     },
     {
@@ -250,7 +341,11 @@
         "en": "R&D is a large share of revenue (about 25% noted in the annual report), a research-intensive cost structure."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 109 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 109
+        }
       ]
     }
   ],
@@ -264,8 +359,16 @@
         "en": "All four peers are Taiwanese IC designers; product foci differ (AP/display/networking/high-speed I/O) but overlap in AI/connectivity endpoints, so rivalry is high. Basis: positioning from extracts; intensity is inferred."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 65 },
-        { "file": "data/docs/3034/extract.json", "source_file": "annual_2025.pdf", "source_page": 81 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 65
+        },
+        {
+          "file": "data/docs/3034/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 81
+        }
       ]
     },
     {
@@ -277,8 +380,16 @@
         "en": "Novatek notes more cautious brand procurement; MediaTek also cites frequent price pressure as end markets stay competitive."
       },
       "evidence": [
-        { "file": "data/docs/3034/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 },
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 72 }
+        {
+          "file": "data/docs/3034/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 5
+        },
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 72
+        }
       ]
     },
     {
@@ -290,7 +401,11 @@
         "en": "Fabless design depends on foundry/OSAT capacity; MediaTek stresses close upstream/downstream ties to secure capacity and delivery, implying meaningful supplier power."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 66 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 66
+        }
       ]
     },
     {
@@ -302,7 +417,11 @@
         "en": "Advanced-node design, IP depth and customer qualification raise entry barriers, so near-term new-entrant threat looks low; this is industry inference, not a statement figure."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 66 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 66
+        }
       ]
     },
     {
@@ -321,34 +440,49 @@
       "company_code": "2454",
       "name_zh": "聯發科",
       "name_en": "MediaTek",
-      "strength_zh": "產品線最廣且AI布局橫跨邊緣與雲端；TTM毛利率46.24%（截至2026-09-30，metrics.json）。",
-      "strength_en": "Broadest portfolio with AI across edge and cloud; TTM gross margin 46.24% as of 2026-09-30 (metrics.json).",
-      "weakness_zh": "同組相對構面分數中現金流與經營效率偏低（cash_flow 0、efficiency 5，metrics.json相對分）。",
-      "weakness_en": "Peer-relative dimension scores are weak on cash flow and efficiency (0 and 5 in metrics.json).",
+      "strength_zh": "產品線最廣且AI布局橫跨邊緣與雲端；TTM毛利率46.24%（截至2026-09-30）。",
+      "strength_en": "Broadest portfolio with AI across edge and cloud; TTM gross margin 46.24% as of 2026-09-30.",
+      "weakness_zh": "同組相對構面分數中現金流與經營效率偏低（現金流相對分 0、經營效率相對分 5）。",
+      "weakness_en": "Peer-relative dimension scores are weak on cash flow and efficiency (cash-flow relative score 0, efficiency relative score 5).",
       "tag": "statement_fact",
-      "evidence": [{ "file": "data/metrics.json", "as_of": "2026-09-30" }]
+      "evidence": [
+        {
+          "file": "data/metrics.json",
+          "as_of": "2026-09-30"
+        }
+      ]
     },
     {
       "company_code": "3034",
       "name_zh": "聯詠",
       "name_en": "Novatek",
-      "strength_zh": "顯示驅動＋SoC雙引擎，TTM營業利益率20.3%高於聯發科與瑞昱（metrics.json，截至2026-09-30）。",
-      "strength_en": "Dual engine of display drivers and SoCs; TTM operating margin 20.3% exceeds MediaTek and Realtek as of 2026-09-30 (metrics.json).",
+      "strength_zh": "顯示驅動＋SoC雙引擎，TTM營業利益率20.3%高於聯發科與瑞昱（截至2026-09-30）。",
+      "strength_en": "Dual engine of display drivers and SoCs; TTM operating margin 20.3% exceeds MediaTek and Realtek as of 2026-09-30.",
       "weakness_zh": "TTM營收年增僅2.41%，同組成長性相對分最低（growth 0）。",
       "weakness_en": "TTM revenue YoY is only 2.41%, the weakest peer-relative growth score (0).",
       "tag": "statement_fact",
-      "evidence": [{ "file": "data/metrics.json", "as_of": "2026-09-30" }]
+      "evidence": [
+        {
+          "file": "data/metrics.json",
+          "as_of": "2026-09-30"
+        }
+      ]
     },
     {
       "company_code": "2379",
       "name_zh": "瑞昱",
       "name_en": "Realtek",
-      "strength_zh": "TTM營收年增12.39%為四家最高；毛利率48.03%（metrics.json，截至2026-09-30）。",
-      "strength_en": "Highest TTM revenue YoY among the four at 12.39%, with gross margin 48.03% as of 2026-09-30 (metrics.json).",
+      "strength_zh": "TTM營收年增12.39%為四家最高；毛利率48.03%（截至2026-09-30）。",
+      "strength_en": "Highest TTM revenue YoY among the four at 12.39%, with gross margin 48.03% as of 2026-09-30.",
       "weakness_zh": "負債比率67.3%最高，財務穩健與存貨天數的相對分皆為0。",
       "weakness_en": "Highest debt ratio at 67.3%; peer-relative financial-strength and efficiency scores are both 0.",
       "tag": "statement_fact",
-      "evidence": [{ "file": "data/metrics.json", "as_of": "2026-09-30" }]
+      "evidence": [
+        {
+          "file": "data/metrics.json",
+          "as_of": "2026-09-30"
+        }
+      ]
     },
     {
       "company_code": "5269",
@@ -360,8 +494,13 @@
       "weakness_en": "Much smaller revenue scale and concentration in high-speed I/O; AI-theme revenue share cannot be judged from segments (all undetermined).",
       "tag": "ai_inference",
       "evidence": [
-        { "file": "data/metrics.json", "as_of": "2026-09-30" },
-        { "file": "data/manual/segments.csv" }
+        {
+          "file": "data/metrics.json",
+          "as_of": "2026-09-30"
+        },
+        {
+          "file": "data/manual/segments.csv"
+        }
       ]
     }
   ],
@@ -375,8 +514,16 @@
         "en": "Historical: 2025 revenue hit a record with about 12.3% YoY growth (annual report/IR). Strategic: flagship Dimensity + Edge AI, NVIDIA collaboration, custom cloud ASICs and automotive platforms. The latter is roadmap narrative, not proof of future results."
       },
       "evidence": [
-        { "file": "data/docs/2454/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 },
-        { "file": "data/docs/2454/extract.json", "source_file": "ir_2025q4.pdf", "source_page": 3 }
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 5
+        },
+        {
+          "file": "data/docs/2454/extract.json",
+          "source_file": "ir_2025q4.pdf",
+          "source_page": 3
+        }
       ]
     },
     {
@@ -388,7 +535,11 @@
         "en": "Strategy extends into OLED drivers, automotive display and edge-AI SoCs; 2025 revenue fell about 2.1%—historical results sit beside the new-product push."
       },
       "evidence": [
-        { "file": "data/docs/3034/extract.json", "source_file": "annual_2025.pdf", "source_page": 5 }
+        {
+          "file": "data/docs/3034/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 5
+        }
       ]
     },
     {
@@ -400,7 +551,11 @@
         "en": "Beyond core networking, product lists include AI wireless-camera and smart-home hub SoCs—an edge-AI adjacent move; segment revenue shares for those lines are insufficient."
       },
       "evidence": [
-        { "file": "data/docs/2379/extract.json", "source_file": "annual_2025.pdf", "source_page": 76 }
+        {
+          "file": "data/docs/2379/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 76
+        }
       ]
     },
     {
@@ -412,7 +567,11 @@
         "en": "Revenue mix shifted from mostly high-speed interface ICs toward including automotive monitoring (~10.38% in 2025); share directly tied to AI servers/GPUs cannot be determined."
       },
       "evidence": [
-        { "file": "data/docs/5269/extract.json", "source_file": "annual_2025.pdf", "source_page": 80 }
+        {
+          "file": "data/docs/5269/extract.json",
+          "source_file": "annual_2025.pdf",
+          "source_page": 80
+        }
       ]
     }
   ],
