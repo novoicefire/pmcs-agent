@@ -142,6 +142,15 @@
   "rank_col": { "zh": "名次", "en": "Rank" },
   "score_col": { "zh": "綜合分數", "en": "Score" },
   "overview_title": { "zh": "關鍵摘要", "en": "Key summary" },
+  "scenario_current": { "zh": "目前情境", "en": "Current scenario" },
+  "overview_lead": { "zh": "綜合排名第 1", "en": "Ranked #1" },
+  "overview_focal_is_lead": { "zh": "焦點公司在此情境下排名第一。", "en": "The focal company ranks first in this scenario." },
+  "overview_focal_rank": { "zh": "焦點公司{name}在此情境下排名第 {rank}（{score} 分）。", "en": "The focal company, {name}, ranks #{rank} in this scenario ({score})." },
+  "overview_adjust": { "zh": "調整權重", "en": "Adjust weights" },
+  "overview_latest_note": {
+    "zh": "毛利率與營收年增率為近四季（TTM），負債比率為當季，資料截至 {date}；排名依目前情境的權重計算。",
+    "en": "Gross margin and revenue YoY are TTM; debt ratio is the latest quarter, as of {date}. Ranking uses the current scenario weights."
+  },
   "as_of": { "zh": "資料截至", "en": "As of" },
   "disclaimer": {
     "zh": "本網站僅供學習用途，不構成投資或求職建議。金額單位為新台幣元；比率為百分比。調權重後排名會即時重算。",

@@ -205,7 +205,14 @@
       display: grid; grid-template-columns: 7rem minmax(0, 1fr) 3.5rem; gap: 16px;
       align-items: center; margin-bottom: 8px;
     }
-    .weight-row > span:first-child { font-size: 14px; font-weight: 600; }
+    .weight-row > span:first-child { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; }
+    .weight-stack { display: flex; height: 32px; margin-bottom: 16px; border: 2px solid var(--ink); }
+    .weight-seg {
+      display: flex; align-items: center; justify-content: center; flex: 0 0 0%; min-width: 0; overflow: hidden;
+      font-family: var(--font-mono); font-size: 11px; white-space: nowrap; color: var(--paper);
+      transition: flex-basis 200ms var(--ease-out);
+    }
+    .weight-seg.light { color: var(--ink); }
     .weight-row output { font-family: var(--font-mono); text-align: right; }
     .weight-row input[type="range"] {
       -webkit-appearance: none; appearance: none; width: 100%; height: 28px;
@@ -235,23 +242,52 @@
     .rank-item .rank-no {
       font-family: var(--font-display); font-weight: 900; font-synthesis: none; font-size: 28px; line-height: 1;
     }
-    .rank-item .rank-name { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+    .rank-name { display: flex; align-items: center; gap: 8px; }
+    .rank-item .rank-name { font-weight: 600; }
     .rank-item .rank-score { font-family: var(--font-mono); font-size: 18px; }
 
-    /* 總覽卡片：焦點公司以紅色頂線標示 */
-    .overview-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-    .overview-card { border: 2px solid var(--rule); padding: 16px; background: var(--paper); }
-    .overview-card.is-focal { border-top: 4px solid var(--signal); }
-    .overview-card .name {
+    .rank-item .bar { margin-top: 6px; max-width: 280px; }
+    .rank-item.is-focal .bar > i, .rank-table tr.is-focal .bar > i { background: var(--signal); }
+
+    /* ===== 01 總覽：第一名公司當主角 ===== */
+    .lead {
+      display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 32px 48px; align-items: end;
+    }
+    .lead-kicker { display: flex; align-items: center; gap: 8px; color: var(--ink-muted); }
+    .lead-name {
       font-family: var(--font-display); font-weight: 900; font-synthesis: none;
-      font-size: 20px; line-height: 1.2; margin-bottom: 12px;
+      font-size: clamp(2rem, 5vw, 38px); line-height: 1.1; letter-spacing: -0.02em;
+      margin: 12px 0 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 12px;
     }
-    .overview-card .kv { display: grid; font-size: 13px; color: var(--ink-muted); }
-    .overview-card .kv > div {
-      display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--rule);
+    .lead-name .mast-code { color: var(--ink-muted); }
+    .lead.is-focal .lead-name .mast-code { color: var(--signal); }
+    .lead-note { margin: 12px 0 0; color: var(--ink-muted); font-size: 14px; max-width: 48ch; text-wrap: pretty; }
+    .lead .btn { margin-top: 24px; }
+    .lead-score { display: flex; align-items: baseline; gap: 8px; }
+    .lead-score b {
+      font-family: var(--font-mono); font-weight: 700; font-size: 56px; line-height: 1; letter-spacing: -0.03em;
     }
-    .overview-card .kv > div:last-child { border-bottom: 0; }
-    .overview-card .kv b { color: var(--ink); font-family: var(--font-mono); font-weight: 400; }
+    .lead.is-focal .lead-score b { color: var(--signal); }
+    .lead-score span { font-family: var(--font-mono); color: var(--ink-faint); }
+    .lead-figures > .overline { color: var(--ink-muted); margin-top: 4px; }
+    .lead-stats {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+      margin-top: 24px; border-top: 2px solid var(--ink);
+    }
+    .lead-stat { padding-top: 12px; min-width: 0; }
+    .lead-stat + .lead-stat { padding-left: 16px; border-left: 1px solid var(--rule); }
+    .lead-stat .overline { color: var(--ink-muted); }
+    .lead-stat b { display: block; font-family: var(--font-mono); font-weight: 400; font-size: 22px; margin-top: 4px; }
+    @media (max-width: 760px) { .lead { grid-template-columns: minmax(0, 1fr); } }
+
+    .table-x { overflow-x: auto; }
+    .rank-table td:first-child {
+      font-family: var(--font-display); font-weight: 900; font-synthesis: none; font-size: 18px;
+    }
+    .rank-table tr.is-focal td:nth-child(2) { font-weight: 700; }
+    .score-cell { display: flex; align-items: center; justify-content: flex-end; gap: 12px; }
+    .score-cell .bar { width: 96px; }
 
     /* ===== 職缺 ===== */
     .jobs-filters {
@@ -322,13 +358,15 @@
     }
     .employer-jobs .ej-row b { font-family: var(--font-mono); font-weight: 400; }
     .employer-jobs .rank-name { display: flex; align-items: center; gap: 8px; }
-    .employer-jobs button {
-      margin-top: 16px; border: 2px solid var(--ink); background: transparent; cursor: pointer;
+    /* 次要按鈕：黑框，滑過變黑底 */
+    .btn, .employer-jobs button {
+      border: 2px solid var(--ink); background: transparent; cursor: pointer;
       padding: 8px 20px; font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase;
       transition: background-color 120ms var(--ease-out), color 120ms var(--ease-out), transform 120ms var(--ease-out);
     }
-    .employer-jobs button:hover { background: var(--ink); color: var(--paper); }
-    .employer-jobs button:active { transform: scale(0.97); }
+    .employer-jobs button { margin-top: 16px; }
+    .btn:hover, .employer-jobs button:hover { background: var(--ink); color: var(--paper); }
+    .btn:active, .employer-jobs button:active { transform: scale(0.97); }
     .conclusion-body {
       font-size: 16px; line-height: 1.7; border-left: 4px solid var(--signal); padding-left: 16px; text-wrap: pretty;
     }
@@ -448,8 +486,8 @@
     .source-terms { margin-top: 12px; }
 
     @media (prefers-reduced-motion: reduce) {
-      .bar > i { transition: none; }
-      .employer-jobs button:active { transform: none; }
+      .bar > i, .weight-seg { transition: none; }
+      .btn:active, .employer-jobs button:active { transform: none; }
     }
   </style>
 </head>
@@ -521,13 +559,30 @@
       </div>
 
       <div id="viewOverview" class="view" hidden>
+        <!-- 主角：目前情境下排名第一的公司 -->
         <div class="panel">
           <h2 id="titleOverview">關鍵摘要</h2>
-          <div id="overviewCards" class="overview-grid"></div>
+          <div id="overviewCards" class="lead"></div>
         </div>
+        <!-- 全部公司的排名表 -->
         <div class="panel">
           <h2 id="titleOverviewRank">綜合排名</h2>
-          <div id="overviewRank" class="rank-list"></div>
+          <p class="as-of" id="overviewNote"></p>
+          <div class="table-x">
+            <table class="data rank-table">
+              <thead>
+                <tr>
+                  <th id="thRankNo">名次</th>
+                  <th id="thRankCompany">公司</th>
+                  <th id="thRankScore">綜合分數</th>
+                  <th id="thRankGm">毛利率</th>
+                  <th id="thRankYoy">營收年增率</th>
+                  <th id="thRankDebt">負債比率</th>
+                </tr>
+              </thead>
+              <tbody id="overviewRank"></tbody>
+            </table>
+          </div>
         </div>
       </div>
 
@@ -573,6 +628,8 @@
               <label id="labelScenario">決策情境</label>
               <div class="seg" id="scenarioSeg" role="group"></div>
             </div>
+            <!-- 權重比例長條：五個構面合計 100% -->
+            <div class="weight-stack" id="weightStack" aria-hidden="true"></div>
             <div id="weightSliders"></div>
             <div class="weight-total">
               <span id="weightsTotalLabel">權重合計</span>
@@ -705,6 +762,12 @@
       // 配色規則：焦點公司用紅色，競爭對手依 config.json 順序用黑、灰
       const FOCAL_COLOR = "#ef4444";
       const PEER_COLORS = ["#0a0a0a", "#737373", "#a3a3a3", "#404040", "#d4d4d4"];
+      // 五個構面在權重長條中的灰階（深到淺）
+      const DIM_TONES = {
+        growth: "#0a0a0a", profitability: "#404040", financial_strength: "#737373",
+        efficiency: "#a3a3a3", cash_flow: "#d4d4d4",
+      };
+      const LIGHT_TONES = ["#a3a3a3", "#d4d4d4"];
       const INK = "#0a0a0a";
       const INK_MUTED = "#525252";
       const RULE = "#e5e5e5";
@@ -1972,9 +2035,18 @@
           const key = pair[0];
           const row = document.createElement("div");
           row.className = "weight-row";
+          // 構面名稱前的小方塊，顏色對應上方權重長條
           const name = document.createElement("span");
-          name.setAttribute("data-dim", key);
-          name.textContent = t(pair[1]);
+          const sw = document.createElement("span");
+          sw.className = "swatch";
+          sw.style.background = DIM_TONES[key];
+          if (DIM_TONES[key] === "#d4d4d4") sw.style.boxShadow = "inset 0 0 0 1px #a3a3a3";
+          const nameText = document.createElement("span");
+          nameText.id = "dimName_" + key;
+          nameText.setAttribute("data-dim", key);
+          nameText.textContent = t(pair[1]);
+          name.appendChild(sw);
+          name.appendChild(nameText);
           const input = document.createElement("input");
           input.type = "range";
           input.min = "0";
@@ -1982,6 +2054,7 @@
           input.step = "1";
           input.value = String(state.weights[key]);
           input.setAttribute("data-key", key);
+          input.setAttribute("aria-labelledby", nameText.id);
           input.addEventListener("input", function () {
             normalizeWeights(key, input.value);
             syncWeightUI();
@@ -2042,6 +2115,30 @@
           const key = btn.getAttribute("data-scenario");
           btn.setAttribute("aria-pressed", key === state.scenario ? "true" : "false");
         });
+        renderWeightStack();
+      }
+
+      // 權重比例長條：第一次建立五段，之後只更新寬度與文字（才有平滑動畫）
+      function renderWeightStack() {
+        const host = document.getElementById("weightStack");
+        if (!host) return;
+        if (host.childNodes.length !== DIM_KEYS.length) {
+          host.textContent = "";
+          DIM_KEYS.forEach(function (key) {
+            const seg = document.createElement("div");
+            seg.className = "weight-seg" + (LIGHT_TONES.indexOf(DIM_TONES[key]) >= 0 ? " light" : "");
+            seg.setAttribute("data-seg", key);
+            seg.style.background = DIM_TONES[key];
+            host.appendChild(seg);
+          });
+        }
+        DIMS.forEach(function (pair) {
+          const seg = host.querySelector('[data-seg="' + pair[0] + '"]');
+          const w = state.weights[pair[0]] || 0;
+          seg.style.flexBasis = w + "%";
+          seg.title = t(pair[1]) + " " + w + "%";
+          seg.textContent = w >= 6 ? w + "%" : "";
+        });
       }
 
       function renderRankList(targetId) {
@@ -2050,7 +2147,7 @@
         const ranked = compositeScores();
         ranked.forEach(function (item, idx) {
           const row = document.createElement("div");
-          row.className = "rank-item";
+          row.className = isFocal(item.company.stock_id) ? "rank-item is-focal" : "rank-item";
           const no = document.createElement("div");
           no.className = "rank-no";
           no.textContent = String(idx + 1);
@@ -2060,6 +2157,7 @@
           name.appendChild(makeSwatch(item.company.stock_id));
           name.appendChild(document.createTextNode(companyName(item.company) + " (" + item.company.stock_id + ")"));
           mid.appendChild(name);
+          mid.appendChild(makeScoreBar(item.score));
           const score = document.createElement("div");
           score.className = "rank-score";
           score.textContent = item.score.toFixed(1);
@@ -2072,41 +2170,160 @@
 
       function renderRanks() {
         renderRankList("rankList");
-        renderRankList("overviewRank");
+      }
+
+      // 分數長條（0–100）
+      function makeScoreBar(score) {
+        const bar = document.createElement("div");
+        bar.className = "bar";
+        const fill = document.createElement("i");
+        fill.style.width = Math.max(0, Math.min(100, Number(score) || 0)) + "%";
+        bar.appendChild(fill);
+        return bar;
+      }
+
+      function fmtPct(v) {
+        if (v == null || Number.isNaN(Number(v))) return "—";
+        return formatValue(v, { kind: "percent" }) + "%";
+      }
+
+      // 把 i18n 文字裡的 {name} 這類欄位換成實際值
+      function fillTemplate(str, map) {
+        return String(str).replace(/\{(\w+)\}/g, function (_, k) { return map[k] == null ? "" : String(map[k]); });
+      }
+
+      function currentScenarioName() {
+        const sc = state.config.scenarios && state.config.scenarios[state.scenario];
+        if (!sc) return t("scenario_custom");
+        return state.lang === "en" ? sc.name_en : sc.name_zh;
       }
 
       function renderOverview() {
         const host = document.getElementById("overviewCards");
+        const tbody = document.getElementById("overviewRank");
         host.textContent = "";
+        tbody.textContent = "";
         const ranked = compositeScores();
+        if (!ranked.length) return;
+
+        // ---- 主角：排名第一的公司 ----
+        const lead = ranked[0];
+        const c = lead.company;
+        const lt = c.latest_ttm || {};
+        host.classList.toggle("is-focal", isFocal(c.stock_id));
+
+        const main = document.createElement("div");
+        const kicker = document.createElement("div");
+        kicker.className = "overline lead-kicker";
+        kicker.appendChild(makeSwatch(c.stock_id));
+        kicker.appendChild(document.createTextNode(
+          t("scenario_current") + "：" + currentScenarioName() + " · " + t("overview_lead")
+        ));
+        const name = document.createElement("h3");
+        name.className = "lead-name";
+        const nameText = document.createElement("span");
+        nameText.textContent = companyName(c);
+        const code = document.createElement("span");
+        code.className = "mast-code";
+        code.textContent = c.stock_id;
+        name.appendChild(nameText);
+        name.appendChild(code);
+        main.appendChild(kicker);
+        main.appendChild(name);
+
+        // 焦點公司不是第一名時，告訴讀者它排第幾
+        const focalIdx = ranked.findIndex(function (r) { return isFocal(r.company.stock_id); });
+        if (focalIdx >= 0) {
+          const note = document.createElement("p");
+          note.className = "lead-note";
+          note.textContent = focalIdx === 0
+            ? t("overview_focal_is_lead")
+            : fillTemplate(t("overview_focal_rank"), {
+              name: companyName(ranked[focalIdx].company),
+              rank: focalIdx + 1,
+              score: ranked[focalIdx].score.toFixed(1),
+            });
+          main.appendChild(note);
+        }
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "btn";
+        btn.textContent = t("overview_adjust") + " →";
+        btn.addEventListener("click", function () { setView("decision"); });
+        main.appendChild(btn);
+
+        const figures = document.createElement("div");
+        figures.className = "lead-figures";
+        const score = document.createElement("div");
+        score.className = "lead-score";
+        const scoreNum = document.createElement("b");
+        scoreNum.textContent = lead.score.toFixed(1);
+        const scoreMax = document.createElement("span");
+        scoreMax.textContent = "/ 100";
+        score.appendChild(scoreNum);
+        score.appendChild(scoreMax);
+        const scoreLabel = document.createElement("div");
+        scoreLabel.className = "overline";
+        scoreLabel.textContent = t("score_col");
+        figures.appendChild(score);
+        figures.appendChild(scoreLabel);
+
+        const stats = document.createElement("div");
+        stats.className = "lead-stats";
+        [
+          [t("metric_gross_margin"), fmtPct(lt.gross_margin_ttm)],
+          [t("metric_revenue_yoy"), fmtPct(lt.revenue_yoy_ttm)],
+          [t("metric_debt_ratio"), fmtPct(lt.debt_ratio)],
+        ].forEach(function (pair) {
+          const stat = document.createElement("div");
+          stat.className = "lead-stat";
+          const label = document.createElement("div");
+          label.className = "overline";
+          label.textContent = pair[0];
+          const val = document.createElement("b");
+          val.textContent = pair[1];
+          stat.appendChild(label);
+          stat.appendChild(val);
+          stats.appendChild(stat);
+        });
+        figures.appendChild(stats);
+
+        host.appendChild(main);
+        host.appendChild(figures);
+
+        // ---- 排名表：所有公司 ----
+        setText("overviewNote", fillTemplate(t("overview_latest_note"), { date: lt.as_of || "—" }));
         ranked.forEach(function (item, idx) {
-          const c = item.company;
-          const card = document.createElement("div");
-          card.className = isFocal(c.stock_id) ? "overview-card is-focal" : "overview-card";
-          const name = document.createElement("div");
-          name.className = "name";
-          name.textContent = "#" + (idx + 1) + " " + companyName(c);
-          const kv = document.createElement("div");
-          kv.className = "kv";
-          const lt = c.latest_ttm || {};
-          [
-            [t("score_col"), item.score.toFixed(1)],
-            [t("metric_gross_margin"), lt.gross_margin_ttm == null ? "—" : lt.gross_margin_ttm + "%"],
-            [t("metric_revenue_yoy"), lt.revenue_yoy_ttm == null ? "—" : lt.revenue_yoy_ttm + "%"],
-            [t("metric_debt_ratio"), lt.debt_ratio == null ? "—" : lt.debt_ratio + "%"],
-          ].forEach(function (pair) {
-            const line = document.createElement("div");
-            const label = document.createElement("span");
-            label.textContent = pair[0];
-            const val = document.createElement("b");
-            val.textContent = pair[1];
-            line.appendChild(label);
-            line.appendChild(val);
-            kv.appendChild(line);
+          const co = item.company;
+          const m = co.latest_ttm || {};
+          const tr = document.createElement("tr");
+          if (isFocal(co.stock_id)) tr.className = "is-focal";
+
+          const tdNo = document.createElement("td");
+          tdNo.textContent = String(idx + 1);
+          const tdName = document.createElement("td");
+          const nm = document.createElement("span");
+          nm.className = "rank-name";
+          nm.appendChild(makeSwatch(co.stock_id));
+          nm.appendChild(document.createTextNode(companyName(co) + " (" + co.stock_id + ")"));
+          tdName.appendChild(nm);
+          const tdScore = document.createElement("td");
+          const cell = document.createElement("div");
+          cell.className = "score-cell";
+          cell.appendChild(makeScoreBar(item.score));
+          const num = document.createElement("span");
+          num.textContent = item.score.toFixed(1);
+          cell.appendChild(num);
+          tdScore.appendChild(cell);
+          tr.appendChild(tdNo);
+          tr.appendChild(tdName);
+          tr.appendChild(tdScore);
+          [m.gross_margin_ttm, m.revenue_yoy_ttm, m.debt_ratio].forEach(function (v) {
+            const td = document.createElement("td");
+            td.textContent = fmtPct(v);
+            tr.appendChild(td);
           });
-          card.appendChild(name);
-          card.appendChild(kv);
-          host.appendChild(card);
+          tbody.appendChild(tr);
         });
       }
 
@@ -2367,6 +2584,12 @@
         setText("titleRank", t("rank_title"));
         setText("titleOverview", t("overview_title"));
         setText("titleOverviewRank", t("rank_title"));
+        setText("thRankNo", t("rank_col"));
+        setText("thRankCompany", t("col_company"));
+        setText("thRankScore", t("score_col"));
+        setText("thRankGm", t("metric_gross_margin"));
+        setText("thRankYoy", t("metric_revenue_yoy"));
+        setText("thRankDebt", t("metric_debt_ratio"));
         setText("titleJobs", t("jobs_title"));
         setText("jobsDisclaimer", t("jobs_disclaimer"));
         setText("labelJobType", t("jobs_filter_type"));
