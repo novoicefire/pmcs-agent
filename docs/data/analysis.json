@@ -4,8 +4,8 @@
     "theme_zh": "AI 相關產品",
     "theme_en": "AI-related products",
     "focal": "2454",
-    "note_zh": "產業新聞已整理於 data/macro/news.csv（每家5則）；官方總體經濟數列（GDP／匯率圖）仍未匯入，相關量化對照標示資料不足。職缺見 data/jobs.json。",
-    "note_en": "Industry news is in data/macro/news.csv (5 items per company); official macro series (GDP/FX charts) are still missing, so quantitative macro comparisons remain insufficient. Jobs: data/jobs.json."
+    "note_zh": "產業新聞已手動蒐集（每家公司 5 則，見下方列表）。台灣經濟成長率與美元平均匯率已匯入近 20 季官方數列（見下方小圖）；資訊電子出口等細項仍可視需要再補。",
+    "note_en": "Industry news was collected by hand (5 items per company; see list below). Taiwan GDP growth and average USD/TWD rates cover the latest 20 quarters (see charts below). ICT export detail can be added later if needed."
   },
   "pestel": [
     {
@@ -59,10 +59,13 @@
       "impact": "opportunity",
       "tag": "ai_inference",
       "text": {
-        "zh": "同組中瑞昱TTM營收年增12.39%最高、祥碩營業利益率22.91%最高（metrics.json，截至2026-09-30），顯示網通與介面晶片族群亦有分化的經濟表現；惟缺少官方總體經濟數列，無法對照GDP或出口。",
-        "en": "Among peers, Realtek has the highest TTM revenue YoY (12.39%) and ASMedia the highest operating margin (22.91%) as of 2026-09-30 (metrics.json), showing divergent chip-segment outcomes; without official macro series, GDP/export comparison is unavailable."
+        "zh": "同組中瑞昱TTM營收年增12.39%最高、祥碩營業利益率22.91%最高（metrics.json，截至2026-09-30）。對照主計總處近季經濟成長率多維持正成長、新台幣對美元季平均匯率亦有波動，顯示同組分化表現同時受到總體景氣與匯率環境影響。",
+        "en": "Among peers, Realtek leads TTM revenue YoY (12.39%) and ASMedia operating margin (22.91%) as of 2026-09-30 (metrics.json). Against DGBAS recent positive GDP growth and moving USD/TWD quarterly averages, peer divergence sits inside broader growth and FX conditions."
       },
-      "evidence": [{ "file": "data/metrics.json", "as_of": "2026-09-30" }]
+      "evidence": [
+        { "file": "data/metrics.json", "as_of": "2026-09-30" },
+        { "file": "data/macro/macro.json" }
+      ]
     },
     {
       "factor": "social",

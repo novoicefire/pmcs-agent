@@ -1,0 +1,383 @@
+{
+  "generated_at": "2026-12-02",
+  "note_zh": "經濟成長率與平均匯率來自行政院主計總處公開資料；FinMind 匯率為對照用季平均。",
+  "note_en": "GDP growth and average FX are from DGBAS open data; FinMind FX is a quarterly-average cross-check.",
+  "sources": [
+    {
+      "name_zh": "行政院主計總處／政府資料開放平臺 dataset 6799",
+      "name_en": "DGBAS / data.gov.tw dataset 6799",
+      "url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "name_zh": "FinMind TaiwanExchangeRate",
+      "name_en": "FinMind TaiwanExchangeRate",
+      "url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    }
+  ],
+  "gdp_growth_yoy_pct": [
+    {
+      "period": "2021-Q4",
+      "value": 5.1,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2022-Q1",
+      "value": 3.85,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2022-Q2",
+      "value": 3.51,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2022-Q3",
+      "value": 4.06,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2022-Q4",
+      "value": -0.43,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2023-Q1",
+      "value": -3.58,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2023-Q2",
+      "value": 1.42,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2023-Q3",
+      "value": 1.56,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2023-Q4",
+      "value": 4.74,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2024-Q1",
+      "value": 7.19,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2024-Q2",
+      "value": 5.43,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2024-Q3",
+      "value": 4.64,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2024-Q4",
+      "value": 4.12,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2025-Q1",
+      "value": 5.65,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2025-Q2",
+      "value": 7.78,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2025-Q3",
+      "value": 8.79,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2025-Q4",
+      "value": 13.11,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2026-Q1",
+      "value": 15.44,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2026-Q2",
+      "value": 13.31,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2026-Q3",
+      "value": 14.39,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    }
+  ],
+  "usd_twd_avg": [
+    {
+      "period": "2021-Q4",
+      "value": 27.84,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2022-Q1",
+      "value": 28.0,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2022-Q2",
+      "value": 29.46,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2022-Q3",
+      "value": 30.4,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2022-Q4",
+      "value": 31.37,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2023-Q1",
+      "value": 30.4,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2023-Q2",
+      "value": 30.71,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2023-Q3",
+      "value": 31.69,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2023-Q4",
+      "value": 31.84,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2024-Q1",
+      "value": 31.45,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2024-Q2",
+      "value": 32.35,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2024-Q3",
+      "value": 32.3,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2024-Q4",
+      "value": 32.34,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2025-Q1",
+      "value": 32.89,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2025-Q2",
+      "value": 30.85,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2025-Q3",
+      "value": 29.96,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2025-Q4",
+      "value": 31.06,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2026-Q1",
+      "value": 31.63,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2026-Q2",
+      "value": 31.6,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    },
+    {
+      "period": "2026-Q3",
+      "value": 31.99,
+      "source": "行政院主計總處",
+      "source_url": "https://data.gov.tw/dataset/6799"
+    }
+  ],
+  "usd_twd_finmind_avg": [
+    {
+      "period": "2022-Q1",
+      "value": 28.0212,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2022-Q2",
+      "value": 29.4654,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2022-Q3",
+      "value": 30.3946,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2022-Q4",
+      "value": 31.3452,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2023-Q1",
+      "value": 30.4021,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2023-Q2",
+      "value": 30.7147,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2023-Q3",
+      "value": 31.6885,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2023-Q4",
+      "value": 31.8288,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2024-Q1",
+      "value": 31.4447,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2024-Q2",
+      "value": 32.3533,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2024-Q3",
+      "value": 32.3109,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2024-Q4",
+      "value": 32.3525,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2025-Q1",
+      "value": 32.8968,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2025-Q2",
+      "value": 30.8033,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2025-Q3",
+      "value": 29.9301,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2025-Q4",
+      "value": 31.0625,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2026-Q1",
+      "value": 31.6505,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2026-Q2",
+      "value": 31.5976,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2026-Q3",
+      "value": 31.9999,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    },
+    {
+      "period": "2026-Q4",
+      "value": 32.5642,
+      "source": "FinMind TaiwanExchangeRate（季平均）",
+      "source_url": "https://finmind.github.io/en/tutor/ExchangeRate/"
+    }
+  ]
+}

@@ -17,6 +17,10 @@ PRD_*.docx
 # ---- PDF 文字快取（本機摘錄用）| Local PDF text cache ----
 data/docs/**/_text_cache/
 
+# ---- 總體資料本機快取／探測檔 | Local macro fetch cache ----
+data/macro/_cache_*
+data/macro/_dgbas_*
+
 # ---- Python ----
 .venv/
 venv/

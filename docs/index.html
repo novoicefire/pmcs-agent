@@ -380,7 +380,17 @@
         <div class="panel">
           <h2 id="titlePestel">總體環境</h2>
           <p class="as-of" id="pestelNote"></p>
-          <div id="pestelGrid" class="analysis-grid"></div>
+          <div class="grid-2">
+            <div>
+              <h3 id="titleMacroGdp" style="margin:0 0 0.55rem;font-size:0.95rem;">經濟成長率</h3>
+              <div class="chart-wrap"><canvas id="chartMacroGdp"></canvas></div>
+            </div>
+            <div>
+              <h3 id="titleMacroFx" style="margin:0 0 0.55rem;font-size:0.95rem;">匯率</h3>
+              <div class="chart-wrap"><canvas id="chartMacroFx"></canvas></div>
+            </div>
+          </div>
+          <div id="pestelGrid" class="analysis-grid" style="margin-top:1rem;"></div>
         </div>
         <div class="panel">
           <h2 id="titleNews">產業新聞</h2>
@@ -500,6 +510,7 @@
         jobs: null,
         analysis: null,
         news: null,
+        macro: null,
         jobType: "all",
         jobLocation: "all",
         jobExperience: "all",
@@ -508,6 +519,8 @@
         jobCountChart: null,
         jobSkillChart: null,
         radarChart: null,
+        macroGdpChart: null,
+        macroFxChart: null,
       };
 
       const METRIC_DEFS = {
@@ -655,6 +668,59 @@
         if (state.jobCountChart) { state.jobCountChart.destroy(); state.jobCountChart = null; }
         if (state.jobSkillChart) { state.jobSkillChart.destroy(); state.jobSkillChart = null; }
         if (state.radarChart) { state.radarChart.destroy(); state.radarChart = null; }
+        if (state.macroGdpChart) { state.macroGdpChart.destroy(); state.macroGdpChart = null; }
+        if (state.macroFxChart) { state.macroFxChart.destroy(); state.macroFxChart = null; }
+      }
+
+      function renderMacroCharts() {
+        if (state.macroGdpChart) { state.macroGdpChart.destroy(); state.macroGdpChart = null; }
+        if (state.macroFxChart) { state.macroFxChart.destroy(); state.macroFxChart = null; }
+        const gdp = (state.macro && state.macro.gdp_growth_yoy_pct) || [];
+        const fx = (state.macro && state.macro.usd_twd_avg) || [];
+        if (gdp.length) {
+          state.macroGdpChart = new Chart(document.getElementById("chartMacroGdp"), {
+            type: "line",
+            data: {
+              labels: gdp.map(function (r) { return r.period; }),
+              datasets: [{
+                label: t("macro_gdp_title"),
+                data: gdp.map(function (r) { return r.value; }),
+                borderColor: "#0f766e",
+                backgroundColor: "rgba(15,118,110,0.12)",
+                tension: 0.25,
+                fill: true,
+              }],
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: { legend: { display: false } },
+              scales: { y: { title: { display: true, text: "%" } } },
+            },
+          });
+        }
+        if (fx.length) {
+          state.macroFxChart = new Chart(document.getElementById("chartMacroFx"), {
+            type: "line",
+            data: {
+              labels: fx.map(function (r) { return r.period; }),
+              datasets: [{
+                label: t("macro_fx_title"),
+                data: fx.map(function (r) { return r.value; }),
+                borderColor: "#c2410c",
+                backgroundColor: "rgba(194,65,12,0.1)",
+                tension: 0.25,
+                fill: true,
+              }],
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: { legend: { display: false } },
+              scales: { y: { title: { display: true, text: "TWD/USD" } } },
+            },
+          });
+        }
       }
 
       function bilingual(obj) {
@@ -1727,6 +1793,7 @@
         }
         if (view === "sources") renderSources();
         if (view === "pestel") {
+          renderMacroCharts();
           renderPestel();
           renderNews();
         }
@@ -1754,6 +1821,8 @@
         setText("navSources", t("nav_sources"));
         setText("titleSources", t("sources_title"));
         setText("titlePestel", t("pestel_title"));
+        setText("titleMacroGdp", t("macro_gdp_title"));
+        setText("titleMacroFx", t("macro_fx_title"));
         setText("titleNews", t("news_title"));
         setText("titleBmc", t("bmc_title"));
         setText("titleCompete", t("compete_title"));
@@ -1852,6 +1921,7 @@
         if (state.view === "jobs") renderJobs();
         if (state.view === "sources") renderSources();
         if (state.view === "pestel") {
+          renderMacroCharts();
           renderPestel();
           renderNews();
         }
@@ -1949,6 +2019,7 @@
             loadJson("./data/jobs.json"),
             loadJson("./data/analysis.json"),
             loadJson("./data/news.json"),
+            loadJson("./data/macro.json"),
           ]);
           state.i18n = pair[0];
           state.config = pair[1];
@@ -1956,6 +2027,7 @@
           state.jobs = pair[3];
           state.analysis = pair[4];
           state.news = pair[5];
+          state.macro = pair[6];
           if (state.config.scenarios && state.config.scenarios.investment) {
             applyScenario("investment");
           }
