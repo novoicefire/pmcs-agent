@@ -27,6 +27,7 @@
 | `--rule` / `--rule-strong` | `#e5e5e5` / `#d4d4d4` | 細線、卡片框、輸入框 Hairlines, card and input borders |
 | `--signal` | `#ef4444` | **焦點公司**、目前分頁底線、威脅 Focal company, active tab, threat |
 | `--gain` | `#16a34a` | 機會 Opportunity |
+| `--caution` | `#ca8a04` | 異常值警示 ⚠（F4-4）Anomaly flags |
 
 **公司配色 Company colors**：焦點公司 `#ef4444`；競爭對手依 `config.json` 順序用 `#0a0a0a`、`#737373`、`#a3a3a3`、`#404040`、`#d4d4d4`（`companyColor()`）。
 Focal company red; competitors take the greys in `config.json` order.

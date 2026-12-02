@@ -27,6 +27,8 @@
       --signal-wash: #fef2f2;
       --gain: #16a34a;
       --gain-wash: #f0fdf4;
+      --caution: #ca8a04;
+      --caution-wash: #fefce8;
       --focus-ring: 0 0 0 2px var(--paper), 0 0 0 4px var(--ink);
       --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
       --font-display: "Archivo Black", "Noto Sans TC", Impact, "Arial Black", sans-serif;
@@ -342,12 +344,38 @@
     .lead-stat b { display: block; font-family: var(--font-mono); font-weight: 400; font-size: 22px; margin-top: 4px; }
     @media (max-width: 760px) { .lead { grid-template-columns: minmax(0, 1fr); } }
 
+    /* 公司卡片 */
+    .card-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+    .co-card { border: 2px solid var(--rule); padding: 16px; display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+    .co-card.is-focal { border-top: 4px solid var(--signal); }
+    .co-card-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+    .co-card-name {
+      margin: 0; font-family: var(--font-display); font-weight: 900; font-synthesis: none;
+      font-size: 20px; line-height: 1.2; display: flex; align-items: center; gap: 8px;
+    }
+    .co-card-code { font-family: var(--font-mono); font-size: 12px; color: var(--ink-muted); }
+    .co-card .overline { color: var(--ink-muted); }
+    .co-card .mix-bar { height: 12px; border-width: 1px; }
+    .co-card ul { list-style: none; margin: 0; padding: 0; font-size: 13px; }
+    .co-card li { display: flex; justify-content: space-between; gap: 8px; padding: 4px 0; border-bottom: 1px solid var(--rule); }
+    .co-card li:last-child { border-bottom: 0; }
+    .co-card li span:last-child { font-family: var(--font-mono); white-space: nowrap; }
+    .co-card .co-card-ai { font-size: 13px; color: var(--ink-muted); }
+    .co-card .co-card-ai b { color: var(--ink); }
+
     .table-x { overflow-x: auto; }
     .rank-table td:first-child {
       font-family: var(--font-display); font-weight: 900; font-synthesis: none; font-size: 18px;
     }
     .rank-table tr.is-focal td:nth-child(2) { font-weight: 700; }
     .score-cell { display: flex; align-items: center; justify-content: flex-end; gap: 12px; }
+
+    /* 異常值（F4-4）：用 VoiceBox 的警示黃，不搶焦點公司的紅色 */
+    .flag-mark { margin-left: 6px; color: var(--caution); font-family: var(--font-body); cursor: help; }
+    table.data tr.has-flag td { background: var(--caution-wash); }
+    .job-badge.flag-badge { border-color: var(--caution); color: var(--caution); background: var(--caution-wash); }
+    .anomaly-table th:nth-child(3), .anomaly-table td:nth-child(3) { text-align: left; }
+    .anomaly-table td:nth-child(4) { white-space: normal; }
     .score-cell .bar { width: 96px; }
 
     /* ===== 職缺 ===== */
@@ -718,6 +746,11 @@
           <h2 id="titleOverview">關鍵摘要</h2>
           <div id="overviewCards" class="lead"></div>
         </div>
+        <!-- 公司卡片：每家公司的角色與主要業務組合（PRD 7.6、12.1） -->
+        <div class="panel">
+          <h2 id="titleCards">公司卡片</h2>
+          <div id="companyCards" class="card-grid"></div>
+        </div>
         <!-- 全部公司的排名表 -->
         <div class="panel">
           <h2 id="titleOverviewRank">綜合排名</h2>
@@ -773,6 +806,25 @@
             <p class="footnote" id="strategyInvestNote"></p>
           </div>
         </div>
+        <!-- 異常值清單（PRD F4-4）：依規則自動標示，只提醒、不下結論 -->
+        <div class="panel">
+          <h2 id="titleAnomaly">異常值</h2>
+          <p class="as-of" id="anomalyNote"></p>
+          <div class="table-x">
+            <table class="data anomaly-table">
+              <thead>
+                <tr>
+                  <th id="thAnDate">期間</th>
+                  <th id="thAnCompany">公司</th>
+                  <th id="thAnType">類型</th>
+                  <th id="thAnDetail">數值</th>
+                </tr>
+              </thead>
+              <tbody id="anomalyBody"></tbody>
+            </table>
+          </div>
+          <p class="job-empty" id="anomalyEmpty" hidden></p>
+        </div>
       </div>
 
       <div id="viewDecision" class="view" hidden>
@@ -790,6 +842,8 @@
               <span id="weightsTotalLabel">權重合計</span>
               <strong id="weightsTotalValue">100%</strong>
             </div>
+            <!-- 策略投入：只顯示、不納入加權（PRD 7.6 備註） -->
+            <p class="footnote" id="decisionInvestNote"></p>
             <div id="employerJobsBox" class="employer-jobs" hidden></div>
             <div id="scenarioConclusionBox" class="employer-jobs" hidden></div>
           </div>
@@ -1264,7 +1318,17 @@
         const items = (state.news && state.news.items) || [];
         if (!ev || !ev.url) return "";
         const hit = items.find(function (n) { return n.url === ev.url; });
-        return hit && hit.title ? hit.title : "";
+        return hit ? newsTitle(hit) : "";
+      }
+
+      // 新聞標題：英文版優先用 title_en，沒有時顯示原文標題
+      function newsTitle(n) {
+        return (state.lang === "en" && n.title_en) || n.title || "";
+      }
+
+      // 職缺欄位：英文版優先用「欄位_en」，沒有時退回中文原值
+      function jobField(job, key) {
+        return (state.lang === "en" && job[key + "_en"]) || job[key] || "";
       }
 
       function companyCodeFromEvidence(ev) {
@@ -1290,6 +1354,7 @@
       }
 
       // 訪客向來源：可點公開連結；仍附頁碼／檔名供追溯（PRD 文件事實）
+      // 來源文字一律取自 i18n.json（PRD：介面文字集中於語言對照表）
       function describeEvidenceItem(ev) {
         if (!ev) return null;
         const en = state.lang === "en";
@@ -1297,7 +1362,7 @@
           const code = companyCodeFromEvidence(ev);
           const doc = lookupDocSource(code, ev.source_file);
           const page = (ev.source_page != null && ev.source_page !== "")
-            ? (en ? (", p." + ev.source_page) : ("，第 " + ev.source_page + " 頁"))
+            ? fillTemplate(t("ev_page"), { page: ev.source_page })
             : "";
           const label = doc
             ? ((en ? doc.label_en : doc.label_zh) + page)
@@ -1312,70 +1377,38 @@
         if (ev.url || file.indexOf("news.csv") >= 0) {
           const title = newsTitleFor(ev);
           const date = ev.date || "";
-          let text;
-          if (title && date) {
-            text = en ? ("News (" + date + "): " + title) : ("產業新聞（" + date + "）：" + title);
-          } else if (title) {
-            text = en ? ("News: " + title) : ("產業新聞：" + title);
-          } else if (date) {
-            text = en ? ("Industry news dated " + date) : ("產業新聞（" + date + "）");
-          } else {
-            text = en ? "Industry news" : "產業新聞";
-          }
-          return { text: text, url: ev.url || "", title: "" };
+          const key = title && date ? "ev_news_date_title" : title ? "ev_news_title" : date ? "ev_news_date" : "ev_news";
+          return { text: fillTemplate(t(key), { title: title, date: date }), url: ev.url || "", title: "" };
         }
         if (file.indexOf("metrics.json") >= 0) {
           const code = companyCodeFromEvidence(ev) || String(ev.company || "");
           const co = resolveCompanyLabel(code || ev.company);
           const asOf = ev.as_of || "";
-          let text;
-          if (co && asOf) {
-            text = en
-              ? ("FinMind financials — " + co + ", as of " + asOf)
-              : ("FinMind 財報 — " + co + "，截至 " + asOf);
-          } else if (asOf) {
-            text = en
-              ? ("FinMind financials as of " + asOf)
-              : ("FinMind 財報，截至 " + asOf);
-          } else if (co) {
-            text = en ? ("FinMind financials — " + co) : ("FinMind 財報 — " + co);
-          } else {
-            text = en ? "FinMind financials" : "FinMind 財報";
-          }
+          const key = co && asOf ? "ev_fin_co_date" : asOf ? "ev_fin_date" : co ? "ev_fin_co" : "ev_fin";
           // PRD：財務資料主要來自 FinMind（底層為上市櫃公開財報）
           return {
-            text: text,
+            text: fillTemplate(t(key), { company: co, date: asOf }),
             url: "https://finmind.github.io/tutor/TaiwanMarket/FinancialStatements/",
-            title: en
-              ? "Source: FinMind Taiwan financial statements (based on public filings)"
-              : "來源：FinMind 台灣上市櫃財務報表（底層為公開財報揭露）",
+            title: t("ev_fin_tooltip"),
           };
         }
         if (file.indexOf("macro") >= 0) {
           const sources = (state.macro && state.macro.sources) || [];
           const first = sources[0] || null;
           return {
-            text: en
-              ? "DGBAS open macro data (GDP / FX)"
-              : "行政院主計總處總體經濟公開資料（經濟成長／匯率）",
+            text: t("ev_macro"),
             url: first && first.url ? first.url : "https://data.gov.tw/dataset/6799",
             title: "",
           };
         }
         if (file.indexOf("segments") >= 0) {
-          return {
-            text: en
-              ? "Product revenue mix (from annual report disclosures)"
-              : "產品別營收比重（來自年報揭露）",
-            url: "",
-            title: "",
-          };
+          return { text: t("ev_segments"), url: "", title: "" };
         }
         const bits = [];
         if (ev.company) bits.push(resolveCompanyLabel(ev.company));
-        if (ev.as_of) bits.push(en ? ("as of " + ev.as_of) : ("截至 " + ev.as_of));
+        if (ev.as_of) bits.push(fillTemplate(t("ev_as_of"), { date: ev.as_of }));
         if (!bits.length) return null;
-        return { text: bits.join(en ? ", " : "，"), url: "", title: "" };
+        return { text: bits.join(t("list_sep")), url: "", title: "" };
       }
 
       function appendEvidence(host, list) {
@@ -1384,9 +1417,9 @@
         if (!items.length) return;
         const ev = document.createElement("div");
         ev.className = "evidence";
-        ev.appendChild(document.createTextNode(t("evidence_label") + "："));
+        ev.appendChild(document.createTextNode(t("evidence_label") + t("label_colon")));
         items.forEach(function (item, idx) {
-          if (idx > 0) ev.appendChild(document.createTextNode(state.lang === "en" ? "; " : "；"));
+          if (idx > 0) ev.appendChild(document.createTextNode(t("evidence_sep")));
           if (item.url) {
             const a = document.createElement("a");
             a.href = item.url;
@@ -1432,7 +1465,7 @@
           head.className = "job-card-head";
           const title = document.createElement("h3");
           title.className = "job-card-title";
-          title.textContent = n.title || "—";
+          title.textContent = newsTitle(n) || "—";
           const badges = document.createElement("div");
           badges.className = "job-badges";
           const b1 = document.createElement("span");
@@ -1447,7 +1480,7 @@
           function addLine(label, value) {
             const line = document.createElement("div");
             const strong = document.createElement("b");
-            strong.textContent = label + "：";
+            strong.textContent = label + t("label_colon");
             line.appendChild(strong);
             line.appendChild(document.createTextNode(value == null || value === "" ? "—" : String(value)));
             kv.appendChild(line);
@@ -1629,7 +1662,7 @@
         const n = level === "high" ? 3 : level === "medium" ? 2 : level === "low" ? 1 : 0;
         const meter = document.createElement("span");
         meter.className = "meter";
-        meter.title = t("intensity_label") + "：" + (intensityLabel(level) || "—");
+        meter.title = t("intensity_label") + t("label_colon") + (intensityLabel(level) || "—");
         for (let i = 0; i < 3; i++) {
           const box = document.createElement("i");
           if (i < n) box.className = "on";
@@ -1814,9 +1847,9 @@
               tooltip: {
                 callbacks: {
                   label: function (ctx) {
-                    return ctx.dataset.label + "：" + t("metric_revenue") + " "
+                    return ctx.dataset.label + t("label_colon") + t("metric_revenue") + " "
                       + ctx.parsed.x.toLocaleString(undefined, { maximumFractionDigits: 0 }) + " " + t("unit_million")
-                      + "；" + t("metric_gross_margin") + " " + ctx.parsed.y + "%";
+                      + t("evidence_sep") + t("metric_gross_margin") + " " + ctx.parsed.y + "%";
                   },
                 },
               },
@@ -1940,9 +1973,104 @@
       }
 
       function aiStatusLabel(status) {
-        if (status === "ai") return t("ai_mix_ai");
-        if (status === "non") return t("ai_mix_non");
-        return t("ai_mix_undet");
+        if (status === "ai") return tt("ai_mix_ai");
+        if (status === "non") return tt("ai_mix_non");
+        return tt("ai_mix_undet");
+      }
+
+      // 100% 堆疊長條：每個產品類別一段，顏色依主題判斷（相關／其他／無法判斷）
+      function buildMixBar(rows) {
+        const en = state.lang === "en";
+        const bar = document.createElement("div");
+        bar.className = "mix-bar";
+        rows.forEach(function (r) {
+          const seg = document.createElement("i");
+          const status = aiStatus(r.ai_related);
+          seg.className = "mix-" + status;
+          seg.style.flex = "0 0 " + Math.max(0, Math.min(100, Number(r.revenue_share_pct) || 0)) + "%";
+          seg.title = ((en && r.category_en) || r.category_zh) + " "
+            + (r.revenue_share_pct == null ? "—" : r.revenue_share_pct + "%") + " · " + aiStatusLabel(status);
+          bar.appendChild(seg);
+        });
+        return bar;
+      }
+
+      // 主題相關占比：只要有一項無法判斷，整期就是無法判斷（不自行估算）
+      function mixShareText(rows) {
+        if (!rows.length) return t("insufficient_data");
+        if (rows.some(function (r) { return aiStatus(r.ai_related) === "undet"; })) return tt("ai_mix_undet");
+        const sum = rows.reduce(function (s, r) {
+          return s + (aiStatus(r.ai_related) === "ai" ? (Number(r.revenue_share_pct) || 0) : 0);
+        }, 0);
+        return fmtPct(sum);
+      }
+
+      // ---- 01 公司卡片：角色＋最新一期主要業務組合（PRD 12.1） ----
+      function renderCompanyCards() {
+        const host = document.getElementById("companyCards");
+        host.textContent = "";
+        const rows = (state.segments && state.segments.rows) || [];
+        const en = state.lang === "en";
+        configCompanies().forEach(function (c) {
+          const code = String(c.code);
+          if (!state.selected.has(code)) return;
+          const card = document.createElement("article");
+          card.className = isFocal(code) ? "co-card is-focal" : "co-card";
+
+          const head = document.createElement("div");
+          head.className = "co-card-head";
+          const name = document.createElement("h3");
+          name.className = "co-card-name";
+          name.appendChild(makeSwatch(code));
+          name.appendChild(document.createTextNode(en ? (c.name_en || c.name_zh) : (c.name_zh || c.name_en)));
+          const codeEl = document.createElement("span");
+          codeEl.className = "co-card-code";
+          codeEl.textContent = code;
+          head.appendChild(name);
+          head.appendChild(codeEl);
+          const role = document.createElement("div");
+          role.className = "overline";
+          role.textContent = isFocal(code) ? t("card_role_focal") : t("card_role_peer");
+          card.appendChild(head);
+          card.appendChild(role);
+
+          // 只取最新一期的產品別資料，依占比由大到小
+          const list = rows.filter(function (r) { return String(r.company_code) === code; });
+          const periods = Array.from(new Set(list.map(function (r) { return r.period; }))).sort();
+          const latest = periods[periods.length - 1];
+          if (!latest) {
+            card.appendChild(buildEmptyNote());
+            host.appendChild(card);
+            return;
+          }
+          const pr = list.filter(function (r) { return r.period === latest; })
+            .sort(function (a, b) { return (Number(b.revenue_share_pct) || 0) - (Number(a.revenue_share_pct) || 0); });
+          const label = document.createElement("div");
+          label.className = "overline";
+          label.textContent = fillTemplate(t("card_mix_label"), { period: latest });
+          card.appendChild(label);
+          card.appendChild(buildMixBar(pr));
+          const ul = document.createElement("ul");
+          pr.forEach(function (r) {
+            const li = document.createElement("li");
+            const n = document.createElement("span");
+            n.textContent = (en && r.category_en) || r.category_zh || "—";
+            const v = document.createElement("span");
+            v.textContent = fmtPct(r.revenue_share_pct);
+            li.appendChild(n);
+            li.appendChild(v);
+            ul.appendChild(li);
+          });
+          card.appendChild(ul);
+          const share = document.createElement("div");
+          share.className = "co-card-ai";
+          share.appendChild(document.createTextNode(tt("ai_mix_share") + t("label_colon")));
+          const b = document.createElement("b");
+          b.textContent = mixShareText(pr);
+          share.appendChild(b);
+          card.appendChild(share);
+          host.appendChild(card);
+        });
       }
 
       function renderAiMix() {
@@ -1995,27 +2123,12 @@
             const period = document.createElement("span");
             period.className = "mix-period";
             period.textContent = p || "—";
-            const bar = document.createElement("div");
-            bar.className = "mix-bar";
-            pr.forEach(function (r) {
-              const seg = document.createElement("i");
-              const status = aiStatus(r.ai_related);
-              seg.className = "mix-" + status;
-              seg.style.flex = "0 0 " + Math.max(0, Math.min(100, Number(r.revenue_share_pct) || 0)) + "%";
-              seg.title = ((en && r.category_en) || r.category_zh) + " " + (r.revenue_share_pct == null ? "—" : r.revenue_share_pct + "%")
-                + " · " + aiStatusLabel(status);
-              bar.appendChild(seg);
-            });
-            // AI 相關占比：只要有一項無法判斷，整期就是無法判斷
-            const anyUndet = pr.some(function (r) { return aiStatus(r.ai_related) === "undet"; });
-            const aiSum = pr.reduce(function (s, r) {
-              return s + (aiStatus(r.ai_related) === "ai" ? (Number(r.revenue_share_pct) || 0) : 0);
-            }, 0);
+            const bar = buildMixBar(pr);
             const share = document.createElement("div");
             share.className = "mix-share";
-            share.appendChild(document.createTextNode(t("ai_mix_share")));
+            share.appendChild(document.createTextNode(tt("ai_mix_share")));
             const val = document.createElement("b");
-            val.textContent = anyUndet ? t("ai_mix_undet") : fmtPct(aiSum);
+            val.textContent = mixShareText(pr);
             share.appendChild(val);
             row.appendChild(period);
             row.appendChild(bar);
@@ -2136,8 +2249,17 @@
             job.company || "",
             job.company_code || "",
             job.type || "",
+            // 中英文欄位都納入搜尋，切換語言也搜得到
             job.location || "",
+            job.location_en || "",
             job.experience_years || "",
+            job.experience_years_en || "",
+            job.department || "",
+            job.department_en || "",
+            job.education || "",
+            job.education_en || "",
+            job.language || "",
+            job.language_en || "",
             skills,
             reason,
             job.source || "",
@@ -2146,7 +2268,8 @@
         });
       }
 
-      function fillSelect(select, values, allLabel) {
+      // labelFor：選項顯示文字（例如英文版顯示英文），選項的值仍用原始中文，篩選才對得上
+      function fillSelect(select, values, allLabel, labelFor) {
         const prev = select.value || "all";
         select.textContent = "";
         const optAll = document.createElement("option");
@@ -2156,7 +2279,7 @@
         values.forEach(function (v) {
           const opt = document.createElement("option");
           opt.value = v;
-          opt.textContent = v;
+          opt.textContent = labelFor ? labelFor(v) : v;
           select.appendChild(opt);
         });
         if ([].some.call(select.options, function (o) { return o.value === prev; })) {
@@ -2184,8 +2307,15 @@
           typeSelect.appendChild(opt);
         });
         typeSelect.value = state.jobType;
-        fillSelect(document.getElementById("jobLocationFilter"), locations, t("jobs_all"));
-        fillSelect(document.getElementById("jobExperienceFilter"), experiences, t("jobs_all"));
+        // 由原始中文值找出對應的英文顯示文字
+        function labelFrom(key) {
+          return function (v) {
+            const hit = jobs.find(function (j) { return j[key] === v; });
+            return hit ? jobField(hit, key) : v;
+          };
+        }
+        fillSelect(document.getElementById("jobLocationFilter"), locations, t("jobs_all"), labelFrom("location"));
+        fillSelect(document.getElementById("jobExperienceFilter"), experiences, t("jobs_all"), labelFrom("experience_years"));
         const aiSelect = document.getElementById("jobAiFilter");
         aiSelect.textContent = "";
         [
@@ -2246,7 +2376,7 @@
             badges.appendChild(typeBadge);
             const aiBadge = document.createElement("span");
             aiBadge.className = job.ai_related === true ? "job-badge ai-yes" : "job-badge";
-            aiBadge.textContent = t("jobs_ai_label") + "：" + aiBadgeText(job.ai_related);
+            aiBadge.textContent = tt("jobs_ai_label") + t("label_colon") + aiBadgeText(job.ai_related);
             badges.appendChild(aiBadge);
             head.appendChild(title);
             head.appendChild(badges);
@@ -2257,18 +2387,21 @@
             function addKv(label, value) {
               const line = document.createElement("div");
               const strong = document.createElement("b");
-              strong.textContent = label + "：";
+              strong.textContent = label + t("label_colon");
               line.appendChild(strong);
               line.appendChild(document.createTextNode(value == null || value === "" ? "—" : String(value)));
               kv.appendChild(line);
             }
             addKv(t("col_company"), companyLabelByCode(job.company_code));
-            addKv(t("jobs_filter_location"), job.location);
-            addKv(t("jobs_experience"), job.experience_years);
+            addKv(t("jobs_department"), jobField(job, "department"));
+            addKv(t("jobs_filter_location"), jobField(job, "location"));
+            addKv(t("jobs_experience"), jobField(job, "experience_years"));
+            addKv(t("jobs_education"), jobField(job, "education"));
+            addKv(t("jobs_language"), jobField(job, "language"));
             addKv(t("jobs_source"), job.source);
             addKv(t("jobs_collected"), job.collected_date);
             if (job.ai_reason) {
-              addKv(t("jobs_ai_label"), state.lang === "en" ? (job.ai_reason.en || "") : (job.ai_reason.zh || ""));
+              addKv(tt("jobs_ai_label"), state.lang === "en" ? (job.ai_reason.en || "") : (job.ai_reason.zh || ""));
             }
             card.appendChild(kv);
 
@@ -2474,7 +2607,7 @@
         addBlock("sources_docs", t("sources_docs_body"));
         addBlock("sources_macro", t("sources_macro_body"));
         addBlock("sources_jobs", t("sources_jobs_body"));
-        addBlock("sources_segments", t("sources_segments_body"));
+        addBlock("sources_segments", tt("sources_segments_body"));
 
         // 報表口徑：每家公司一行
         const basisPairs = configCompanies().map(function (c) {
@@ -2511,6 +2644,7 @@
           [t("sources_segments_gen"), segAt],
         ], true));
 
+        addBlock("anomaly_title", fillTemplate(t("anomaly_note"), { pct: Math.round(ANOMALY_RULES.inventoryYoyJump * 100) }));
         addBlock("sources_credits", fillTemplate(t("sources_credits_body"), { team: teamName() }));
         addBlock("sources_limits", [t("sources_limits_body"), t("sources_terms")]);
       }
@@ -2768,7 +2902,7 @@
         kicker.className = "overline lead-kicker";
         kicker.appendChild(makeSwatch(c.stock_id));
         kicker.appendChild(document.createTextNode(
-          t("scenario_current") + "：" + currentScenarioName() + " · " + t("overview_lead")
+          t("scenario_current") + t("label_colon") + currentScenarioName() + " · " + t("overview_lead")
         ));
         const name = document.createElement("h3");
         name.className = "lead-name";
@@ -2842,6 +2976,8 @@
         host.appendChild(main);
         host.appendChild(figures);
 
+        renderCompanyCards();
+
         // ---- 排名表：所有公司 ----
         setText("overviewNote", fillTemplate(t("overview_latest_note"), { date: lt.as_of || "—" }));
         ranked.forEach(function (item, idx) {
@@ -2878,10 +3014,16 @@
         });
       }
 
-      // 營收趨勢：依期間切換單季／TTM／年度營收，並套用起訖期間
+      // 趨勢折線圖：跟著「指標」與「期間」切換（PRD：所有圖表同步切換），並套用起訖期間
       function renderTrend() {
         const companies = selectedCompanies();
-        const def = METRIC_DEFS.revenue;
+        const def = METRIC_DEFS[state.metricKey] || METRIC_DEFS.revenue;
+        const periodKey = state.period === "ttm" ? "period_ttm" : state.period === "annual" ? "period_annual" : "period_quarter";
+        setText("titleTrend", fillTemplate(t("chart_metric_trend"), { metric: t(def.i18n), period: t(periodKey) }));
+        const toChart = function (v) {
+          if (v == null) return null;
+          return def.kind === "money" ? v / (def.scale || 1) : v;
+        };
         const labels = [];
         const maps = {};
         companies.forEach(function (c) {
@@ -2898,7 +3040,7 @@
           const focal = isFocal(c.stock_id);
           return {
             label: companyName(c),
-            data: labels.map(function (d) { return map[d] == null ? null : map[d] / 1e6; }),
+            data: labels.map(function (d) { return toChart(map[d]); }),
             borderColor: companyColor(c.stock_id),
             backgroundColor: companyColor(c.stock_id),
             tension: 0, pointRadius: state.period === "annual" ? 3 : 0, pointHoverRadius: 4,
@@ -2919,14 +3061,14 @@
                   label: function (ctx) {
                     const v = ctx.parsed.y;
                     if (v == null) return ctx.dataset.label + ": —";
-                    return ctx.dataset.label + ": " + v.toLocaleString(undefined, { maximumFractionDigits: 1 }) + " " + t("unit_million");
+                    return ctx.dataset.label + ": " + v.toLocaleString(undefined, { maximumFractionDigits: 2 }) + " " + unitSuffix(def);
                   },
                 },
               },
             },
             scales: {
               x: { ticks: { maxRotation: 0, autoSkip: true, maxTicksLimit: 8 }, grid: { display: false } },
-              y: { title: { display: true, text: t("unit_million") } },
+              y: { title: { display: true, text: unitSuffix(def) } },
             },
           },
         });
@@ -2978,11 +3120,16 @@
         const def = METRIC_DEFS[state.metricKey];
         const tbody = document.getElementById("tableBody");
         tbody.textContent = "";
-        setText("thMetric", t(def.i18n) + "（" + unitSuffix(def) + "）");
+        setText("thMetric", fillTemplate(t("metric_with_unit"), { metric: t(def.i18n), unit: unitSuffix(def) }));
         const rows = [];
         selectedCompanies().forEach(function (c) {
+          const flags = detectAnomalies(c);
           seriesPoints(c, def).forEach(function (p) {
-            rows.push({ date: p.label, company: companyName(c), value: p.value, def: def });
+            rows.push({
+              date: p.label, company: companyName(c), value: p.value, def: def,
+              // 異常值是單季判斷，只在「單季」期間標在對應的列上
+              flags: state.period === "quarter" ? flags.filter(function (f) { return f.date === p.label; }) : [],
+            });
           });
         });
         rows.sort(function (a, b) {
@@ -2991,14 +3138,109 @@
         });
         rows.forEach(function (r) {
           const tr = document.createElement("tr");
-          ["date", "company"].forEach(function (k) {
-            const td = document.createElement("td");
-            td.textContent = r[k];
-            tr.appendChild(td);
-          });
+          if (r.flags.length) tr.className = "has-flag";
+          const tdDate = document.createElement("td");
+          tdDate.textContent = r.date;
+          if (r.flags.length) {
+            const mark = document.createElement("span");
+            mark.className = "flag-mark";
+            mark.textContent = "⚠";
+            mark.title = r.flags.map(anomalyLabel).join(t("evidence_sep"));
+            mark.setAttribute("aria-label", mark.title);
+            tdDate.appendChild(mark);
+          }
+          const tdCo = document.createElement("td");
+          tdCo.textContent = r.company;
+          tr.appendChild(tdDate);
+          tr.appendChild(tdCo);
           const tdVal = document.createElement("td");
           tdVal.textContent = formatValue(r.value, r.def);
           tr.appendChild(tdVal);
+          tbody.appendChild(tr);
+        });
+        renderAnomalies();
+      }
+
+      // ---- F4-4 異常值自動標示（PRD 只舉例「單季虧損、存貨天數突增」，門檻集中在這裡調整） ----
+      const ANOMALY_RULES = {
+        inventoryYoyJump: 0.30, // 存貨天數比去年同季增加超過 30% 視為突增
+      };
+
+      // 找出一家公司所有異常的季度
+      function detectAnomalies(c) {
+        const quarters = c.quarters || [];
+        const byDate = {};
+        quarters.forEach(function (q) { byDate[q.date] = q; });
+        const out = [];
+        quarters.forEach(function (q) {
+          // 單季營業虧損（資料沒有稅後淨利，用營業利益判斷）
+          if (q.operating_income != null && q.operating_income < 0) {
+            out.push({ type: "op_loss", code: c.stock_id, date: q.date, value: q.operating_income });
+          }
+          // 存貨天數：與去年同季比較（PRD：季比較一律用年增率）
+          const lastYear = byDate[(Number(q.date.slice(0, 4)) - 1) + q.date.slice(4)];
+          if (lastYear && q.inventory_days != null && lastYear.inventory_days != null && lastYear.inventory_days > 0) {
+            const change = (q.inventory_days - lastYear.inventory_days) / lastYear.inventory_days;
+            if (change > ANOMALY_RULES.inventoryYoyJump) {
+              out.push({
+                type: "inv_jump", code: c.stock_id, date: q.date,
+                value: q.inventory_days, prev: lastYear.inventory_days, change: change,
+              });
+            }
+          }
+        });
+        return out;
+      }
+
+      function anomalyLabel(f) {
+        return f.type === "op_loss" ? t("anomaly_op_loss") : t("anomaly_inv_jump");
+      }
+
+      function anomalyDetail(f) {
+        const loc = state.lang === "en" ? "en-US" : "zh-TW";
+        const num = function (v, d) { return Number(v).toLocaleString(loc, { maximumFractionDigits: d, minimumFractionDigits: d }); };
+        if (f.type === "op_loss") {
+          return fillTemplate(t("anomaly_loss_detail"), { value: num(f.value / 1e6, 1) });
+        }
+        return fillTemplate(t("anomaly_inv_detail"), {
+          cur: num(f.value, 1), prev: num(f.prev, 1), pct: num(f.change * 100, 1),
+        });
+      }
+
+      // 異常值清單：套用公司選擇與起訖期間（年度模式比對年份）
+      function renderAnomalies() {
+        const tbody = document.getElementById("anomalyBody");
+        const empty = document.getElementById("anomalyEmpty");
+        tbody.textContent = "";
+        setText("anomalyNote", fillTemplate(t("anomaly_note"), { pct: Math.round(ANOMALY_RULES.inventoryYoyJump * 100) }));
+        const list = [];
+        selectedCompanies().forEach(function (c) {
+          detectAnomalies(c).forEach(function (f) {
+            const key = state.period === "annual" ? f.date.slice(0, 4) : f.date;
+            if (inRange(key)) list.push({ f: f, company: c });
+          });
+        });
+        list.sort(function (a, b) { return a.f.date < b.f.date ? 1 : a.f.date > b.f.date ? -1 : 0; });
+        empty.hidden = list.length > 0;
+        empty.textContent = t("anomaly_none");
+        list.forEach(function (x) {
+          const tr = document.createElement("tr");
+          const tdDate = document.createElement("td");
+          tdDate.textContent = x.f.date;
+          const tdCo = document.createElement("td");
+          const nm = document.createElement("span");
+          nm.className = "rank-name";
+          nm.appendChild(makeSwatch(x.company.stock_id));
+          nm.appendChild(document.createTextNode(companyName(x.company)));
+          tdCo.appendChild(nm);
+          const tdType = document.createElement("td");
+          const badge = document.createElement("span");
+          badge.className = "job-badge flag-badge";
+          badge.textContent = "⚠ " + anomalyLabel(x.f);
+          tdType.appendChild(badge);
+          const tdDetail = document.createElement("td");
+          tdDetail.textContent = anomalyDetail(x.f);
+          [tdDate, tdCo, tdType, tdDetail].forEach(function (td) { tr.appendChild(td); });
           tbody.appendChild(tr);
         });
       }
@@ -3102,6 +3344,17 @@
       function teamName() {
         const project = state.config.project || {};
         return (state.lang === "en" ? project.team_en : project.team_zh) || "—";
+      }
+
+      // 分析主題（從 config.json 讀取，例如「AI 相關產品」；換主題時文字自動跟著改）
+      function themeName() {
+        const project = state.config.project || {};
+        return (state.lang === "en" ? project.theme_en : project.theme_zh) || "—";
+      }
+
+      // 帶主題的介面文字：把 i18n 裡的 {theme} 換成目前的分析主題
+      function tt(key) {
+        return fillTemplate(t(key), { theme: themeName() });
       }
 
       // 頁尾版權頁：範本設計、資料與分析、視覺風格
@@ -3256,7 +3509,7 @@
         setText("peersLabel", t("peers_label"));
         setText("peersValue", (state.config.competitors || []).map(function (c) {
           return state.lang === "en" ? (c.name_en || c.name_zh) : (c.name_zh || c.name_en);
-        }).join(state.lang === "en" ? ", " : "、"));
+        }).join(t("name_sep")));
         setText("titleSources", t("sources_title"));
         setText("titlePestel", t("pestel_title"));
         setText("titleMacroGdp", t("macro_gdp_title"));
@@ -3264,9 +3517,11 @@
         setText("titleNews", t("news_title"));
         setText("titleBmc", t("bmc_title"));
         setText("titleCompete", t("forces_title"));
-        setText("titleStrategy", t("timeline_title"));
+        setText("titleStrategy", tt("timeline_title"));
         setText("titleScatter", t("scatter_title"));
-        setText("titleAiMix", t("ai_mix_title"));
+        setText("titleAiMix", tt("ai_mix_title"));
+        setText("titleCards", t("cards_title"));
+        setText("decisionInvestNote", t("strategy_invest_note"));
         setText("labelFrameworks", t("fw_label"));
         setText("strategyInvestNote", t("strategy_invest_note"));
         setText("titleRadar", t("chart_radar"));
@@ -3279,8 +3534,6 @@
         setText("periodQuarter", t("period_quarter"));
         setText("periodTtm", t("period_ttm"));
         setText("periodAnnual", t("period_annual"));
-        setText("titleTrend", t(state.period === "ttm" ? "chart_revenue_trend_ttm"
-          : state.period === "annual" ? "chart_revenue_trend_annual" : "chart_revenue_trend"));
         setText("titleCompare", t("chart_metric_compare"));
         setText("titleTable", t("table_title"));
         setText("titleScores", t("scores_title"));
@@ -3288,6 +3541,11 @@
         setText("titleRank", t("rank_title"));
         setText("titleOverview", t("overview_title"));
         setText("titleOverviewRank", t("rank_title"));
+        setText("titleAnomaly", t("anomaly_title"));
+        setText("thAnDate", t("col_date"));
+        setText("thAnCompany", t("col_company"));
+        setText("thAnType", t("col_type"));
+        setText("thAnDetail", t("col_detail"));
         setText("thRankNo", t("rank_col"));
         setText("thRankCompany", t("col_company"));
         setText("thRankScore", t("score_col"));
@@ -3299,7 +3557,7 @@
         setText("labelJobType", t("jobs_filter_type"));
         setText("labelJobLocation", t("jobs_filter_location"));
         setText("labelJobExperience", t("jobs_filter_experience"));
-        setText("labelJobAi", t("jobs_filter_ai"));
+        setText("labelJobAi", tt("jobs_filter_ai"));
         setText("labelJobSearch", t("jobs_filter_search"));
         setText("jobsResultLabel", t("jobs_results"));
         setText("jobsGeneratedLabel", t("jobs_collected"));
@@ -3378,7 +3636,8 @@
       }
 
       async function loadJson(path) {
-        const res = await fetch(path);
+        // no-cache：每次都向伺服器確認資料有沒有更新，避免瀏覽器拿快取裡的舊資料
+        const res = await fetch(path, { cache: "no-cache" });
         if (!res.ok) throw new Error("HTTP " + res.status + " " + path);
         return res.json();
       }
