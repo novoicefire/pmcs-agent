@@ -95,8 +95,8 @@
       "impact": "opportunity",
       "tag": "document_fact",
       "text": {
-        "zh": "聯發科文件指出生成式AI應用（文字／影像生成、翻譯摘要等）推升消費者對高效能、低延遲、低功耗終端的要求。",
-        "en": "MediaTek documents note that generative-AI uses (text/image generation, translation/summaries) raise consumer demand for high-performance, low-latency, low-power devices."
+        "zh": "聯發科年報指出，文字與影像等終端應用提高對高效能、低延遲、低功耗晶片的要求，IC 設計規格因此往上調。",
+        "en": "MediaTek’s annual report says text, image and similar end uses raise the bar for high-performance, low-latency, low-power chips, so IC-design specifications move up."
       },
       "evidence": [
         {
@@ -111,8 +111,8 @@
       "impact": "opportunity",
       "tag": "ai_inference",
       "text": {
-        "zh": "由產業新聞歸納，終端與智慧家庭場景持續導入邊緣AI：瑞昱於展會強調AIoT攝影機／家庭娛樂SoC，祥碩則展示可外接GPU的USB4邊緣算力擴充，推論消費與邊緣裝置對即時AI體驗的需求上升。",
-        "en": "Synthesizing industry news, edge AI continues to enter end devices and smart-home scenes: Realtek highlights AIoT camera/home-entertainment SoCs at trade shows while ASMedia showcases USB4 eGPU expansion, suggesting rising demand for on-device AI experiences."
+        "zh": "由產業新聞歸納，同業仍在推自家晶片：瑞昱強調攝影機與家庭娛樂 SoC，祥碩展示 USB4 高速傳輸與外接擴充。推論是網通與介面晶片的應用在增加。",
+        "en": "Industry news shows peers still promoting their own chips: Realtek highlights camera and home-entertainment SoCs, and ASMedia shows USB4 transfer and external expansion. The inference is growing use of networking and interface ICs."
       },
       "evidence": [
         {
@@ -132,8 +132,8 @@
       "impact": "opportunity",
       "tag": "document_fact",
       "text": {
-        "zh": "聯發科布局邊緣與雲端AI：旗艦晶片整合GPU／NPU與Agentic AI，並拓展企業級AI加速器ASIC與資料中心客製化晶片。",
-        "en": "MediaTek pursues edge and cloud AI: flagship SoCs integrate GPU/NPU and Agentic AI, while expanding enterprise AI-accelerator ASICs and custom data-center silicon."
+        "zh": "聯發科的晶片產品線涵蓋旗艦手機 SoC（天璣）、企業級客製化 ASIC、資料中心客製化晶片與車用晶片，並與 NVIDIA 合作。年報描述部分晶片整合繪圖與神經處理電路，但銷售標的仍是積體電路。",
+        "en": "MediaTek’s chip lines cover flagship phone SoCs (Dimensity), enterprise custom ASICs, data-center custom silicon and automotive chips, plus an NVIDIA collaboration. The annual report says some chips integrate graphics and neural processors, but what it sells is still integrated circuits."
       },
       "evidence": [
         {
@@ -148,8 +148,8 @@
       "impact": "opportunity",
       "tag": "document_fact",
       "text": {
-        "zh": "聯詠SoC路線含邊緣AI推論與AI畫質／機器視覺晶片；瑞昱商品含物聯網AI無線攝影機單晶片，顯示同業亦朝邊緣AI延伸。",
-        "en": "Novatek’s SoC roadmap includes edge-AI inference and AI picture-quality/vision chips; Realtek lists IoT AI wireless-camera SoCs—peers are also extending into edge AI."
+        "zh": "聯詠的晶片分成顯示驅動 IC 與 SoC（時序控制、電視與監視器控制，部分 SoC 含畫質或影像處理）。瑞昱以網通 IC 為主，商品表另有物聯網攝影機單晶片。同業是在原有 IC 產品線上增加功能。",
+        "en": "Novatek’s chips split into display-driver ICs and SoCs (timing controllers, TV and monitor controllers; some SoCs add picture or image processing). Realtek is mainly networking ICs, and its catalog also lists an IoT camera SoC. Peers are adding functions on their existing IC lines."
       },
       "evidence": [
         {
@@ -221,8 +221,8 @@
       "impact": "opportunity",
       "tag": "document_fact",
       "text": {
-        "zh": "聯發科年報揭露公司積極布局 6G、Wi-Fi 8、H.267、AI 與 SerDes 等領域智慧財產權，全球總申請專利逾 14,000 件、已註冊商標逾 680 件，並通過台灣智慧財產管理系統（TIPS）再驗證，透過智財法規遵循與專利保護強化競爭壁壘。",
-        "en": "MediaTek’s annual report discloses active IP protection across 6G, Wi-Fi 8, H.267, AI and SerDes, with over 14,000 global patent applications and 680+ registered trademarks plus TIPS re-certification, strengthening its competitive moat through IP compliance."
+        "zh": "聯發科以專利保護晶片技術，年報點名 6G、Wi-Fi 8、H.267 與 SerDes，也包含相關電路專利。全球總申請專利逾 14,000 件、已註冊商標逾 680 件，並通過台灣智慧財產管理系統（TIPS）再驗證。",
+        "en": "MediaTek uses patents to protect chip technology. The annual report names 6G, Wi-Fi 8, H.267 and SerDes, and also related circuit patents. It reports over 14,000 global patent applications, 680+ registered trademarks, and TIPS re-certification."
       },
       "evidence": [
         {
@@ -254,8 +254,8 @@
       "block": "value_propositions",
       "tag": "document_fact",
       "text": {
-        "zh": "以高整合度系統單晶片與連網／多媒體／AI能力，提供從主流到旗艦的完整方案，並延伸客製化ASIC。",
-        "en": "Highly integrated SoCs with connectivity, multimedia and AI capabilities cover mainstream-to-flagship needs and extend into custom ASICs."
+        "zh": "價值主張是高整合度系統單晶片，涵蓋連網與多媒體，並可延伸做客製化 ASIC，提供從主流到旗艦的晶片方案。",
+        "en": "The value proposition is highly integrated SoCs covering connectivity and multimedia, extendable into custom ASICs, from mainstream to flagship chips."
       },
       "evidence": [
         {
@@ -329,8 +329,8 @@
       "block": "key_resources",
       "tag": "document_fact",
       "text": {
-        "zh": "關鍵資源為IC設計人才、自有IP（連網、多媒體、AI、SerDes等）與先進製程設計能力。",
-        "en": "Key resources are IC-design talent, proprietary IP (connectivity, multimedia, AI, SerDes) and advanced-node design capability."
+        "zh": "關鍵資源是 IC 設計人才、自有 IP（連網、多媒體、SerDes 等）與先進製程設計能力。",
+        "en": "Key resources are IC-design talent, proprietary IP (connectivity, multimedia, SerDes and similar) and advanced-node design capability."
       },
       "evidence": [
         {
@@ -392,8 +392,8 @@
       "intensity": "high",
       "tag": "ai_inference",
       "text": {
-        "zh": "同組四家皆為台灣IC設計，產品雖有差異（應用處理器／顯示驅動／網通／高速介面）但在AI與連網終端有重疊；競爭強度偏高。依據：產業定位來自年報摘錄，強度為推論。",
-        "en": "All four peers are Taiwanese IC designers; product foci differ (AP/display/networking/high-speed I/O) but overlap in AI/connectivity endpoints, so rivalry is high. Basis: positioning from extracts; intensity is inferred."
+        "zh": "四家都是台灣 IC 設計公司，主力晶片不同：聯發科偏行動與多媒體 SoC、聯詠偏顯示驅動與顯示 SoC、瑞昱偏網通 IC、祥碩偏高速介面控制 IC。重疊主要在終端客戶與晶圓產能，不是同一顆晶片互相替代，競爭仍偏高。定位來自年報，強度是推論。",
+        "en": "All four are Taiwanese IC design houses with different core chips: MediaTek in mobile and multimedia SoCs, Novatek in display drivers and display SoCs, Realtek in networking ICs, ASMedia in high-speed interface controllers. Overlap is mainly end customers and foundry capacity, not the same chip replacing another, and rivalry is still high. Positioning comes from the annual reports; intensity is inferred."
       },
       "evidence": [
         {
@@ -477,8 +477,8 @@
       "company_code": "2454",
       "name_zh": "聯發科",
       "name_en": "MediaTek",
-      "strength_zh": "產品線最廣且AI布局橫跨邊緣與雲端；TTM毛利率46.24%（截至2026-09-30）。",
-      "strength_en": "Broadest portfolio with AI across edge and cloud; TTM gross margin 46.24% as of 2026-09-30.",
+      "strength_zh": "晶片產品線最廣，涵蓋行動、連網、客製化 ASIC 與車用；近四季毛利率 46.24%（截至 2026-09-30）。",
+      "strength_en": "Broadest chip portfolio, covering mobile, connectivity, custom ASICs and automotive; TTM gross margin 46.24% as of 2026-09-30.",
       "weakness_zh": "同組相對構面分數中現金流與經營效率偏低（現金流相對分 0、經營效率相對分 5）。",
       "weakness_en": "Peer-relative dimension scores are weak on cash flow and efficiency (cash-flow relative score 0, efficiency relative score 5).",
       "tag": "statement_fact",
@@ -547,8 +547,8 @@
       "period": "2025-2026",
       "tag": "document_fact",
       "text": {
-        "zh": "歷史財報面：2025全年營收創新高並年增約12.3%（年報／法說）；策略面：旗艦天璣＋Edge AI、與NVIDIA合作、雲端客製化ASIC與車用平台並進。後者屬布局敘述，尚不能直接等同未來財報結果。",
-        "en": "Historical: 2025 revenue hit a record with about 12.3% YoY growth (annual report/IR). Strategic: flagship Dimensity + Edge AI, NVIDIA collaboration, custom cloud ASICs and automotive platforms. The latter is roadmap narrative, not proof of future results."
+        "zh": "歷史財報：2025 全年營收創新高、年增約 12.3%（年報與法說會）。策略是晶片產品線：旗艦手機 SoC、客製化 ASIC、車用晶片，以及與 NVIDIA 的合作。這些是產品布局，不能直接當成未來財報結果；營收仍歸在晶片（98.22%）。",
+        "en": "History: 2025 revenue hit a record, up about 12.3% (annual report and investor deck). The strategy is a chip lineup: flagship phone SoCs, custom ASICs, automotive chips, and an NVIDIA collaboration. That roadmap is not a future financial result, and revenue stays under chips (98.22%)."
       },
       "evidence": [
         {
@@ -568,8 +568,8 @@
       "period": "2025",
       "tag": "document_fact",
       "text": {
-        "zh": "策略朝OLED驅動、車用顯示與邊緣AI SoC延伸；2025營收年減約2.1%，屬歷史表現與新產品布局並陳。",
-        "en": "Strategy extends into OLED drivers, automotive display and edge-AI SoCs; 2025 revenue fell about 2.1%—historical results sit beside the new-product push."
+        "zh": "策略是顯示晶片：OLED 驅動 IC、車用顯示驅動，以及電視與監視器 SoC。2025 營收年減約 2.1%。年報把營收分成驅動晶片 62.87% 與 SoC 36.47%。",
+        "en": "The strategy is display chips: OLED driver ICs, automotive display drivers, and TV and monitor SoCs. 2025 revenue fell about 2.1%. The annual report splits revenue into driver ICs (62.87%) and SoCs (36.47%)."
       },
       "evidence": [
         {
@@ -584,8 +584,8 @@
       "period": "2025",
       "tag": "document_fact",
       "text": {
-        "zh": "網通本業之外，產品表已列AI無線攝影機與智慧家庭中控單晶片，屬邊緣AI相關布局；細項營收占比資料不足。",
-        "en": "Beyond core networking, product lists include AI wireless-camera and smart-home hub SoCs—an edge-AI adjacent move; segment revenue shares for those lines are insufficient."
+        "zh": "本業是通訊網路 IC，包含乙太網路、USB 與 Wi-Fi／藍牙。商品表另列物聯網攝影機單晶片與智慧家庭中控，屬於網通晶片的延伸；年報把 99.76% 營收歸在積體電路產品，沒有再拆這些單晶片的占比。",
+        "en": "The core business is communications ICs, including Ethernet, USB and Wi-Fi/Bluetooth. The catalog also lists an IoT camera SoC and a smart-home hub SoC, which extend the networking-chip line. The annual report puts 99.76% of revenue in integrated-circuit products and does not split out those SoCs."
       },
       "evidence": [
         {
@@ -614,8 +614,8 @@
   ],
   "scenarios": {
     "investment": {
-      "zh": "在本組設定的權重下（成長25／獲利30／穩健15／效率10／現金流20），祥碩因獲利與財務穩健相對分領先而綜合排名居前；聯發科產品線較廣，年報亦描述邊緣與雲端晶片布局，但現金流相對分較弱。此為學習用相對比較，不構成投資建議。",
-      "en": "Under this team's weights (growth 25 / profitability 30 / strength 15 / efficiency 10 / cash flow 20), ASMedia ranks ahead on relative profitability and balance-sheet scores; MediaTek has the broader product line and documents edge and cloud chip plans, but its relative cash-flow score is weaker. Learning comparison only—not investment advice."
+      "zh": "在本組設定的權重下（成長25／獲利30／穩健15／效率10／現金流20），祥碩因獲利與財務穩健相對分領先而綜合排名居前；聯發科的晶片產品線較廣（行動、連網、客製化 ASIC 與車用），但現金流相對分較弱。此為學習用相對比較，不構成投資建議。",
+      "en": "Under this team's weights (growth 25 / profitability 30 / strength 15 / efficiency 10 / cash flow 20), ASMedia ranks ahead on relative profitability and balance-sheet scores; MediaTek’s chip line is broader (mobile, connectivity, custom ASICs and automotive), but its relative cash-flow score is weaker. Learning comparison only—not investment advice."
     },
     "employer": {
       "zh": "在本組設定的權重下（成長30／獲利20／穩健30／效率10／現金流10），財務穩健權重提高，祥碩與聯詠相對有利；職缺面可見聯發科偏PM、瑞昱偏PjM，祥碩搜尋當日無公開PM／PjM職缺（見職缺探索）。",

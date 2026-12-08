@@ -39,7 +39,7 @@
       "url": "https://news.nextapple.com/finance/20251031/86B41176B6690C88E7539FF4D79D3A70",
       "pestel_factor": "technological",
       "source": "壹蘋新聞網",
-      "notes": "邊緣與雲端雙軌AI",
+      "notes": "手機 SoC 出貨與雲端客製化 ASIC 目標",
       "title_en": "MediaTek Earnings Call: Dimensity 9500 Drives Shipments; Targets US$1B ASIC Revenue Next Year"
     },
     {
@@ -129,7 +129,7 @@
       "url": "https://www.realtek.com/Article/NewsDetail?app_id=18&id=4826&lang=zh-CN",
       "pestel_factor": "technological",
       "source": "瑞昱官網",
-      "notes": "邊緣AI與串流平台",
+      "notes": "家庭娛樂 SoC 與高速聯網晶片",
       "title_en": "Realtek Showcases AI Home Entertainment and High-Speed Networking Solutions at IBC2026"
     },
     {
@@ -179,7 +179,7 @@
       "url": "https://www.asmedia.com.tw/zh-Hant/news-main/260105.html",
       "pestel_factor": "technological",
       "source": "祥碩官網",
-      "notes": "邊緣AI與eGPU擴充",
+      "notes": "PCIe 交換晶片與高速介面",
       "title_en": "ASMedia at CES 2026: Showcasing PCIe Switch for Edge AI Computing and Massive Data Access"
     },
     {
