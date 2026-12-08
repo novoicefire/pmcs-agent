@@ -21,6 +21,10 @@ data/docs/**/_text_cache/
 data/macro/_cache_*
 data/macro/_dgbas_*
 
+# ---- 影片專案與設計稿不上傳 | Video project and design notes stay local ----
+video/
+voicebox-DESIGN.md
+
 # ---- Python ----
 .venv/
 venv/
