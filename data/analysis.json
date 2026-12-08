@@ -111,19 +111,19 @@
       "impact": "opportunity",
       "tag": "ai_inference",
       "text": {
-        "zh": "由產業新聞歸納，同業仍在推自家晶片：瑞昱強調攝影機與家庭娛樂 SoC，祥碩展示 USB4 高速傳輸與外接擴充。推論是網通與介面晶片的應用在增加。",
-        "en": "Industry news shows peers still promoting their own chips: Realtek highlights camera and home-entertainment SoCs, and ASMedia shows USB4 transfer and external expansion. The inference is growing use of networking and interface ICs."
+        "zh": "由產業新聞歸納，瑞昱法說看好 Wi-Fi 7 與車用乙太網路晶片，祥碩則宣布 USB4 主控晶片通過認證並進入量產。推論是網通與高速介面晶片的出貨在增加。",
+        "en": "Industry news shows Realtek’s earnings call highlighting Wi-Fi 7 and automotive Ethernet chips, while ASMedia said its USB4 host controller passed certification and entered production. The inference is rising shipments of networking and high-speed interface ICs."
       },
       "evidence": [
         {
           "file": "data/macro/news.csv",
-          "url": "https://www.realtek.com/Article/NewsDetail?app_id=18&id=4772",
-          "date": "2026-03-10"
+          "url": "https://news.cnyes.com/news/id/5851937",
+          "date": "2025-02-05"
         },
         {
           "file": "data/macro/news.csv",
-          "url": "https://www.asmedia.com.tw/zh-Hant/news-main/260105.html",
-          "date": "2026-01-05"
+          "url": "https://news.cnyes.com/news/id/5439347",
+          "date": "2024-01-29"
         }
       ]
     },
