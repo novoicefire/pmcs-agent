@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-02T10:14:18",
+    "generated_at": "2026-12-08T22:08:45",
     "unit": "新台幣元；比率類為百分比；存貨天數為天",
     "p0_metrics": [
       "revenue_yoy",
@@ -2163,9 +2163,33 @@
     }
   ],
   "ai_revenue_share": {
-    "status": "insufficient_data",
-    "note_zh": "segments.csv 沒有標示為 AI 相關的列。",
-    "note_en": "No AI-related rows in segments.csv.",
-    "series": []
+    "status": "ok",
+    "series": [
+      {
+        "company_code": "2379",
+        "period": "2025",
+        "ai_revenue_share_pct": 99.76
+      },
+      {
+        "company_code": "2454",
+        "period": "2025",
+        "ai_revenue_share_pct": 98.22
+      },
+      {
+        "company_code": "3034",
+        "period": "2025",
+        "ai_revenue_share_pct": 99.34
+      },
+      {
+        "company_code": "5269",
+        "period": "2024",
+        "ai_revenue_share_pct": 100.0
+      },
+      {
+        "company_code": "5269",
+        "period": "2025",
+        "ai_revenue_share_pct": 89.62
+      }
+    ]
   }
 }

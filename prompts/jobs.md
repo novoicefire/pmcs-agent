@@ -30,8 +30,8 @@ For each opening in `data/jobs/jobs.csv`:
    Check whether `type` is reasonable; if in doubt, list it and ask me instead of changing it.
 2. 依職缺的公開說明整理 3–5 個技能關鍵字（中英各一份）。若 CSV 沒有足夠資訊，`skills` 留空並標註，不要猜。
    Distil 3–5 skill keywords (Chinese and English). If the CSV lacks the information, leave `skills` empty and flag it; do not guess.
-3. 判斷是否與 AI 相關產品有關（`ai_related`: true／false／null），並寫一句理由。
-   Judge whether the opening relates to AI products (`ai_related`: true / false / null), with a one-sentence reason.
+3. 判斷是否與 `config.json` 的分析主題有關（本組為 IC 設計；欄位仍叫 `ai_related`: true／false／null），並寫一句理由。年報或職缺已對應自行設計之晶片才算 true；未寫明就用 null，不要用 AI PC／顯示卡規則。
+   Judge whether the opening relates to the theme in `config.json` (IC design for this team; the field is still `ai_related`: true / false / null), with a one-sentence reason. Use true only when it maps to a self-designed IC; use null if that is not stated. Do not apply the AI-PC or graphics-card rules.
 
 ## 規則（必須遵守）｜Rules (mandatory)
 

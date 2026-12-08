@@ -1,8 +1,8 @@
 {
   "generated_at": "2026-12-02",
   "meta": {
-    "theme_zh": "AI 相關產品",
-    "theme_en": "AI-related products",
+    "theme_zh": "IC 設計",
+    "theme_en": "IC design",
     "focal": "2454",
     "note_zh": "產業新聞已手動蒐集（每家公司 5 則，見下方列表）。台灣經濟成長率與美元平均匯率已匯入近 20 季官方數列（見下方小圖）；資訊電子出口等細項仍可視需要再補。",
     "note_en": "Industry news was collected by hand (5 items per company; see list below). Taiwan GDP growth and average USD/TWD rates cover the latest 20 quarters (see charts below). ICT export detail can be added later if needed."
@@ -527,8 +527,8 @@
       "name_en": "ASMedia",
       "strength_zh": "獲利與財務穩健突出：TTM毛利率50.98%、營業利益率22.91%、負債比率僅8.74%，多項構面相對分滿分。",
       "strength_en": "Standout profitability and balance-sheet strength: TTM gross margin 50.98%, operating margin 22.91%, debt ratio only 8.74%, with several peer-relative scores at 100.",
-      "weakness_zh": "營收規模遠小於另外三家，產品集中高速介面；AI主題營收無法從segments判斷（皆undetermined）。",
-      "weakness_en": "Much smaller revenue scale and concentration in high-speed I/O; AI-theme revenue share cannot be judged from segments (all undetermined).",
+      "weakness_zh": "營收規模遠小於另外三家，產品集中高速介面。2025 年高速介面與裝置端控制晶片合計約 89.62% 屬 IC 設計；車用監控約 10.38% 年報未標明是否為自行設計之晶片，無法判斷。",
+      "weakness_en": "Much smaller revenue scale, concentrated in high-speed interfaces. In 2025, high-speed and device-side controller ICs total about 89.62% and count as IC design; automotive monitoring, about 10.38%, is undetermined because the annual report does not say it is a self-designed IC.",
       "tag": "ai_inference",
       "evidence": [
         {
@@ -600,8 +600,8 @@
       "period": "2024-2025",
       "tag": "document_fact",
       "text": {
-        "zh": "營收結構由高速介面為主，轉向納入車用監控（2025约占10.38%）；與AI伺服器／GPU直接關聯的營收占比無法判斷。",
-        "en": "Revenue mix shifted from mostly high-speed interface ICs toward including automotive monitoring (~10.38% in 2025); share directly tied to AI servers/GPUs cannot be determined."
+        "zh": "營收結構以高速介面控制晶片為主，2025 年另列入車用監控約 10.38%。車用監控是否為自行設計之晶片，年報分類未寫明，標為無法判斷。",
+        "en": "Revenue is mainly high-speed interface controller ICs, with automotive monitoring added at about 10.38% in 2025. The annual report does not say whether that line is a self-designed IC, so it is undetermined."
       },
       "evidence": [
         {
@@ -614,20 +614,20 @@
   ],
   "scenarios": {
     "investment": {
-      "zh": "在本組設定的權重下（成長25／獲利30／穩健15／效率10／現金流20），祥碩因獲利與財務穩健相對分領先而綜合排名居前；聯發科產品與AI布局最完整但現金流相對分弱。此為學習用相對比較，不構成投資建議。",
-      "en": "Under this team's weights (growth 25 / profitability 30 / strength 15 / efficiency 10 / cash flow 20), ASMedia ranks ahead on relative profitability and balance-sheet scores; MediaTek has the broadest AI product narrative but weaker relative cash-flow scores. Learning comparison only—not investment advice."
+      "zh": "在本組設定的權重下（成長25／獲利30／穩健15／效率10／現金流20），祥碩因獲利與財務穩健相對分領先而綜合排名居前；聯發科產品線較廣，年報亦描述邊緣與雲端晶片布局，但現金流相對分較弱。此為學習用相對比較，不構成投資建議。",
+      "en": "Under this team's weights (growth 25 / profitability 30 / strength 15 / efficiency 10 / cash flow 20), ASMedia ranks ahead on relative profitability and balance-sheet scores; MediaTek has the broader product line and documents edge and cloud chip plans, but its relative cash-flow score is weaker. Learning comparison only—not investment advice."
     },
     "employer": {
       "zh": "在本組設定的權重下（成長30／獲利20／穩健30／效率10／現金流10），財務穩健權重提高，祥碩與聯詠相對有利；職缺面可見聯發科偏PM、瑞昱偏PjM，祥碩搜尋當日無公開PM／PjM職缺（見職缺探索）。",
       "en": "Under this team's weights (growth 30 / profitability 20 / strength 30 / efficiency 10 / cash flow 10), higher weight on financial strength favors ASMedia and Novatek; job openings skew PM at MediaTek and PjM at Realtek, with no public PM/PjM openings for ASMedia on the search date (see Jobs)."
     },
     "partner": {
-      "zh": "在本組設定的權重下（成長10／獲利20／穩健35／效率20／現金流15），更看重財務穩健與經營效率，祥碩相對突出；若合作主題是AI運算平台，聯發科文件揭露的雲端／邊緣布局較完整，但屬文件事實而非保證。",
-      "en": "Under this team's weights (growth 10 / profitability 20 / strength 35 / efficiency 20 / cash flow 15), ASMedia stands out on strength/efficiency; for AI compute partnerships, MediaTek’s documented edge/cloud roadmap is the richest—document fact, not a guarantee."
+      "zh": "在本組設定的權重下（成長10／獲利20／穩健35／效率20／現金流15），更看重財務穩健與經營效率，祥碩相對突出；若合作聚焦 IC 設計，聯發科文件揭露的產品線較廣，此為文件事實而非保證。",
+      "en": "Under this team's weights (growth 10 / profitability 20 / strength 35 / efficiency 20 / cash flow 15), ASMedia stands out on strength and efficiency; for an IC-design partnership, MediaTek’s documented product line is broader—a document fact, not a guarantee."
     },
     "market_entry": {
-      "zh": "在本組設定的權重下（成長35／獲利25／穩健10／效率15／現金流15），成長權重最高，瑞昱TTM營收年增相對領先；但AI相關營收占比四家皆為undetermined，進入AI產品市場的「可驗證營收切角」資料不足。",
-      "en": "Under this team's weights (growth 35 / profitability 25 / strength 10 / efficiency 15 / cash flow 15), growth is prioritized and Realtek leads on TTM revenue YoY; however all four firms’ AI-related revenue shares are undetermined, so a verifiable AI revenue wedge remains insufficient data."
+      "zh": "在本組設定的權重下（成長35／獲利25／穩健10／效率15／現金流15），成長權重最高，瑞昱近四季營收年增相對領先。四家年報已揭露的晶片或積體電路比重多可計入 IC 設計（例如聯發科晶片 98.22%、瑞昱積體電路產品 99.76%）；未標明是否為晶片的細項仍為無法判斷，不另行估算。",
+      "en": "Under this team's weights (growth 35 / profitability 25 / strength 10 / efficiency 15 / cash flow 15), growth is prioritized and Realtek leads on TTM revenue YoY. Chip or IC lines disclosed in the annual reports mostly count as IC design (for example MediaTek chips 98.22% and Realtek IC products 99.76%); lines that do not say they are chips stay undetermined, with no estimated split."
     }
   }
 }

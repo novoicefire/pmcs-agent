@@ -54,8 +54,8 @@
    Without supporting data, write "insufficient data"; **never fabricate**.
 4. 中英文內容一致：先寫中文，英文由中文翻譯，不另行改寫論點。
    Chinese and English must match: write Chinese first and translate it; do not change the arguments.
-5. 「AI 相關產品」判斷：AI 伺服器、顯示卡（GPU）、搭載 GPU／NPU 且以 AI 為主要訴求的系統產品算；**沒有 GPU 的主機板不算**；揭露不夠細時標「無法判斷」，**不自行估算比例**。
-   "AI-related products": AI servers, graphics cards (GPUs) and GPU/NPU systems marketed on AI count; **motherboards without a GPU do not**; if disclosure is too coarse, mark "undetermined" and **never estimate a split**.
+5. 「IC 設計」判斷（本組主題；範本的 AI PC、顯示卡、主機板規則不適用）：年報產品別已標明為晶片、積體電路、SoC、驅動 IC 或介面控制 IC 者算入範圍；年報明確與晶片分開的技術服務、授權等其他收入不算；名稱未標明是否為自行設計之晶片（例如只寫「其他」或「車用監控產品」）標「無法判斷」，**不自行估算比例**。
+   "IC design" (this team's theme; the template's AI-PC, graphics-card and motherboard rules do not apply): product lines the annual report names as chips, ICs, SoCs, driver ICs or interface-controller ICs count; technical services, licensing and other income split out from chips do not; if the name does not say it is a self-designed IC (for example "Other" or "automotive monitoring products"), mark "undetermined" and **never estimate a split**.
 6. 職缺資料：只用學生手動蒐集的公開資訊；不含任何個人資料；不複製職缺全文；保留原始連結與蒐集日期。**不得自動爬取 104、LinkedIn 或公司徵才網站。**
    Job data: use only public information collected by hand; no personal data; no full-text copies; keep the source link and collection date. **Never crawl 104, LinkedIn or career sites.**
 7. MVP 原則：先完成所有 P0，再做 P1；三週內不做 P2。

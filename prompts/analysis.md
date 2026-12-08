@@ -9,7 +9,7 @@
 - `data/metrics.json`：財務指標與構面分數 | metrics and dimension scores
 - `data/macro/`：總體經濟資料與 `news.csv` | macro data and `news.csv`
 - `data/docs/{代號}/extract.json`：文件摘錄 | document extracts
-- `data/manual/segments.csv`：產品別營收與 AI 判斷 | product revenue and AI tagging
+- `data/manual/segments.csv`：產品別營收與主題判斷（本組為 IC 設計，見 AGENTS.md） | product revenue and theme tagging (IC design for this team; see AGENTS.md)
 
 ## 要產生的分析｜Analyses to produce（MVP 深度｜MVP depth）
 

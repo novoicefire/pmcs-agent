@@ -331,8 +331,8 @@ def load_ai_share_trend() -> dict:
     if not path.exists():
         return {
             "status": "insufficient_data",
-            "note_zh": "尚無 data/manual/segments.csv，無法計算 AI 相關產品營收比重。",
-            "note_en": "segments.csv is missing; AI-related revenue share cannot be computed.",
+            "note_zh": "尚無 data/manual/segments.csv，無法計算分析主題的營收比重。",
+            "note_en": "segments.csv is missing; theme revenue share cannot be computed.",
             "series": [],
         }
     df = pd.read_csv(path, encoding="utf-8-sig")
@@ -357,8 +357,8 @@ def load_ai_share_trend() -> dict:
     if ai.empty:
         return {
             "status": "insufficient_data",
-            "note_zh": "segments.csv 沒有標示為 AI 相關的列。",
-            "note_en": "No AI-related rows in segments.csv.",
+            "note_zh": "segments.csv 沒有標示為分析主題相關的列。",
+            "note_en": "No rows in segments.csv are tagged as in the analysis theme.",
             "series": [],
         }
     grouped = (

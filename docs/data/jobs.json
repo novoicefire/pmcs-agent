@@ -32,10 +32,10 @@
           "Wi-Fi"
         ]
       },
-      "ai_related": false,
+      "ai_related": true,
       "ai_reason": {
-        "zh": "技能著重 Wi-Fi 與 Design-win，未以 AI 產品為主要訴求。",
-        "en": "Skills focus on Wi-Fi and design-win, not AI products as the main pitch."
+        "zh": "職缺負責 Wi-Fi 產品之市場策略與 Design-win，對應連網晶片，屬 IC 設計。",
+        "en": "The role covers Wi-Fi market strategy and design-win, which maps to connectivity ICs and counts as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8obfb",
@@ -72,8 +72,8 @@
       },
       "ai_related": true,
       "ai_reason": {
-        "zh": "notes 明確提到車用 AI 與技術商業化。",
-        "en": "Notes explicitly mention automotive AI and technology commercialization."
+        "zh": "職缺對應車用晶片的技術商業化，屬 IC 設計。",
+        "en": "The role covers commercialization of automotive chips and counts as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8ydyj",
@@ -108,10 +108,10 @@
           "competitive analysis"
         ]
       },
-      "ai_related": false,
+      "ai_related": true,
       "ai_reason": {
-        "zh": "技能指向 Wi-Fi／藍牙連線與 Design-win，非 AI 產品職缺。",
-        "en": "Skills point to Wi-Fi/Bluetooth connectivity and design-win, not AI product roles."
+        "zh": "職缺負責 Wi-Fi／藍牙產品，對應連網晶片，屬 IC 設計。",
+        "en": "The role covers Wi-Fi/Bluetooth products, which are connectivity ICs and count as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8z6wb",
@@ -146,10 +146,10 @@
           "sales collaboration"
         ]
       },
-      "ai_related": false,
+      "ai_related": true,
       "ai_reason": {
-        "zh": "技能指向 Wi-Fi／藍牙產品行銷，未以 AI 為主要訴求。",
-        "en": "Skills point to Wi-Fi/Bluetooth product marketing, not AI as the main focus."
+        "zh": "職缺負責 Wi-Fi／藍牙產品行銷，對應連網晶片，屬 IC 設計。",
+        "en": "The role markets Wi-Fi/Bluetooth products, which are connectivity ICs and count as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/91niv",
@@ -184,10 +184,10 @@
           "English presentation"
         ]
       },
-      "ai_related": false,
+      "ai_related": true,
       "ai_reason": {
-        "zh": "技能指向 Wi-Fi 產品規劃與商業開發，非 AI 產品職缺。",
-        "en": "Skills point to Wi-Fi product planning and business development, not AI roles."
+        "zh": "職缺負責 Wi-Fi 產品規劃，對應連網晶片，屬 IC 設計。",
+        "en": "The role plans Wi-Fi products, which are connectivity ICs and count as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/92lr7",
@@ -222,8 +222,8 @@
       },
       "ai_related": true,
       "ai_reason": {
-        "zh": "notes 明確提到 AI／HPC 架構與運算平台。",
-        "en": "Notes explicitly mention AI/HPC architecture and computing platforms."
+        "zh": "職缺對應運算平台晶片（含 AI／HPC 架構），屬 IC 設計。",
+        "en": "The role maps to computing-platform chips, including AI/HPC architectures, and counts as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/93gvi",
@@ -258,10 +258,10 @@
           "cross-functional coordination"
         ]
       },
-      "ai_related": false,
+      "ai_related": true,
       "ai_reason": {
-        "zh": "技能指向顯示驅動 IC 專案管理，未提及 AI／GPU／NPU。",
-        "en": "Skills point to display driver IC project management; no AI/GPU/NPU."
+        "zh": "職缺管理顯示驅動 IC 開發，屬 IC 設計。",
+        "en": "The role manages display-driver IC development and counts as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/97duc",
@@ -296,10 +296,10 @@
           "project management"
         ]
       },
-      "ai_related": false,
+      "ai_related": true,
       "ai_reason": {
-        "zh": "技能指向 TDDI 系統整合與專案管理工具，非 AI 產品職缺。",
-        "en": "Skills point to TDDI integration and project tools, not AI product roles."
+        "zh": "職缺負責 TDDI 等顯示晶片的系統整合，屬 IC 設計。",
+        "en": "The role covers system integration for display chips such as TDDI and counts as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8pzma",
@@ -334,10 +334,10 @@
           "roadmap planning"
         ]
       },
-      "ai_related": false,
+      "ai_related": true,
       "ai_reason": {
-        "zh": "技能指向顯示驅動 IC 行銷與定位，未以 AI 為主要訴求。",
-        "en": "Skills point to display driver IC marketing and positioning, not AI."
+        "zh": "職缺行銷顯示驅動 IC，屬 IC 設計。",
+        "en": "The role markets display-driver ICs and counts as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/97du4",
@@ -374,8 +374,8 @@
       },
       "ai_related": null,
       "ai_reason": {
-        "zh": "含 CoWoS／Chiplet，可能服務 AI 封裝，但職缺本身未標明以 AI 產品為主，標為無法判斷。",
-        "en": "CoWoS/Chiplet may serve AI packaging, but the role is not clearly AI-product focused; undetermined."
+        "zh": "職缺提到 CoWoS／Chiplet，未說明是自行設計晶片或封裝協作，無法判斷。",
+        "en": "The opening mentions CoWoS/chiplet but does not say whether the work is self-designed ICs or packaging collaboration, so it is undetermined."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/397o2",
@@ -408,10 +408,10 @@
           "project scope planning"
         ]
       },
-      "ai_related": false,
+      "ai_related": true,
       "ai_reason": {
-        "zh": "技能指向高速介面規格與專案範疇，非 AI 產品職缺。",
-        "en": "Skills point to high-speed interface specs and project scope, not AI roles."
+        "zh": "職缺對應高速介面控制晶片的規格與專案，屬 IC 設計。",
+        "en": "The role covers specifications and projects for high-speed interface controller ICs and counts as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8crdb",
@@ -446,10 +446,10 @@
           "customer communication"
         ]
       },
-      "ai_related": null,
+      "ai_related": true,
       "ai_reason": {
-        "zh": "車載顯示／Driver IC 可能間接相關，但 notes 未提 AI／ADAS，標為無法判斷。",
-        "en": "Automotive display/driver IC may be adjacent, but notes omit AI/ADAS; undetermined."
+        "zh": "職缺對應車載顯示驅動 IC，屬 IC 設計。",
+        "en": "The role maps to automotive display-driver ICs and counts as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/5fxns",
@@ -484,10 +484,10 @@
           "cross-functional coordination"
         ]
       },
-      "ai_related": null,
+      "ai_related": true,
       "ai_reason": {
-        "zh": "Server／Smart NIC 常見於資料中心，可能支援 AI 基建，但未明寫 AI 產品，標為無法判斷。",
-        "en": "Server/Smart NIC often appears in data centers and may support AI infra, but AI is not explicit; undetermined."
+        "zh": "DPU／Smart NIC 為自行設計之晶片產品，屬 IC 設計。",
+        "en": "DPU/Smart NIC products are self-designed ICs and count as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8negh",
@@ -522,10 +522,10 @@
           "English communication"
         ]
       },
-      "ai_related": false,
+      "ai_related": true,
       "ai_reason": {
-        "zh": "技能指向 Wi-Fi IoT 與 MCU，非 AI 產品職缺。",
-        "en": "Skills point to Wi-Fi IoT and MCU, not AI product roles."
+        "zh": "職缺負責 Wi-Fi IoT 與 MCU 產品，對應連網晶片，屬 IC 設計。",
+        "en": "The role covers Wi-Fi IoT and MCU products, which are connectivity ICs and count as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/7l5ci",
@@ -560,10 +560,10 @@
           "digital chip development"
         ]
       },
-      "ai_related": null,
+      "ai_related": true,
       "ai_reason": {
-        "zh": "SoC／數位晶片開發範圍不明，notes 未提 AI，標為無法判斷。",
-        "en": "SoC/digital chip scope is unclear and notes omit AI; undetermined."
+        "zh": "職缺標題即為 SoC 整合，對應自行設計之晶片，屬 IC 設計。",
+        "en": "The title is SoC integration, which maps to self-designed chips and counts as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/7hop4",
@@ -600,8 +600,8 @@
       },
       "ai_related": null,
       "ai_reason": {
-        "zh": "車用軟體可能涉及 ADAS／AI，但 notes 未明寫，標為無法判斷。",
-        "en": "Automotive software may involve ADAS/AI, but notes are not explicit; undetermined."
+        "zh": "職缺偏車用軟體專案，未說明是否負責自行設計之晶片，無法判斷。",
+        "en": "The role is an automotive software project and does not say it owns a self-designed IC, so it is undetermined."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8x8u6",
@@ -636,10 +636,10 @@
           "team leadership"
         ]
       },
-      "ai_related": false,
+      "ai_related": true,
       "ai_reason": {
-        "zh": "技能指向 SSD 儲存開發，未提及 AI／GPU／NPU。",
-        "en": "Skills point to SSD storage development; no AI/GPU/NPU."
+        "zh": "祥碩此職缺對應儲存控制晶片產品線，屬 IC 設計。",
+        "en": "At ASMedia this role maps to the storage-controller IC line and counts as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/6xr59",
@@ -674,10 +674,10 @@
           "English communication"
         ]
       },
-      "ai_related": false,
+      "ai_related": true,
       "ai_reason": {
-        "zh": "技能指向 Wi-Fi／藍牙客戶專案，非 AI 產品職缺。",
-        "en": "Skills point to Wi-Fi/Bluetooth customer projects, not AI roles."
+        "zh": "職缺負責 Wi-Fi／藍牙客戶專案，對應連網晶片，屬 IC 設計。",
+        "en": "The role covers Wi-Fi/Bluetooth customer projects, which map to connectivity ICs and count as IC design."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8safp",

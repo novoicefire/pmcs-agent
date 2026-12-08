@@ -241,8 +241,8 @@
   "basis_standalone": { "zh": "個體報表", "en": "Standalone" },
   "sources_segments": { "zh": "產品別營收結構", "en": "Revenue mix by product" },
   "sources_segments_body": {
-    "zh": "由組員依年報產品別營收揭露手動整理（data/manual/segments.csv）。是否屬於{theme}依 PRD 規則判斷；揭露不夠細時整類標為「無法判斷」，不自行估算比例。",
-    "en": "Compiled by hand from annual-report product revenue disclosures (data/manual/segments.csv). Whether a line counts as {theme} follows the PRD rules; where disclosure is too coarse the whole category is marked Undetermined, with no estimated split."
+    "zh": "由組員依年報產品別營收揭露手動整理（data/manual/segments.csv）。是否屬於{theme}依本組 AGENTS.md 的判斷原則；名稱未標明是否為自行設計之晶片時，整類標為「無法判斷」，不自行估算比例。",
+    "en": "Compiled by hand from annual-report product revenue disclosures (data/manual/segments.csv). Whether a line counts as {theme} follows this team's rules in AGENTS.md; if the name does not say it is a self-designed IC, the whole category is Undetermined, with no estimated split."
   },
   "sources_segments_gen": { "zh": "產品別資料蒐集日", "en": "Revenue mix collected" },
   "sources_dates": { "zh": "資料日期", "en": "Data dates" },

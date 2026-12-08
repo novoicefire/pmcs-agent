@@ -13,7 +13,7 @@ Read the annual report and investor-conference PDFs in `data/docs/{code}/` and e
 | `operations` 營運概況 | 主要產品與服務、目標客群、銷售通路、主要市場 |
 | `industry` 產業概況 | 產業趨勢、競爭情勢、上下游關係 |
 | `segments` 產品別營收比重 | 各產品類別的營收占比（含期間） |
-| `strategy` 未來發展策略 | 新產品、新市場、AI 相關布局 |
+| `strategy` 未來發展策略 | 新產品、新市場，以及與分析主題（本組為 IC 設計）相關的布局 |
 
 【分析主題：讀自 `config.json` 的 `theme_zh`／`theme_en`】
 【Analysis theme: read `theme_zh` / `theme_en` from `config.json`】

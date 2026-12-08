@@ -4,7 +4,7 @@
 
 - 焦點公司 Focal company：聯發科 MediaTek（2454）
 - 競爭對手 Competitors：聯詠 Novatek（3034）、瑞昱 Realtek（2379）、祥碩 ASMedia（5269）
-- 分析主題 Theme：AI 相關產品｜AI-related products
+- 分析主題 Theme：IC 設計｜IC design
 - 網站 Website：https://novoicefire.github.io/pmcs-agent/
 - 主力 AI 工具 Lead AI tool：Cursor
 

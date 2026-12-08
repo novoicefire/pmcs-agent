@@ -30,7 +30,7 @@ def to_float(text: str) -> float | None:
 def export_segments() -> None:
     """把產品別營收比重（segments.csv）轉成網頁用的 segments.json。
 
-    只做格式轉換，不重新判斷 AI 相關與否，也不估算比例（PRD 7.2.1）。
+    只做格式轉換，不重新判斷是否屬於分析主題，也不估算比例。
     若 CSV 另外有 source_category_en、reason_en 欄位，會一併輸出供英文版使用。
     """
     dest = DEST / "segments.json"
