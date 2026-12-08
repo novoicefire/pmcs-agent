@@ -1,53 +1,53 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-08",
   "jobs": [
     {
       "company_code": "2454",
       "company": "聯發科",
       "job_title": "Product Marketing Manager",
       "type": "PM",
-      "department": "",
-      "department_en": "",
+      "department": "Wireless Connectivity",
+      "department_en": "Wireless Connectivity",
       "location": "新竹縣竹北市",
       "location_en": "Zhubei, Hsinchu County",
       "experience_years": "8年以上",
       "experience_years_en": "8+ years",
       "education": "大學以上",
       "education_en": "Bachelor's or above",
-      "language": "",
-      "language_en": "",
+      "language": "英文（精通）",
+      "language_en": "英文（精通）",
       "skills": {
         "zh": [
-          "OEM/ODM溝通",
-          "市場策略",
+          "OEM/ODM",
           "Design-win",
+          "Wi-Fi chipset",
           "競爭分析",
-          "Wi-Fi"
+          "客戶專案"
         ],
         "en": [
-          "OEM/ODM communication",
-          "market strategy",
+          "OEM/ODM",
           "design-win",
+          "Wi-Fi chipset",
           "competitive analysis",
-          "Wi-Fi"
+          "customer programs"
         ]
       },
       "ai_related": true,
       "ai_reason": {
-        "zh": "職缺負責 Wi-Fi 產品之市場策略與 Design-win，對應連網晶片，屬 IC 設計。",
-        "en": "The role covers Wi-Fi market strategy and design-win, which maps to connectivity ICs and counts as IC design."
+        "zh": "職缺寫明負責 Wi-Fi chipset 產業的 design-win 與競爭定位，對應連網晶片。",
+        "en": "The posting covers design-wins and competitive positioning in the Wi-Fi chipset industry, which maps to connectivity ICs."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8obfb",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "2454",
       "company": "聯發科",
       "job_title": "技術產品經理(約聘)",
       "type": "PM",
-      "department": "",
-      "department_en": "",
+      "department": "車用人工智慧",
+      "department_en": "Automotive AI",
       "location": "新竹市",
       "location_en": "Hsinchu City",
       "experience_years": "不拘",
@@ -58,34 +58,36 @@
       "language_en": "",
       "skills": {
         "zh": [
-          "車用AI",
-          "技術商業化",
-          "跨部門溝通",
-          "產品策略"
+          "車用人工智慧",
+          "TAM/SAM市場分析",
+          "MVP原型",
+          "智慧座艙與ADAS",
+          "跨部門溝通"
         ],
         "en": [
           "automotive AI",
-          "technology commercialization",
-          "cross-functional communication",
-          "product strategy"
+          "TAM/SAM analysis",
+          "MVP prototype",
+          "smart cockpit and ADAS",
+          "cross-functional communication"
         ]
       },
-      "ai_related": true,
+      "ai_related": null,
       "ai_reason": {
-        "zh": "職缺對應車用晶片的技術商業化，屬 IC 設計。",
-        "en": "The role covers commercialization of automotive chips and counts as IC design."
+        "zh": "職缺寫的是車用人工智慧、智慧座艙與 ADAS，沒有寫明是自行設計的晶片。",
+        "en": "The posting describes automotive AI, smart cockpit and ADAS, and does not say the product is a self-designed IC."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8ydyj",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "2454",
       "company": "聯發科",
       "job_title": "Wi-Fi/BT 市場產品經理",
       "type": "PM",
-      "department": "Wi-Fi/BT",
-      "department_en": "Wi-Fi/BT",
+      "department": "智慧聯通事業部",
+      "department_en": "Wireless Connectivity BU",
       "location": "新竹市",
       "location_en": "Hsinchu City",
       "experience_years": "6年以上",
@@ -96,34 +98,36 @@
       "language_en": "",
       "skills": {
         "zh": [
-          "Wi-Fi/BT",
-          "OEM/ODM溝通",
-          "Design-win",
-          "競爭分析"
+          "Wi-Fi/BT晶片",
+          "ODM/OEM",
+          "設計案",
+          "競爭分析",
+          "客戶專案"
         ],
         "en": [
-          "Wi-Fi/BT",
-          "OEM/ODM communication",
-          "design-win",
-          "competitive analysis"
+          "Wi-Fi/BT chips",
+          "ODM/OEM",
+          "design wins",
+          "competitive analysis",
+          "customer programs"
         ]
       },
       "ai_related": true,
       "ai_reason": {
-        "zh": "職缺負責 Wi-Fi／藍牙產品，對應連網晶片，屬 IC 設計。",
-        "en": "The role covers Wi-Fi/Bluetooth products, which are connectivity ICs and count as IC design."
+        "zh": "職缺寫明需掌握 Wi-Fi／BT 晶片產業的競爭定位，屬連網晶片。",
+        "en": "The posting requires competitive knowledge of the Wi-Fi/BT chip industry, which counts as connectivity ICs."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8z6wb",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "2454",
       "company": "聯發科",
       "job_title": "Wi-Fi/BT Product Marketing Manager II",
       "type": "PM",
-      "department": "Wi-Fi/BT",
-      "department_en": "Wi-Fi/BT",
+      "department": "Connectivity",
+      "department_en": "Connectivity",
       "location": "新竹市",
       "location_en": "Hsinchu City",
       "experience_years": "8年以上",
@@ -135,25 +139,27 @@
       "skills": {
         "zh": [
           "Wi-Fi/BT",
-          "產品藍圖",
           "Design-win",
-          "業務協作"
+          "產品路線圖",
+          "Go-to-market",
+          "晶片夥伴"
         ],
         "en": [
           "Wi-Fi/BT",
-          "product roadmap",
           "design-win",
-          "sales collaboration"
+          "product roadmap",
+          "go-to-market",
+          "chip partners"
         ]
       },
       "ai_related": true,
       "ai_reason": {
-        "zh": "職缺負責 Wi-Fi／藍牙產品行銷，對應連網晶片，屬 IC 設計。",
-        "en": "The role markets Wi-Fi/Bluetooth products, which are connectivity ICs and count as IC design."
+        "zh": "職缺負責聯發科 Wi-Fi 與 BT 的 design win，並與晶片、硬體、軟體夥伴對齊產品路線。",
+        "en": "The posting covers MediaTek Wi-Fi and BT design wins and aligning the roadmap with chip, hardware and software partners."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/91niv",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "2454",
@@ -168,30 +174,32 @@
       "experience_years_en": "8+ years",
       "education": "碩士以上",
       "education_en": "Master's or above",
-      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
-      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
+      "language": "英文（精通）",
+      "language_en": "英文（精通）",
       "skills": {
         "zh": [
-          "Wi-Fi",
-          "商業開發",
-          "產品規劃",
-          "英文簡報"
+          "Wi-Fi chipset",
+          "產品路線圖",
+          "Go-to-market",
+          "Design-win",
+          "市場分析"
         ],
         "en": [
-          "Wi-Fi",
-          "business development",
-          "product planning",
-          "English presentation"
+          "Wi-Fi chipset",
+          "product roadmap",
+          "go-to-market",
+          "design-win",
+          "market analysis"
         ]
       },
       "ai_related": true,
       "ai_reason": {
-        "zh": "職缺負責 Wi-Fi 產品規劃，對應連網晶片，屬 IC 設計。",
-        "en": "The role plans Wi-Fi products, which are connectivity ICs and count as IC design."
+        "zh": "職缺要求 8 年以上 Wi-Fi chipset 產業經驗，並負責產品策略與 design win。",
+        "en": "The posting asks for 8+ years in the Wi-Fi chipset industry and covers product strategy and design wins."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/92lr7",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "2454",
@@ -210,24 +218,28 @@
       "language_en": "",
       "skills": {
         "zh": [
-          "AI/HPC架構",
-          "產品規劃",
-          "運算平台"
+          "SoC設計",
+          "CPU效能分析",
+          "x86與ARM對標",
+          "PC工作負載",
+          "AI／HPC／遊戲架構"
         ],
         "en": [
-          "AI/HPC architecture",
-          "product planning",
-          "computing platform"
+          "SoC design",
+          "CPU performance analysis",
+          "x86 and ARM benchmarking",
+          "PC workloads",
+          "AI, HPC and gaming architectures"
         ]
       },
       "ai_related": true,
       "ai_reason": {
-        "zh": "職缺對應運算平台晶片（含 AI／HPC 架構），屬 IC 設計。",
-        "en": "The role maps to computing-platform chips, including AI/HPC architectures, and counts as IC design."
+        "zh": "職缺要求與 CPU 架構師合作，依工作負載改進未來 SoC 與系統設計。",
+        "en": "The posting asks the planner to work with CPU architects and improve future SoC and system designs."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/93gvi",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "3034",
@@ -235,75 +247,79 @@
       "job_title": "行動裝置顯示產品開發專案經理(EPM/IPM)(M1)",
       "type": "PjM",
       "department": "行動裝置顯示",
-      "department_en": "Mobile Display",
+      "department_en": "Mobile display",
       "location": "新竹縣竹北市",
       "location_en": "Zhubei, Hsinchu County",
       "experience_years": "3年以上",
       "experience_years_en": "3+ years",
       "education": "碩士",
       "education_en": "Master's",
-      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
-      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
+      "language": "英文（精通）",
+      "language_en": "英文（精通）",
       "skills": {
         "zh": [
-          "顯示驅動IC",
+          "DDIC",
+          "TDDI",
+          "AMOLED Driver IC",
           "專案時程",
-          "風險管理",
-          "跨部門協調"
+          "NPI"
         ],
         "en": [
-          "display driver IC",
+          "DDIC",
+          "TDDI",
+          "AMOLED driver IC",
           "project schedule",
-          "risk management",
-          "cross-functional coordination"
+          "NPI"
         ]
       },
       "ai_related": true,
       "ai_reason": {
-        "zh": "職缺管理顯示驅動 IC 開發，屬 IC 設計。",
-        "en": "The role manages display-driver IC development and counts as IC design."
+        "zh": "職缺負責智慧手機 DDIC、TDDI 與 AMOLED Driver IC 的開發與量產導入。",
+        "en": "The posting covers development and production ramp of smartphone DDIC, TDDI and AMOLED driver ICs."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/97duc",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "3034",
       "company": "聯詠",
       "job_title": "Technical Project Manager / TPM (M2)",
       "type": "PjM",
-      "department": "",
-      "department_en": "",
+      "department": "TDDI",
+      "department_en": "TDDI",
       "location": "新竹縣竹北市",
       "location_en": "Zhubei, Hsinchu County",
       "experience_years": "3年以上",
       "experience_years_en": "3+ years",
       "education": "碩士以上",
       "education_en": "Master's or above",
-      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
-      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
+      "language": "英文（精通）",
+      "language_en": "英文（精通）",
       "skills": {
         "zh": [
-          "Scrum",
-          "JIRA",
-          "TDDI系統整合",
-          "專案管理"
+          "TDDI IC",
+          "客戶規格",
+          "ISO 26262",
+          "ASPICE",
+          "Scrum"
         ],
         "en": [
-          "Scrum",
-          "JIRA",
-          "TDDI system integration",
-          "project management"
+          "TDDI IC",
+          "customer specifications",
+          "ISO 26262",
+          "ASPICE",
+          "Scrum"
         ]
       },
       "ai_related": true,
       "ai_reason": {
-        "zh": "職缺負責 TDDI 等顯示晶片的系統整合，屬 IC 設計。",
-        "en": "The role covers system integration for display chips such as TDDI and counts as IC design."
+        "zh": "職缺負責 TDDI IC 的客戶專案，TDDI 是整合顯示與觸控的驅動晶片。",
+        "en": "The posting runs customer projects for TDDI ICs, which integrate display and touch drivers."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8pzma",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "3034",
@@ -311,233 +327,247 @@
       "job_title": "行動裝置顯示產品行銷企劃經理(M1)",
       "type": "PM",
       "department": "行動裝置顯示",
-      "department_en": "Mobile Display",
+      "department_en": "Mobile display",
       "location": "新竹縣竹北市",
       "location_en": "Zhubei, Hsinchu County",
       "experience_years": "3年以上",
       "experience_years_en": "3+ years",
       "education": "碩士",
       "education_en": "Master's",
-      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
-      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
+      "language": "英文（精通）",
+      "language_en": "英文（精通）",
       "skills": {
         "zh": [
-          "顯示驅動IC",
-          "市場分析",
-          "產品定位",
-          "Roadmap規劃"
+          "DDIC",
+          "TDDI",
+          "AMOLED Driver IC",
+          "產品路線圖",
+          "Design-in"
         ],
         "en": [
-          "display driver IC",
-          "market analysis",
-          "product positioning",
-          "roadmap planning"
+          "DDIC",
+          "TDDI",
+          "AMOLED driver IC",
+          "product roadmap",
+          "design-in"
         ]
       },
       "ai_related": true,
       "ai_reason": {
-        "zh": "職缺行銷顯示驅動 IC，屬 IC 設計。",
-        "en": "The role markets display-driver ICs and counts as IC design."
+        "zh": "職缺負責智慧手機 DDIC、TDDI 與 AMOLED Driver IC 的產品策略與 Design-in。",
+        "en": "The posting covers product strategy and design-in for smartphone DDIC, TDDI and AMOLED driver ICs."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/97du4",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "3034",
       "company": "聯詠",
       "job_title": "VISG產品技術經理",
       "type": "PM",
-      "department": "VISG",
-      "department_en": "VISG",
+      "department": "Smart TV / ASIC",
+      "department_en": "Smart TV / ASIC",
       "location": "新竹市",
       "location_en": "Hsinchu City",
       "experience_years": "3年以上",
       "experience_years_en": "3+ years",
       "education": "碩士以上",
       "education_en": "Master's or above",
-      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
-      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
+      "language": "英文（精通）",
+      "language_en": "英文（精通）",
       "skills": {
         "zh": [
-          "TV SoC/ASIC",
+          "TV SoC",
+          "控制晶片",
+          "ASIC",
           "CoWoS/Chiplet",
-          "技術行銷",
-          "客戶溝通"
+          "產品路線圖"
         ],
         "en": [
-          "TV SoC/ASIC",
-          "CoWoS/Chiplet",
-          "technical marketing",
-          "customer communication"
+          "TV SoC",
+          "controller ICs",
+          "ASIC",
+          "CoWoS/chiplet",
+          "product roadmap"
         ]
       },
-      "ai_related": null,
+      "ai_related": true,
       "ai_reason": {
-        "zh": "職缺提到 CoWoS／Chiplet，未說明是自行設計晶片或封裝協作，無法判斷。",
-        "en": "The opening mentions CoWoS/chiplet but does not say whether the work is self-designed ICs or packaging collaboration, so it is undetermined."
+        "zh": "職缺產品線寫明智慧電視控制晶片，以及含 CoWoS／Chiplet 的 ASIC。",
+        "en": "The posting names smart-TV controller ICs and ASICs that include CoWoS/chiplet platforms."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/397o2",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "3034",
       "company": "聯詠",
       "job_title": "高速介面產品專案工程師",
       "type": "PjM",
-      "department": "高速介面",
-      "department_en": "High-Speed Interface",
+      "department": "高速傳輸",
+      "department_en": "High-speed interface",
       "location": "新竹縣竹北市",
       "location_en": "Zhubei, Hsinchu County",
       "experience_years": "5年以上",
       "experience_years_en": "5+ years",
       "education": "大學、碩士",
-      "education_en": "Bachelor's or Master's",
-      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
-      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
+      "education_en": "Bachelor's or master's",
+      "language": "英文（精通）",
+      "language_en": "英文（精通）",
       "skills": {
         "zh": [
-          "USB4/PCIe/HDMI",
-          "競品分析",
-          "專案範疇規劃"
+          "USB4",
+          "DisplayPort",
+          "PCIe",
+          "HDMI",
+          "IC設計流程"
         ],
         "en": [
-          "USB4/PCIe/HDMI",
-          "competitive analysis",
-          "project scope planning"
+          "USB4",
+          "DisplayPort",
+          "PCIe",
+          "HDMI",
+          "IC design flow"
         ]
       },
       "ai_related": true,
       "ai_reason": {
-        "zh": "職缺對應高速介面控制晶片的規格與專案，屬 IC 設計。",
-        "en": "The role covers specifications and projects for high-speed interface controller ICs and counts as IC design."
+        "zh": "職缺產品線是 USB4、DisplayPort、PCIe、HDMI 的高速傳輸 IC，並要求熟悉 IC 設計流程。",
+        "en": "The posting covers USB4, DisplayPort, PCIe and HDMI ICs and asks for familiarity with the IC design flow."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8crdb",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "3034",
       "company": "聯詠",
       "job_title": "車載產品行銷企劃工程師(A3)",
       "type": "Other",
-      "department": "車載",
-      "department_en": "Automotive",
+      "department": "車載顯示",
+      "department_en": "Automotive display",
       "location": "新竹縣竹北市",
       "location_en": "Zhubei, Hsinchu County",
       "experience_years": "3年以上",
       "experience_years_en": "3+ years",
       "education": "碩士以上",
       "education_en": "Master's or above",
-      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
-      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
+      "language": "英文（精通）",
+      "language_en": "英文（精通）",
       "skills": {
         "zh": [
           "車用Driver IC",
-          "產品規劃",
-          "車載顯示",
-          "客戶溝通"
+          "TDDI",
+          "產品路線圖",
+          "車載顯示器",
+          "ISO 26262"
         ],
         "en": [
           "automotive driver IC",
-          "product planning",
+          "TDDI",
+          "product roadmap",
           "automotive display",
-          "customer communication"
+          "ISO 26262"
         ]
       },
       "ai_related": true,
       "ai_reason": {
-        "zh": "職缺對應車載顯示驅動 IC，屬 IC 設計。",
-        "en": "The role maps to automotive display-driver ICs and counts as IC design."
+        "zh": "職缺負責車用 Driver IC、TCON 與 TDDI 的產品規劃。",
+        "en": "The posting covers product planning for automotive driver ICs, TCON and TDDI."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/5fxns",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "2379",
       "company": "瑞昱",
       "job_title": "DPU產品經理",
       "type": "PM",
-      "department": "DPU",
-      "department_en": "DPU",
+      "department": "Server/Smart NIC",
+      "department_en": "Server/Smart NIC",
       "location": "新竹市",
       "location_en": "Hsinchu City",
       "experience_years": "5年以上",
       "experience_years_en": "5+ years",
       "education": "碩士以上",
       "education_en": "Master's or above",
-      "language": "",
-      "language_en": "",
+      "language": "英文（書面與口語）",
+      "language_en": "英文（書面與口語）",
       "skills": {
         "zh": [
           "Server/Smart NIC",
           "產品規劃",
           "市場調查",
+          "客戶開案",
           "跨部門協調"
         ],
         "en": [
-          "Server/Smart NIC",
+          "server/Smart NIC",
           "product planning",
           "market research",
+          "customer design-in",
           "cross-functional coordination"
         ]
       },
-      "ai_related": true,
+      "ai_related": null,
       "ai_reason": {
-        "zh": "DPU／Smart NIC 為自行設計之晶片產品，屬 IC 設計。",
-        "en": "DPU/Smart NIC products are self-designed ICs and count as IC design."
+        "zh": "職缺寫 Server／Smart NIC 產品規劃，沒有寫明是自行設計的晶片。",
+        "en": "The posting covers Server/Smart NIC product planning and does not say the product is a self-designed IC."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8negh",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "2379",
       "company": "瑞昱",
       "job_title": "WiFi IoT產品經理(歐美地區客戶)",
       "type": "PM",
-      "department": "Wi-Fi",
-      "department_en": "Wi-Fi",
+      "department": "Wi-Fi IoT",
+      "department_en": "Wi-Fi IoT",
       "location": "新竹市",
       "location_en": "Hsinchu City",
       "experience_years": "8年以上",
       "experience_years_en": "8+ years",
       "education": "碩士以上",
       "education_en": "Master's or above",
-      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
-      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
+      "language": "英文（精通）",
+      "language_en": "英文（精通）",
       "skills": {
         "zh": [
           "Wi-Fi IoT",
           "MCU",
+          "智慧家庭",
           "產品規劃",
           "英文溝通"
         ],
         "en": [
           "Wi-Fi IoT",
           "MCU",
+          "smart home",
           "product planning",
           "English communication"
         ]
       },
       "ai_related": true,
       "ai_reason": {
-        "zh": "職缺負責 Wi-Fi IoT 與 MCU 產品，對應連網晶片，屬 IC 設計。",
-        "en": "The role covers Wi-Fi IoT and MCU products, which are connectivity ICs and count as IC design."
+        "zh": "職缺負責 Wi-Fi IoT MCU 與智慧家庭產品的規劃，MCU 屬自行設計之晶片。",
+        "en": "The posting covers planning for Wi-Fi IoT MCUs and smart-home products; an MCU is a self-designed IC."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/7l5ci",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "2379",
       "company": "瑞昱",
       "job_title": "SoC整合專案副理/專案經理",
       "type": "PjM",
-      "department": "SoC",
-      "department_en": "SoC",
+      "department": "SoC整合",
+      "department_en": "SoC integration",
       "location": "新竹市",
       "location_en": "Hsinchu City",
       "experience_years": "6年以上",
@@ -549,63 +579,67 @@
       "skills": {
         "zh": [
           "SoC整合",
-          "Perl",
           "Verilog",
+          "STA",
+          "時脈樹合成",
           "數位晶片開發"
         ],
         "en": [
           "SoC integration",
-          "Perl",
           "Verilog",
-          "digital chip development"
+          "STA",
+          "clock-tree synthesis",
+          "digital-chip development"
         ]
       },
       "ai_related": true,
       "ai_reason": {
-        "zh": "職缺標題即為 SoC 整合，對應自行設計之晶片，屬 IC 設計。",
-        "en": "The title is SoC integration, which maps to self-designed chips and counts as IC design."
+        "zh": "職缺是 SoC 整合，104 技能標為數位晶片產品開發，並要求 Verilog 與合成。",
+        "en": "The posting is SoC integration; 104 tags it as digital-chip development and requires Verilog and synthesis."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/7hop4",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "2379",
       "company": "瑞昱",
       "job_title": "Software Technical Project Manager",
       "type": "PjM",
-      "department": "",
-      "department_en": "",
+      "department": "車用軟體",
+      "department_en": "Automotive software",
       "location": "新竹市",
       "location_en": "Hsinchu City",
       "experience_years": "6年以上",
       "experience_years_en": "6+ years",
       "education": "碩士以上",
       "education_en": "Master's or above",
-      "language": "",
-      "language_en": "",
+      "language": "中英文溝通",
+      "language_en": "中英文溝通",
       "skills": {
         "zh": [
           "車用軟體",
-          "客戶溝通",
-          "需求釐清",
+          "MCU/SoC軟體",
+          "Ethernet",
+          "客戶技術窗口",
           "專案時程"
         ],
         "en": [
           "automotive software",
-          "customer communication",
-          "requirements clarification",
+          "MCU/SoC software",
+          "Ethernet",
+          "customer technical contact",
           "project schedule"
         ]
       },
       "ai_related": null,
       "ai_reason": {
-        "zh": "職缺偏車用軟體專案，未說明是否負責自行設計之晶片，無法判斷。",
-        "en": "The role is an automotive software project and does not say it owns a self-designed IC, so it is undetermined."
+        "zh": "職缺管理的是車用 MCU／SoC 上的軟體專案，沒有寫明負責設計晶片。",
+        "en": "The posting manages automotive software projects on MCUs/SoCs and does not say the role designs the IC."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8x8u6",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "2379",
@@ -624,26 +658,28 @@
       "language_en": "",
       "skills": {
         "zh": [
-          "SSD開發",
+          "SSD",
           "SATA",
           "PCIe",
-          "團隊領導"
+          "NAND flash",
+          "數位設計流程"
         ],
         "en": [
-          "SSD development",
+          "SSD",
           "SATA",
           "PCIe",
-          "team leadership"
+          "NAND flash",
+          "digital design flow"
         ]
       },
       "ai_related": true,
       "ai_reason": {
-        "zh": "祥碩此職缺對應儲存控制晶片產品線，屬 IC 設計。",
-        "en": "At ASMedia this role maps to the storage-controller IC line and counts as IC design."
+        "zh": "職缺帶領 SSD 產品開發，並要求數位設計流程、PCIe 與 NAND flash。",
+        "en": "The posting leads SSD product development and requires digital design flow, PCIe and NAND flash."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/6xr59",
-      "collected_date": "2026-12-02"
+      "collected_date": "2026-12-08"
     },
     {
       "company_code": "2379",
@@ -658,36 +694,72 @@
       "experience_years_en": "5+ years",
       "education": "大學",
       "education_en": "Bachelor's",
-      "language": "英文 (聽:精通 說:精通 讀:精通 寫:精通)",
-      "language_en": "English (Fluent in Listening, Speaking, Reading, Writing)",
+      "language": "英文（精通）",
+      "language_en": "英文（精通）",
       "skills": {
         "zh": [
           "Wi-Fi/BT",
           "產品規劃",
           "客戶專案",
+          "市場趨勢",
           "英文溝通"
         ],
         "en": [
           "Wi-Fi/BT",
           "product planning",
           "customer projects",
+          "market trends",
           "English communication"
         ]
       },
-      "ai_related": true,
+      "ai_related": null,
       "ai_reason": {
-        "zh": "職缺負責 Wi-Fi／藍牙客戶專案，對應連網晶片，屬 IC 設計。",
-        "en": "The role covers Wi-Fi/Bluetooth customer projects, which map to connectivity ICs and count as IC design."
+        "zh": "職缺寫 Wi-Fi／BT 產品開發與規劃，沒有寫明是自行設計的晶片。",
+        "en": "The posting covers Wi-Fi/BT product development and planning and does not say the product is a self-designed IC."
       },
       "source": "104",
       "url": "https://www.104.com.tw/job/8safp",
-      "collected_date": "2026-12-02"
-    }
-  ],
-  "no_openings": [
+      "collected_date": "2026-12-08"
+    },
     {
       "company_code": "5269",
-      "searched_date": "2026-12-02"
+      "company": "祥碩",
+      "job_title": "產品管理師",
+      "type": "PM",
+      "department": "新產品開發",
+      "department_en": "New-product development",
+      "location": "新北市新店區",
+      "location_en": "Xindian, New Taipei City",
+      "experience_years": "不拘",
+      "experience_years_en": "No restriction",
+      "education": "大學以上",
+      "education_en": "Bachelor's or above",
+      "language": "英文（中等）",
+      "language_en": "英文（中等）",
+      "skills": {
+        "zh": [
+          "專案時程控管",
+          "專案規劃執行",
+          "跨部門溝通",
+          "產品規格確認",
+          "新產品導入量產"
+        ],
+        "en": [
+          "schedule control",
+          "project planning",
+          "cross-functional communication",
+          "specification review",
+          "production ramp"
+        ]
+      },
+      "ai_related": null,
+      "ai_reason": {
+        "zh": "職缺寫新產品開發、規格確認與導入量產，沒有寫明是哪一類自行設計的晶片。",
+        "en": "The posting covers new-product development, specification review and production ramp, and does not name a self-designed IC."
+      },
+      "source": "104",
+      "url": "https://www.104.com.tw/job/80v3i",
+      "collected_date": "2026-12-08"
     }
   ]
 }
