@@ -233,6 +233,10 @@
   "ai_mix_non": { "zh": "其他產品", "en": "Other products" },
   "ai_mix_undet": { "zh": "無法判斷", "en": "Undetermined" },
   "ai_mix_share": { "zh": "{theme}占比", "en": "{theme} share" },
+  "ai_mix_share_partial": {
+    "zh": "{known}（另有 {unknown} 無法判斷）",
+    "en": "{known} (another {unknown} undetermined)"
+  },
   "ai_mix_reason_zh_only": {
     "zh": "判斷理由目前只有中文版。",
     "en": "Reason recorded in Chinese only (hover to see the original)."

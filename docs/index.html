@@ -1995,14 +1995,22 @@
         return bar;
       }
 
-      // 主題相關占比：只要有一項無法判斷，整期就是無法判斷（不自行估算）
+      // 已標明為晶片的占比照加總；沒寫明的分類單獨標無法判斷，不把那一段算進晶片、也不因此把整家抹成無法判斷
       function mixShareText(rows) {
         if (!rows.length) return t("insufficient_data");
-        if (rows.some(function (r) { return aiStatus(r.ai_related) === "undet"; })) return tt("ai_mix_undet");
-        const sum = rows.reduce(function (s, r) {
+        const known = rows.reduce(function (s, r) {
           return s + (aiStatus(r.ai_related) === "ai" ? (Number(r.revenue_share_pct) || 0) : 0);
         }, 0);
-        return fmtPct(sum);
+        const unknown = rows.reduce(function (s, r) {
+          return s + (aiStatus(r.ai_related) === "undet" ? (Number(r.revenue_share_pct) || 0) : 0);
+        }, 0);
+        if (unknown > 0) {
+          return fillTemplate(t("ai_mix_share_partial"), {
+            known: fmtPct(known),
+            unknown: fmtPct(unknown),
+          });
+        }
+        return fmtPct(known);
       }
 
       // ---- 01 公司卡片：角色＋最新一期主要業務組合（PRD 12.1） ----
